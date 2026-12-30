@@ -1,4 +1,4 @@
-# 绑定报告 · RIG-Reinforce（v5）
+# 绑定报告 · RIG-Reinforce（v6）
 
 ## 1. 骨架
 - 名称：RIG-Reinforce
@@ -52,16 +52,16 @@
 注意：GLB 含 morph targets；形态键动画需要在 Blender/引擎中自行 K 帧。FaceDemoV5 主要驱动骨骼，不驱动 morph。
 
 ## 5. 测试
-- 面部 6 格：render/final/expression_sheet_v5.png。
+- 面部 8 格见 render/final/expression_sheet_v6.png。
 - blink：眨眼盖 blink=1；眼闭合，黑睫毛边保留。
-- squint/wide_open：眼睑片位移；surprise 用 jaw/Pupil/brow 组合。
+- squint/wide_open：眼睑片位移；Surprise 使用 wide_open 与 open 组合，骨骼独立控制。
 - 视线：Pupil_L/R 旋转，虹膜盘跟随。
 - 8 格全身：render/rig/pose_sheet.png（含 IK 深蹲/过顶）。
 
 ## 6. 导出复验
 - export/Reinforce_Eins_TV.glb：175 GEO mesh、89 骨、5 Action、7 morph 对象；重导入一致。
-- FBX 19 MB；OBJ 4.3 MB 静态 A-pose。
-- 不含 IK/驱动器；引擎内 IK 需先 Bake。
+- FBX 重导入同样为 175 网格、89 骨、5 Action、7 morph 对象。OBJ 为静态 A-pose。
+- 交付文件中的 IK 已逐帧烘焙，形态键以中性值导出。控制器保留在 Blender 中。
 
 ## 7. 限制与后续
 - 眼睑骨存在并有权重，但 blink 主要靠眨眼盖 morph；连续眼睑皮肤变形尚未做。

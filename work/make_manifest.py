@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 import bpy, json, os, hashlib
-base=r"/Users/shenqing/Desktop/Deepseek Harness/Model_test/"
+base=os.path.dirname(bpy.data.filepath) + os.sep
 blend=base+'Reinforce_Eins_TV.blend'
 h=hashlib.sha256(open(blend,'rb').read()).hexdigest()
 meshes=[o.name for o in bpy.data.objects if o.type=='MESH' and o.name.startswith('GEO-')]

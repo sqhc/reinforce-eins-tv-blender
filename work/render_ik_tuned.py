@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 import bpy, math, os
 from mathutils import Vector
-base=r"/Users/shenqing/Desktop/Deepseek Harness/Model_test/"
+base=os.path.dirname(bpy.data.filepath) + os.sep
 rig=bpy.data.objects['RIG-Reinforce']; sc=bpy.context.scene
 sc.camera=bpy.data.objects['CAM_Front']
-sc.render.engine='BLENDER_EEVEE'; sc.render.resolution_x=700; sc.render.resolution_y=900; sc.render.resolution_percentage=100
+sc.render.engine='BLENDER_EEVEE'; sc.camera.data.lens=62; sc.render.resolution_x=900; sc.render.resolution_y=900; sc.render.resolution_percentage=100
 bpy.context.view_layer.objects.active=rig
 try: bpy.ops.object.mode_set(mode='POSE')
 except Exception: pass
@@ -60,5 +60,5 @@ if rig.animation_data:
 sc.frame_set(1)
 try: bpy.ops.object.mode_set(mode='OBJECT')
 except Exception: pass
-bpy.ops.wm.save_as_mainfile(filepath=base+'Reinforce_Eins_TV.blend')
+
 print('IK_TUNED_DONE')

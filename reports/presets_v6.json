@@ -1,0 +1,170 @@
+{
+  "Neutral": {
+    "verdict": "pass",
+    "self_intersections_analyzed": true,
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    }
+  },
+  "Blink": {
+    "verdict": "pass",
+    "self_intersections_analyzed": true,
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    }
+  },
+  "Squint": {
+    "verdict": "pass",
+    "self_intersections_analyzed": true,
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    }
+  },
+  "Wide": {
+    "verdict": "pass",
+    "self_intersections_analyzed": true,
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    }
+  },
+  "Smile": {
+    "verdict": "pass",
+    "self_intersections_analyzed": true,
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    }
+  },
+  "Open": {
+    "verdict": "pass",
+    "self_intersections_analyzed": true,
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    }
+  },
+  "Joy": {
+    "verdict": "pass",
+    "self_intersections_analyzed": true,
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    }
+  },
+  "Surprise": {
+    "verdict": "pass",
+    "self_intersections_analyzed": true,
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    }
+  }
+}

@@ -4,15 +4,15 @@
     -182.7,
     -0.9,
     1124.5,
-    363.0,
-    2176.3
+    325.5,
+    2140.6
   ],
   "body_height_mm": 1680.0,
   "head_top_mm": 1680.0,
   "head_bottom_mm": 1456.0,
   "head_height_mm": 224.0,
   "wing_span_mm": 2249.0,
-  "wing_top_mm": 2176.3,
+  "wing_top_mm": 2140.6,
   "mesh_objects": 175,
   "vertices": 33760,
   "max_influences": 3,

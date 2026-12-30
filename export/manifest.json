@@ -1,174 +1,463 @@
 {
+  "name": "Reinforce_Eins_TV",
+  "version": 6,
   "units": "mm",
   "coordinate": {
     "up": "Z",
     "forward": "-Y"
   },
-  "name": "Reinforce_Eins_TV",
   "bbox_mm": [
     -1124.5,
     -182.7,
     -0.9,
     1124.5,
-    363.0,
-    2176.3
+    325.5,
+    2140.6
   ],
   "files": {
-    "Reinforce_Eins_TV.blend": {
-      "bytes": 971309,
-      "md5": "b84b32177ea468e2f40b26e5be779b94"
-    },
-    "export/Reinforce_Eins_TV.glb": {
-      "bytes": 2272664,
-      "md5": "3d0b1aa713075fd395e283bcc725bf03"
-    },
-    "export/Reinforce_Eins_TV.fbx": {
-      "bytes": 19424156,
-      "md5": "935e72919b9ab867a60659e8e92b2548"
-    },
-    "export/Reinforce_Eins_TV.obj": {
-      "bytes": 4539628,
-      "md5": "1a6f87b516d69a858a00e86c41422658"
-    },
-    "export/Reinforce_Eins_TV.mtl": {
-      "bytes": 3344,
-      "md5": "8791ccfcf6a6e37315d9a12a55d0c6f3"
-    },
-    "render/qc/front.png": {
-      "bytes": 1706310,
-      "md5": "adebea664e96fae1ddfa0a3149826499"
-    },
-    "render/qc/side.png": {
-      "bytes": 1611906,
-      "md5": "a85b46043c72ee89e8e313c1d54d74e0"
-    },
-    "render/qc/back.png": {
-      "bytes": 1614534,
-      "md5": "64aaaa86746dd952cfe3f0424998861f"
-    },
-    "render/qc/three_quarter.png": {
-      "bytes": 1656847,
-      "md5": "abe645ff0a04aec4948512c17d4a9baa"
-    },
-    "render/final/hero.png": {
-      "bytes": 2316539,
-      "md5": "fd6f16426bbc3a14bdb486a8c8f33f97"
-    },
-    "render/final/portrait.png": {
-      "bytes": 1398913,
-      "md5": "3614eb62dacff778328808f8361adc32"
-    },
-    "render/final/contact_sheet.png": {
-      "bytes": 904007,
-      "md5": "c9b1d474a93b624f624e0d1bac4d299a"
-    },
-    "render/final/compare_ref.png": {
-      "bytes": 597294,
-      "md5": "1212b3d2af997112799a919c4b72c8fe"
-    },
-    "render/final/lower_body.png": {
-      "bytes": 1091128,
-      "md5": "4dc344473c665f7a28c87efc88090c05"
-    },
-    "render/final/expression.png": {
-      "bytes": 709278,
-      "md5": "b31bec36af49f1b1fb128006d3bf0600"
-    },
-    "render/final/expression_sheet_v5.png": {
-      "bytes": 1204423,
-      "md5": "2893a25d08eede92e0cdfef71c8ca26a"
-    },
-    "render/anim/turntable.mp4": {
-      "bytes": 418334,
-      "md5": "f6c1f6a93e4ccdac4c2231b6c84bf96e"
-    },
-    "render/anim/secondary.mp4": {
-      "bytes": 53067,
-      "md5": "7995e2e62be814d2450c1565b3555836"
-    },
-    "render/face/v5_neutral.png": {
-      "bytes": 985827,
-      "md5": "a42602e45252b1b29e6bcb70dad90b64"
-    },
-    "render/face/v5_blink.png": {
-      "bytes": 980598,
-      "md5": "d422639c8edf8324b9dbcd864733ff14"
-    },
-    "render/face/v5_surprise.png": {
-      "bytes": 984387,
-      "md5": "dc357b91e0f6c4258a4634e4bd934d00"
-    },
-    "render/face/v5_squint.png": {
-      "bytes": 985751,
-      "md5": "19b40d0de533486918fed22983334f2c"
-    },
-    "render/face/v5_smile.png": {
-      "bytes": 984743,
-      "md5": "75c8d989bda303ed90764ac067412f51"
-    },
-    "render/face/v5_profile.png": {
-      "bytes": 947802,
-      "md5": "9963bf64aa83b83968bdb88ce14706b0"
-    },
-    "render/rig/pose_sheet.png": {
-      "bytes": 1300538,
-      "md5": "046c11e2a34d304807cdeb4566d5d1cd"
-    },
-    "render/rig/pose_7_ik_crouch.png": {
-      "bytes": 735472,
-      "md5": "de58f6754575a163d8332da3a688f5a3"
-    },
-    "render/rig/pose_8_ik_reach.png": {
-      "bytes": 747504,
-      "md5": "4f07d8b605bd239b40a535532252420e"
-    },
-    "reports/assembly.json": {
-      "bytes": 19865,
-      "md5": "310100776b4a8d9394a057a03dff2c5f"
-    },
-    "reports/audit_scene.txt": {
-      "bytes": 12391,
-      "md5": "a7e6ef79f49718d351af497dbeabceb1"
-    },
-    "reports/asm_scan.txt": {
-      "bytes": 9453,
-      "md5": "d642a97ee99b5edb871b47b1cd10c5a1"
-    },
-    "reports/asm_gate.txt": {
-      "bytes": 7835,
-      "md5": "f31cac67506d03b48f7425bbfcec6b2e"
-    },
-    "spec.json": {
-      "bytes": 4808,
-      "md5": "b1ff230e2cd6901e2fe0c20b63051cde"
-    },
-    "spec.md": {
-      "bytes": 4228,
-      "md5": "1f00e7c37642f2f20bfe48ea759f35c0"
-    },
     "README.md": {
-      "bytes": 7145,
-      "md5": "4f7a4bdcafa5c89f27596b0057750820"
+      "bytes": 10997,
+      "md5": "5a7b3fe3126f8848ae36e015113bdd72"
     },
-    "reports/qc_report.md": {
-      "bytes": 3707,
-      "md5": "76b574b0f2f4a9ec519609cec9c108be"
-    },
-    "reports/rig_report.md": {
-      "bytes": 2866,
-      "md5": "202f7b336a3ed3b8f214d9ccd800f9d8"
-    },
-    "reports/face_v5_report.md": {
-      "bytes": 2381,
-      "md5": "68381d25813d3e2b29916bdb61ad9c28"
+    "Reinforce_Eins_TV.blend": {
+      "bytes": 1088763,
+      "md5": "9f5572eaa2e9e0d6b3f08aed0f94caf3"
     },
     "design_preview_eye_v5.md": {
       "bytes": 1167,
       "md5": "d99485d6e5e76ba536c7e5e187aaa094"
     },
+    "export/Bolero.png": {
+      "bytes": 25476,
+      "md5": "e50e97009df080102447295c1edca86b"
+    },
+    "export/ClosedLash.png": {
+      "bytes": 19116,
+      "md5": "82987ac714b2d5fe64945323062bd7de"
+    },
+    "export/Mantle.png": {
+      "bytes": 19483,
+      "md5": "c3fc58200c636f8329cc388f5959ca1c"
+    },
+    "export/Peplum.png": {
+      "bytes": 22560,
+      "md5": "dc6c429efba42efa510d4bf3f6e9f95d"
+    },
+    "export/Reinforce_Eins_TV.fbx": {
+      "bytes": 19055596,
+      "md5": "c676c8e3d2ed7ec3a831c04f6ce0b6b3"
+    },
+    "export/Reinforce_Eins_TV.glb": {
+      "bytes": 2512280,
+      "md5": "3a5982e497194f1a1e7b9e4cb2f73f1f"
+    },
+    "export/Reinforce_Eins_TV.mtl": {
+      "bytes": 4199,
+      "md5": "55dff7a3d9cf6c29fbe37e78408d2d2e"
+    },
+    "export/Reinforce_Eins_TV.obj": {
+      "bytes": 4674586,
+      "md5": "c81ca0a6c413429ee400e5002b391d3b"
+    },
+    "render/anim/secondary.mp4": {
+      "bytes": 224290,
+      "md5": "65db9b7026906a5f1ae7641d9557b84d"
+    },
+    "render/anim/turntable.mp4": {
+      "bytes": 664167,
+      "md5": "625af0105aa2360216f72b410cde8812"
+    },
+    "render/face/v5_blink.png": {
+      "bytes": 980598,
+      "md5": "d422639c8edf8324b9dbcd864733ff14"
+    },
+    "render/face/v5_neutral.png": {
+      "bytes": 985827,
+      "md5": "a42602e45252b1b29e6bcb70dad90b64"
+    },
+    "render/face/v5_profile.png": {
+      "bytes": 947802,
+      "md5": "9963bf64aa83b83968bdb88ce14706b0"
+    },
+    "render/face/v5_smile.png": {
+      "bytes": 984743,
+      "md5": "75c8d989bda303ed90764ac067412f51"
+    },
+    "render/face/v5_squint.png": {
+      "bytes": 985751,
+      "md5": "19b40d0de533486918fed22983334f2c"
+    },
+    "render/face/v5_surprise.png": {
+      "bytes": 984387,
+      "md5": "dc357b91e0f6c4258a4634e4bd934d00"
+    },
+    "render/face/v6_blink.png": {
+      "bytes": 766861,
+      "md5": "ed2cd76f7b7f252b543207a6ed70376c"
+    },
+    "render/face/v6_joy.png": {
+      "bytes": 772223,
+      "md5": "462bc0a0f4425a5f0b86872329d5e0a8"
+    },
+    "render/face/v6_neutral.png": {
+      "bytes": 773426,
+      "md5": "f0c16859290283efc4db0371d16b0d37"
+    },
+    "render/face/v6_open.png": {
+      "bytes": 773161,
+      "md5": "944b3cc58c39760bf61cac8d6adf179b"
+    },
+    "render/face/v6_smile.png": {
+      "bytes": 772263,
+      "md5": "8adde06f1bdaf98c7980bcb07d5f217a"
+    },
+    "render/face/v6_squint.png": {
+      "bytes": 774315,
+      "md5": "270e3630777f48eac39334e983be44ac"
+    },
+    "render/face/v6_surprise.png": {
+      "bytes": 773863,
+      "md5": "274bcd54673f14bfcd035ea763dc7356"
+    },
+    "render/face/v6_wide.png": {
+      "bytes": 774321,
+      "md5": "67210a1e364471cf49c4ee9f81dae78e"
+    },
+    "render/final/compare_ref.png": {
+      "bytes": 776541,
+      "md5": "0f728a25cd7a572be01130d4df869c62"
+    },
+    "render/final/contact_sheet.png": {
+      "bytes": 1353538,
+      "md5": "3ee421882c0895dc563a9ebf8774adc2"
+    },
+    "render/final/expression.png": {
+      "bytes": 773426,
+      "md5": "f0c16859290283efc4db0371d16b0d37"
+    },
+    "render/final/expression_sheet_v5.png": {
+      "bytes": 1204423,
+      "md5": "2893a25d08eede92e0cdfef71c8ca26a"
+    },
+    "render/final/expression_sheet_v6.png": {
+      "bytes": 490376,
+      "md5": "a7a4bde0311e67d7d6aca34e4f086cb7"
+    },
+    "render/final/hero.png": {
+      "bytes": 2715218,
+      "md5": "efa52189ec9ed6b5e107de7a3391d3fb"
+    },
+    "render/final/lower_body.png": {
+      "bytes": 1317509,
+      "md5": "0e4fb8d1c8e5c3b1d56f0fd57ebfd35b"
+    },
+    "render/final/portrait.png": {
+      "bytes": 1862786,
+      "md5": "eb338b0cdc6db3730bc4e8bc50c6cc58"
+    },
+    "render/qc/back.png": {
+      "bytes": 1479171,
+      "md5": "bf1cb61f6d1fc0e55f50f523bc5aa25f"
+    },
+    "render/qc/front.png": {
+      "bytes": 1571034,
+      "md5": "0d54e3dfb4967956c40a7c7e118ee4a4"
+    },
+    "render/qc/side.png": {
+      "bytes": 1461901,
+      "md5": "d51ce80ab9302c2ba08098f57897c474"
+    },
+    "render/qc/three_quarter.png": {
+      "bytes": 1542881,
+      "md5": "9b94ef24d6edd7c8b4a3862fd4b5ffd5"
+    },
+    "render/rig/pose_1_rest.png": {
+      "bytes": 905037,
+      "md5": "87b6cab35b043f9421855203db57703e"
+    },
+    "render/rig/pose_2_arms.png": {
+      "bytes": 907110,
+      "md5": "b40a8f20e405096f0ff6ff518a9615ae"
+    },
+    "render/rig/pose_3_crouch.png": {
+      "bytes": 912862,
+      "md5": "fa35edb293f001912627852062addbb6"
+    },
+    "render/rig/pose_4_flap.png": {
+      "bytes": 898615,
+      "md5": "b62bc355670ab7c74321cccb1dc9662e"
+    },
+    "render/rig/pose_5_ik.png": {
+      "bytes": 903757,
+      "md5": "38ea3c6a572ff9607a0479d69adfafeb"
+    },
+    "render/rig/pose_6_finger_skirt.png": {
+      "bytes": 904993,
+      "md5": "101d242d64281c70f1a91e502256d125"
+    },
+    "render/rig/pose_7_ik_crouch.png": {
+      "bytes": 891347,
+      "md5": "a117693906af9af7ac9d2637d0ea2b96"
+    },
+    "render/rig/pose_8_ik_reach.png": {
+      "bytes": 907001,
+      "md5": "557a760a9f82e579e2e9a8478a905859"
+    },
+    "render/rig/pose_sheet.png": {
+      "bytes": 836254,
+      "md5": "3615c31465e93068b76cf371251f7011"
+    },
+    "reports/asm_gate.txt": {
+      "bytes": 9021,
+      "md5": "62902081f7d1533b03bc2d9e4b51cf3e"
+    },
+    "reports/asm_scan.txt": {
+      "bytes": 10528,
+      "md5": "f679b20cf908c84a37de3f6b41ed5f0a"
+    },
+    "reports/assembly.json": {
+      "bytes": 19865,
+      "md5": "aa1350a1840b4dfec9a076d1cecefaa3"
+    },
+    "reports/audit_scene.txt": {
+      "bytes": 15207,
+      "md5": "625bb2be6127a7936b02a09f4b6f6668"
+    },
+    "reports/bake_v6.json": {
+      "bytes": 94,
+      "md5": "1a9f0a4762c9f232fda56da3d5304acc"
+    },
+    "reports/baseline_v5/asm_gate.txt": {
+      "bytes": 9018,
+      "md5": "76d334686a0bfd6bcc6d177be34bf10e"
+    },
+    "reports/baseline_v5/asm_scan.txt": {
+      "bytes": 10526,
+      "md5": "adbb5030d5acd18f7c5246dd30239573"
+    },
+    "reports/baseline_v5/audit_scene.txt": {
+      "bytes": 15206,
+      "md5": "f4db2daae7f00cc6a61c739cbba5e864"
+    },
+    "reports/baseline_v5/verify.json": {
+      "bytes": 4608,
+      "md5": "f2dc44fec82b51006391a3d657f149f0"
+    },
+    "reports/face_v5_report.md": {
+      "bytes": 2381,
+      "md5": "68381d25813d3e2b29916bdb61ad9c28"
+    },
+    "reports/github_mcp_push_v5.txt": {
+      "bytes": 232,
+      "md5": "03373c9f7e9171902faf746418ccd32a"
+    },
     "reports/measures.json": {
-      "bytes": 600,
-      "md5": "e2f10ee45b304c8deb8627e1b81f5d7c"
+      "bytes": 601,
+      "md5": "20018e57b8a9c01ad657828ce4de3ce8"
+    },
+    "reports/presets_v6.json": {
+      "bytes": 4117,
+      "md5": "937abbef01e650aad8659dfdaa581c66"
+    },
+    "reports/qc_report.md": {
+      "bytes": 4636,
+      "md5": "b7f9b497d2b9a3463734e2d8a491cf28"
+    },
+    "reports/rig_report.md": {
+      "bytes": 3006,
+      "md5": "c4d970c48a486c5d65613fc56a43672c"
+    },
+    "reports/verify_v6.json": {
+      "bytes": 3561,
+      "md5": "da7370a2437c55c084ce82b06152a5dd"
+    },
+    "spec.json": {
+      "bytes": 5568,
+      "md5": "b106f135b8c72bc08da8b93b5ae63a77"
+    },
+    "spec.md": {
+      "bytes": 4560,
+      "md5": "56d8d1f49c2960ec822ed7edbe7ef2bd"
+    },
+    "work/add_face.py": {
+      "bytes": 2924,
+      "md5": "d7f7155d321118ad0dd4c371a3e4dcbb"
+    },
+    "work/add_face_action.py": {
+      "bytes": 2194,
+      "md5": "495151a0f304146b955c5f3643e10e18"
+    },
+    "work/add_secondary.py": {
+      "bytes": 2288,
+      "md5": "03387dabb2609570585079cb6f81eac5"
+    },
+    "work/add_shoulders.py": {
+      "bytes": 1031,
+      "md5": "93ff4559d26374fd037483e9eb4843cc"
+    },
+    "work/anim.py": {
+      "bytes": 2912,
+      "md5": "23508a226d406521e7f845dff827be8e"
+    },
+    "work/build_body.py": {
+      "bytes": 2977,
+      "md5": "ad0a709bbc488a4bf2fcf47da5f055d9"
+    },
+    "work/build_face_v5.py": {
+      "bytes": 8770,
+      "md5": "94c10fae562132d5228e813a3b1f47b8"
+    },
+    "work/build_feathers.py": {
+      "bytes": 5393,
+      "md5": "27b7ceb106bc34e28527860717dd0dc1"
+    },
+    "work/build_hair.py": {
+      "bytes": 6329,
+      "md5": "68c089218d0ae3170d40bf44a71af6bc"
+    },
+    "work/build_hands.py": {
+      "bytes": 2350,
+      "md5": "ea520a268eebd75d9be0998107bac561"
+    },
+    "work/build_head.py": {
+      "bytes": 5019,
+      "md5": "b88a62e352b4969c1e7f10998dffa221"
+    },
+    "work/build_outfit.py": {
+      "bytes": 10980,
+      "md5": "8b1bf574208bb71303c0842d38e5c800"
+    },
+    "work/build_rig.py": {
+      "bytes": 10794,
+      "md5": "57c419a71617c190838c1ea0e689cf89"
+    },
+    "work/build_wings.py": {
+      "bytes": 3161,
+      "md5": "d3dd9d6681e5fa652929285b6bd3ff80"
+    },
+    "work/check_expressions.py": {
+      "bytes": 1004,
+      "md5": "7709041bae72015a609a36587b0839a6"
+    },
+    "work/check_scene.py": {
+      "bytes": 1615,
+      "md5": "c93d0feb4d30cca1902b96f1e08f1082"
+    },
+    "work/compose.py": {
+      "bytes": 2156,
+      "md5": "a278e4de22c32f7d651442f94fe3203c"
+    },
+    "work/compose_face_v5.py": {
+      "bytes": 893,
+      "md5": "89791450ef4b9d56f46884b791ab3abf"
+    },
+    "work/compose_v6.py": {
+      "bytes": 2150,
+      "md5": "6014614da608638a4b7f6d2ea31e4b80"
+    },
+    "work/export_assets_final.py": {
+      "bytes": 2077,
+      "md5": "4c78c043d59fdf44cd7859f09b66cc2a"
+    },
+    "work/export_rig.py": {
+      "bytes": 2154,
+      "md5": "3bc8cb221d64448cff57216582094d75"
+    },
+    "work/export_v6.py": {
+      "bytes": 6268,
+      "md5": "3f1c117852d0a60dc492b837609d412e"
+    },
+    "work/expressions.py": {
+      "bytes": 3270,
+      "md5": "faa52205afd1ea116fac8a7c997853f8"
+    },
+    "work/finalize.py": {
+      "bytes": 2921,
+      "md5": "f9d7cb85cde4a20a1d154e48444279f8"
+    },
+    "work/finalize_v6.py": {
+      "bytes": 2044,
+      "md5": "970855d893981525101838361ff60b16"
+    },
+    "work/fix_legwear.py": {
+      "bytes": 5523,
+      "md5": "e5bfe0d3f8b37eec98e035a50a04d82a"
+    },
+    "work/lib.py": {
+      "bytes": 6895,
+      "md5": "a4b27e1f06259886959e0ca7327daea2"
+    },
+    "work/make_manifest.py": {
+      "bytes": 2768,
+      "md5": "3bc7be19a8b2cfbaa3967e5d96308b9b"
+    },
+    "work/move_iris.py": {
+      "bytes": 397,
+      "md5": "609dcffef04da2488f2047e5b00b585e"
+    },
+    "work/render_face_v5.py": {
+      "bytes": 3168,
+      "md5": "3728a9a7d51c044aa9b2565473259226"
+    },
+    "work/render_final.py": {
+      "bytes": 3878,
+      "md5": "c5a4651795d4c340faaad876cbdbf794"
+    },
+    "work/render_ik_tuned.py": {
+      "bytes": 2744,
+      "md5": "4c495641632d5f94c31e5832edb4ab86"
+    },
+    "work/render_poses.py": {
+      "bytes": 4063,
+      "md5": "a9797abf7bd46c9964e3ca068a549c25"
+    },
+    "work/render_secondary.py": {
+      "bytes": 1342,
+      "md5": "a9bdfd8534e7578b89214dd585b46cc5"
+    },
+    "work/render_setup.py": {
+      "bytes": 1848,
+      "md5": "88bf360525e4076c7986aa3883afe8a6"
+    },
+    "work/render_turntable.py": {
+      "bytes": 1997,
+      "md5": "1dcd74a1dc5aa397cd6672c5b8fe4eb1"
+    },
+    "work/render_v6.py": {
+      "bytes": 2559,
+      "md5": "73480bb2355574f067d198d52820aecb"
+    },
+    "work/reweight.py": {
+      "bytes": 2010,
+      "md5": "a7beac64cff1b343178dfdcade954c38"
+    },
+    "work/rig_upgrade.py": {
+      "bytes": 6105,
+      "md5": "6ec4b25a39716bf93d02ae1063215cac"
+    },
+    "work/save_wip.py": {
+      "bytes": 154,
+      "md5": "65374682622f70d0fba257f1bf354b33"
+    },
+    "work/spec.py": {
+      "bytes": 1667,
+      "md5": "bf4808039b73a37fc7acf580a98ea905"
+    },
+    "work/style_v6.py": {
+      "bytes": 12083,
+      "md5": "0e7396ac183e0f36023767a44d0db0fe"
+    },
+    "work/upgrade_v6.py": {
+      "bytes": 892,
+      "md5": "ad71f5175132a42fe9a39149a40b55c4"
+    },
+    "work/verify_v6.py": {
+      "bytes": 5009,
+      "md5": "241c01beaf0f9a07fd4effba2764a7b1"
+    },
+    "work/write_spec.py": {
+      "bytes": 2597,
+      "md5": "d39c5717e69c4468ec5abbc96e212c0d"
     }
   },
   "rig": {
@@ -180,7 +469,17 @@
       "FaceDemo",
       "FaceDemoV5",
       "SecondaryFlow"
-    ]
+    ],
+    "morph_targets": {
+      "objects": 7,
+      "keys": [
+        "blink",
+        "squint",
+        "wide_open",
+        "smile",
+        "open"
+      ]
+    }
   },
-  "note": "GLB/FBX contain skin + Idle/WingFlap/FaceDemo/FaceDemoV5/SecondaryFlow actions and 7 morph objects; OBJ is static rest-pose export."
+  "note": "EEVEE in Blender. GLB/FBX: baked motion, neutral morph weights. OBJ: static with MTL and PNGs."
 }

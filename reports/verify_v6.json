@@ -1,0 +1,168 @@
+{
+  "scene": {
+    "objects": "282a3ac6ba68154dedf02895786cb1d20e41333a5e1ddd9cba5d6d771625965c",
+    "meshes": 175,
+    "bones": 89,
+    "hierarchy": "ccbb8a4f56243eea70b3765535dc80bea39ed1ffa55ef20954dfec97cfc8df37",
+    "topology": "470d77e645fab61ef7edb0a91ea3bdc082679e503748cdd9b730252c5c492a8c",
+    "skin": "25dc62cfbd440624f471f0c7d6c2830c4a7e94a9778856876fb0581d9078116e",
+    "actions": {
+      "FaceDemo": "c9eb862261d25af0a0837b986b3ceb58b44a64a428edc53f7499b60a17ea69b1",
+      "FaceDemoV5": "bc2862c277b32e43532ad1f33b3d518b8bf4dc64ef7b640556a53c7ab78db0ea",
+      "Idle": "f6459506c7b01efc08720354a090007ee9a58150624b1c672b89090574418a0a",
+      "SecondaryFlow": "44991341e2d6545cae26af7b6ee26cb6374df97ce0ae968d677cbfb0f5efd911",
+      "WingFlap": "19a2af16b1949472fbe46de6134bcaf9f921df1405c3d92e4eaf25e00aaa86ae"
+    },
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    },
+    "shapes": "6d158f96af0a3044ea201680dd36712865c3729b6e86974997b805ce82fb37ad"
+  },
+  "presets": {
+    "Neutral": {},
+    "Blink": {
+      "blink": 1.0
+    },
+    "Squint": {
+      "squint": 1.0
+    },
+    "Wide": {
+      "wide_open": 1.0
+    },
+    "Smile": {
+      "smile": 1.0
+    },
+    "Open": {
+      "open": 1.0
+    },
+    "Joy": {
+      "smile": 1.0,
+      "squint": 0.5
+    },
+    "Surprise": {
+      "wide_open": 1.0,
+      "open": 0.8
+    }
+  },
+  "glb": {
+    "meshes": 175,
+    "bones": 89,
+    "textures": [
+      "M_Bolero",
+      "M_ClosedLash",
+      "M_Mantle",
+      "M_Peplum"
+    ],
+    "hierarchy_matches": true,
+    "actions": 5,
+    "names": [
+      "FaceDemo",
+      "FaceDemoV5",
+      "Idle",
+      "SecondaryFlow",
+      "WingFlap"
+    ],
+    "morph_objects": 7,
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    }
+  },
+  "fbx": {
+    "meshes": 175,
+    "bones": 89,
+    "textures": [
+      "M_Bolero",
+      "M_ClosedLash",
+      "M_Mantle",
+      "M_Peplum"
+    ],
+    "hierarchy_matches": true,
+    "actions": 5,
+    "names": [
+      "RIG-Reinforce|RIG-Reinforce|FaceDemo",
+      "RIG-Reinforce|RIG-Reinforce|FaceDemoV5",
+      "RIG-Reinforce|RIG-Reinforce|Idle",
+      "RIG-Reinforce|RIG-Reinforce|SecondaryFlow",
+      "RIG-Reinforce|RIG-Reinforce|WingFlap"
+    ],
+    "morph_objects": 7,
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    }
+  }
+}

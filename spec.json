@@ -20,7 +20,8 @@
       "smile",
       "open"
     ],
-    "wing_span_target_mm": 2400
+    "wing_span_target_mm": 2400,
+    "render": "EEVEE, Standard, three-tone cel shading"
   },
   "measured": {
     "overall_bbox_mm": [
@@ -28,15 +29,15 @@
       -182.7,
       -0.9,
       1124.5,
-      363.0,
-      2176.3
+      325.5,
+      2140.6
     ],
     "body_height_mm": 1680.0,
     "head_top_mm": 1680.0,
     "head_bottom_mm": 1456.0,
     "head_height_mm": 224.0,
     "wing_span_mm": 2249.0,
-    "wing_top_mm": 2176.3,
+    "wing_top_mm": 2140.6,
     "mesh_objects": 175,
     "vertices": 33760,
     "max_influences": 3,
@@ -69,6 +70,18 @@
       "WingFlap": [
         1,
         31
+      ],
+      "FaceDemo": [
+        1,
+        48
+      ],
+      "FaceDemoV5": [
+        1,
+        42
+      ],
+      "SecondaryFlow": [
+        1,
+        96
       ]
     },
     "fps": 24,
@@ -184,7 +197,8 @@
       "jaw + brow expression bones",
       "2 gaze bones + 4 eyelid bones",
       "3D eye/iris + blink cards",
-      "spring-damper secondary motion"
+      "spring-damper secondary motion",
+      "Expression (0-7) and Intensity (0-1) on RIG-Reinforce"
     ],
     "morph_targets": {
       "objects": 7,
@@ -201,24 +215,52 @@
       "fbx": "export/Reinforce_Eins_TV.fbx",
       "obj": "export/Reinforce_Eins_TV.obj",
       "blend": "Reinforce_Eins_TV.blend"
+    },
+    "presets": {
+      "Neutral": {},
+      "Blink": {
+        "blink": 1.0
+      },
+      "Squint": {
+        "squint": 1.0
+      },
+      "Wide": {
+        "wide_open": 1.0
+      },
+      "Smile": {
+        "smile": 1.0
+      },
+      "Open": {
+        "open": 1.0
+      },
+      "Joy": {
+        "smile": 1.0,
+        "squint": 0.5
+      },
+      "Surprise": {
+        "wide_open": 1.0,
+        "open": 0.8
+      }
     }
   },
   "colors": {
-    "skin": "#F0D2C1",
-    "hair": "#D7DCE4",
-    "dress": "#16171D",
-    "dress2": "#1C1D24",
-    "white": "#E8E8EA",
-    "gold": "#D8B24A",
-    "stocking": "#0E0F14",
-    "boot": "#0B0C10",
-    "wing": "#14131B",
-    "wing2": "#1B1A24",
-    "iris": "#B01F2B",
-    "pupil": "#26080C",
-    "lash": "#17171A",
-    "eye_white": "#F7F4F0",
-    "mouth": "#7A3A3E"
+    "skin": "#FFE6D7",
+    "hair": "#E2E4F6",
+    "dress": "#212339",
+    "dress2": "#343855",
+    "white": "#F2F3FF",
+    "gold": "#FFDA66",
+    "stocking": "#242437",
+    "boot": "#24263F",
+    "wing": "#19182A",
+    "wing2": "#26253B",
+    "iris": "#A31C2D",
+    "pupil": "#280D1A",
+    "lash": "#221827",
+    "eye_white": "#FFFAFA",
+    "mouth": "#803B48",
+    "coat_lining": "#151426",
+    "studs": "#9D682A"
   },
   "note": "TV version design; head feathers kept, eye highlights omitted; static rest A-pose; stylized fan-style feathers."
 }

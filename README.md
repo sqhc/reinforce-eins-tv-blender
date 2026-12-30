@@ -1,4 +1,4 @@
-# Reinforce Eins（TV版）· DSH × Blender 建模交付（v5：球面眼 / 眼睑 / 视线 / 口型）
+# Reinforce Eins（TV版）· DSH × Blender 建模交付（v6 · 表情预设与三阶赛璐璐渲染）
 
 这是用 **Blender 5.2.2 + dsh-blender-plugin v3.0.6** 从零制作的《魔法少女リリカルなのはA's》角色 **Reinforce Eins（リインフォース）TV版** 风格化 3D 展示模型。
 
@@ -7,16 +7,20 @@
 - v4：70 根独立羽毛 + 4 片翼底膜；jaw/brow 表情骨；弹簧-阻尼二次物理；8 格 IK 手调。
 - v5：球面眼球 + 虹膜/瞳孔盘 + 4 片眼睑 + 2 片眨眼盖 + 上睫毛线；Pupil_L/R 视线骨 + Lid_Up/Dn_L/R 眼睑骨；blink / squint / wide_open / smile / open 形态键；新增 FaceDemoV5 动作。
 
+- v6 在 v5 文件上原位修改，增加 8 个表情预设、强度控制与可选按钮面板，调整服饰、羽毛和发束，修复 FBX 重复生成 Action 的问题。
+
+![v6 主视觉](render/final/hero.png)
+
 > 设计取向：TV 版（头侧羽饰、无高光红瞳、两对黑羽、黑裙金边）。不是 Movie 2nd A's，也不是 Reinforce II。
 
 ## 1. 先看什么
 
 | 文件 | 内容 |
 |---|---|
-| render/final/expression_sheet_v5.png | 6 格面部测试：neutral / blink / surprise / squint / smile / 3/4 |
-| render/face/v5_neutral.png 等 | 单张 900×900 面部测试 |
-| render/final/expression.png | 中性面部主图（900×900） |
-| render/final/portrait.png / hero.png | 半身/主视觉（已更新 v5 眼睛） |
+| [表情表](render/final/expression_sheet_v6.png) | 8 格，按面板顺序，Intensity = 1 |
+| render/face/v6_neutral.png 等 | 单张 800×800 面部测试 |
+| render/final/expression.png | 中性面部主图（800×800） |
+| render/final/portrait.png / hero.png | 半身/主视觉（EEVEE 三阶明暗） |
 | render/final/contact_sheet.png | 四视图拼图 |
 | render/final/lower_body.png | 鞋/不对称袜特写 |
 | render/rig/pose_sheet.png | 8 格绑定测试（含 IK 深蹲/过顶） |
@@ -26,7 +30,7 @@
 | export/Reinforce_Eins_TV.glb | 175 GEO mesh、89 骨、5 Action、7 个带形态键对象 |
 | export/Reinforce_Eins_TV.fbx / .obj / .mtl | FBX / 静态 OBJ |
 | spec.json / spec.md | 尺寸、部件、绑定、面部规格 |
-| reports/face_v5_report.md | 面部系统实现与测试记录 |
+| reports/verify_v6.json / presets_v6.json | 骨架、权重、预设、导出重导入验证 |
 | reports/ | audit / asm_scan / asm_gate 回执、QC、绑定报告、md5 |
 | work/ | 可重跑脚本 |
 
@@ -36,6 +40,31 @@
 2. 选中 RIG-Reinforce，进入 Pose Mode。
 3. Action Editor：Idle / WingFlap / FaceDemo / FaceDemoV5 / SecondaryFlow。
 4. 第 1 帧是接近 rest 的 A-pose；网格都有 Armature 修改器。
+
+### 一键表情
+
+选中 `RIG-Reinforce`，在 **Object Properties → Custom Properties** 里切换整数 `Expression`，用 `Intensity` 在 0 与 1 之间调节强度。默认值分别为 0 和 1。驱动器保存在文件里，无需启用 Python 自动运行。
+
+需要带名称的按钮时，在 Blender 文本编辑器中打开内嵌的 `Eins Expressions.py`，运行一次（Alt+P），在 3D 视图按 N 打开 **Eins → Expressions**。也可将 [work/expressions.py](work/expressions.py) 作为本地插件安装并启用。两种方式任选一种。
+
+| Expression | 按钮 | 强度为 1 时的形态键 |
+|---:|---|---|
+| 0 | Neutral · 中性 | 全部归零 |
+| 1 | Blink · 闭眼 | blink = 1 |
+| 2 | Squint · 眯眼 | squint = 1 |
+| 3 | Wide · 睁大 | wide_open = 1 |
+| 4 | Smile · 微笑 | smile = 1 |
+| 5 | Open · 张口 | open = 1 |
+| 6 | Joy · 喜悦 | smile = 1，squint = 0.5 |
+| 7 | Surprise · 惊讶 | wide_open = 1，open = 0.8 |
+
+每个通道的输出等于表中系数乘以强度，未列出的通道为 0。按钮保留当前强度。切换时不会清空姿态、切换动作或修改 Pupil、Lid、jaw、brow。给属性打关键帧时，建议对编号使用常量插值，对强度使用渐变。现有 5 段动作保留 v5 的骨骼动画。
+
+![预设实测](render/final/expression_sheet_v6.png)
+
+### 画面与服装
+
+Blender 采用 EEVEE、Standard 和三阶明暗。银紫发色、无高光红瞳、黑蓝布料与暖金饰边取自仓库内的 TV 版参考图。白色短披肩边线、菱形胸饰、腰带、分片裙襟、外扩的金边长摆和手套装饰均沿用现有对象。后发延长，头侧羽饰扇开，翼底膜缩进羽尖内。对照见 [服装图](render/final/compare_ref.png) 与 [四视图](render/final/contact_sheet.png)。
 
 ### 骨架（89 骨）
 - 原有 83 骨：躯干、手臂、腿、翼、头发、外套、裙、手指、jaw、brow_L/R、IK 控制。
@@ -54,35 +83,60 @@
   - 眼睑：squint、wide_open
   - 眨眼盖：blink
   - 嘴：smile、open
-- 手动调法：
-  - 眨眼：GEO-BlinkLid_L/R 的 blink = 1。
-  - 眯眼：眼睑的 squint = 1。
-  - 睁大：眼睑的 wide_open = 1。
-  - 微笑/张口：GEO-Mouth 的 smile / open。
-  - 视线：旋转 Pupil_L/R。
-  - 眼睑骨：旋转 Lid_Up/Dn_L/R。
+- 表情通过上面的两个自定义属性控制。视线、眼睑骨仍可单独旋转。
 
 ### 导出
-- GLB/FBX 含 5 段 Action 与 7 个 morph 对象（blink/squint/wide_open/smile/open）。
-- OBJ 是静态 A-pose。
-- GLB/FBX 不含 IK/驱动器；需要引擎内 IK 时先 Bake。
 
-## 3. 规格与验收
+GLB 和 FBX 保留 5 个动作与 7 个 morph 对象。导出进程对 289 帧的 IK 结果做可视烘焙，核对骨矩阵后输出。原动作中的 12 个形态键通道恒为 0，按中性值固化，目标仍可在引擎中驱动。若加入随时间变化的表情，脚本会中止以防误丢动画。表情按钮、驱动器和 IK 控制逻辑留在 Blender。
 
-- 身高 1680 mm，头高 224 mm，7.5 头身；翼展约 2249 mm。
-- **175 个网格对象，33,760 顶点 / 66,916 三角面；89 骨；0 未加权顶点；每顶点最多 3 影响。**
-- 面部：2 眼球 + 2 虹膜盘 + 4 眼睑 + 2 眨眼盖 + 2 睫毛线；6 根新骨；7 个 morph 对象。
-- audit_scene：**pass**（175 件；boundary/nonmanifold/degenerate/loose/self-intersections=0；法线 0 朝内）。
-- asm_scan：**pass**（175 件 / 1884 候选；clash=0、contained=0、float=0、unresolved=0；716 对组级 allow、contact=5、gap=1163）。
-- asm_gate：**pass**，export_allowed=true。
-- GLB 重导入：175 GEO mesh、89 骨、5 Action（FaceDemo / FaceDemoV5 / Idle / SecondaryFlow / WingFlap）、7 个 morph 对象。
-- 回执在 reports/audit_scene.txt、reports/asm_scan.txt、reports/asm_gate.txt。
+EEVEE 的光照分段仅在 Blender 内生效。GLB / FBX 使用 Principled 材质与内嵌贴图。静态 OBJ 需要同目录的 MTL 和 4 张 PNG。
 
-> 组级 allow 覆盖发根、翼根、羽片互叠、眼睑/眼球、眼睫毛、鞋袜等设计内交叠；它证明没有未登记 clash/float，不等于逐对三角面工艺复核。
+## 3. 验收
+
+| 检查 | v5 复测 | v6 |
+|---|---|---|
+| audit_scene（含自交） | pass | pass |
+| 网格 / 顶点 / 三角面 | 175 / 33,760 / 66,916 | 175 / 33,760 / 66,916 |
+| 边界 / 非流形 / 退化 / 孤点 / 孤边 / 自交 / 反向法线 | 全 0 | 全 0 |
+| asm_scan（实际测试对数） | pass，1,875 | pass，2,032 |
+| clash / contained / float / unresolved | 全 0 | 全 0 |
+| asm_gate，export_allowed | pass，true | pass，true |
+| GLB 重导入（骨 / Action / morph 对象） | 89 / 5 / 7 | 89 / 5 / 7 |
+| FBX 重导入（同上） | 89 / 48 / 7 | 89 / 5 / 7 |
+
+详见 [复测说明](reports/qc_report.md)、[v5 基线](reports/baseline_v5)、[v6 重导入](reports/verify_v6.json)。组级允许重叠的范围和阈值沿用 v5，场景检查覆盖交付姿态，另对 8 个预设逐一做网格审计。极端动作仍可能出现衣物穿插。
 
 ## 4. 复现
 
-环境：Blender 5.2.2、dsh-blender-plugin 3.0.6、macOS。work/ 顺序：
+使用 Blender 5.2.2、dsh-blender-plugin 3.0.6。插件默认位于 `~/.dsh/profiles/desktop/node_modules/dsh-blender-plugin`，其他位置可设置 `DSH_BLENDER_PLUGIN` 指向插件根目录。生成拼图需要 Python 3.10+ 与 Pillow 10.1+，视频需要 ffmpeg。以下命令从仓库根目录执行，重新生成时会覆盖交付文件，建议在干净的工作副本中运行。
+
+```sh
+set -e
+B=/Applications/Blender.app/Contents/MacOS/Blender
+MODEL=Reinforce_Eins_TV.blend
+
+# 仅在需要从 v5 重新生成 v6 时执行以下三行。已有 v6 可直接从检查开始。
+V5="$(mktemp -d)/v5.blend"
+git show "06b20dc:$MODEL" > "$V5"
+"$B" --factory-startup -b "$V5" --python-exit-code 1 -P work/upgrade_v6.py
+
+# 检查、导出、空场景重导入。每次均从保存的 v6 文件启动。
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/make_manifest.py -P work/check_scene.py
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/check_expressions.py
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/export_v6.py
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/verify_v6.py
+
+# 预览和清单。只重渲静帧时可以去掉末尾的 -- --movies。
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/render_v6.py -P work/render_poses.py -P work/render_ik_tuned.py -- --movies
+python3 work/compose_v6.py
+python3 work/finalize_v6.py
+```
+
+基线来自提交 `06b20dc` 的完整工程和原始导出件。复测时在独立的 v5 副本里放入 v6 的 work 脚本，先运行 `make_manifest.py`，再分别对 `check_scene.py` 和 `verify_v6.py` 传入 `-- --baseline`。请保留正式仓库的基线回执用于对照。
+
+### v5 历史构建顺序
+
+以下仅用于查阅原始建模过程。旧的建模、渲染和导出脚本可能重建对象或保存旧状态，v6 迁移请使用上面的命令。
 
 1. build_body.py / build_head.py / build_hair.py
 2. build_outfit.py → fix_legwear.py
@@ -113,4 +167,4 @@
 
 ## 6. 角色判定依据
 
-网上资料（アニヲタWiki「リインフォース」）记载：TV 版保留头部羽饰、瞳孔无高光；剧场版去掉头部羽饰并给瞳孔加高光。因此按 TV 版处理：头侧羽饰、无高光红瞳、两对黑羽、黑裙金边、白包边、长外套金内衬、无指手套、不对称袜（角色左短右长）、黑色高跟踝鞋（非靴）。来源：https://w.atwiki.jp/aniwotawiki/pages/27595.html
+网上资料（アニヲタWiki「リインフォース」）记载：TV 版保留头部羽饰、瞳孔无高光；剧场版去掉头部羽饰并给瞳孔加高光。因此按 TV 版处理：头侧羽饰、无高光红瞳、两对黑羽、黑裙金边、白包边、长外套金边与深色内衬、无指手套、不对称袜（角色左短右长）、黑色高跟踝鞋（非靴）。来源：https://w.atwiki.jp/aniwotawiki/pages/27595.html

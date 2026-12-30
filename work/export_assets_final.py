@@ -2,6 +2,8 @@
 import bpy, os
 base=r"/Users/shenqing/Desktop/Deepseek Harness/Model_test/"
 rig=bpy.data.objects['RIG-Reinforce']
+if "Expression" in rig:
+    raise RuntimeError("Use work/export_v6.py for the driven rig. This legacy v5 script does not bake it.")
 meshes=[o for o in bpy.data.objects if o.type=='MESH' and o.name.startswith('GEO-')]
 bpy.context.scene.frame_set(1)
 rig.animation_data.action=bpy.data.actions['Idle']

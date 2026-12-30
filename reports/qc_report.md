@@ -1,12 +1,12 @@
-# QC / 验收报告 · Reinforce Eins（TV版）v5
+# QC / 验收报告 · Reinforce Eins（TV版）v6
 
-日期：2026-11-11 · Blender 5.2.2 · dsh-blender-plugin 3.0.6
+Blender 5.2.2 · dsh-blender-plugin 3.0.6
 
 ## 1. 结论
 - audit_scene：**pass**（175 个 mesh，0 缺陷）
-- asm_scan：**pass**（175 件 / 1884 候选）
+- asm_scan：**pass**（175 件 / 2032 对实测）
 - asm_gate：**pass**，export_allowed=true
-- GLB 重导入：175 GEO mesh、89 骨、5 Action、7 个 morph 对象
+- GLB 与 FBX 重导入：175 GEO mesh、89 骨、5 Action、7 个 morph 对象
 - 面部：2 眼球 + 2 虹膜盘 + 4 眼睑 + 2 眨眼盖 + 2 睫毛线；6 根新骨；blink/squint/wide_open/smile/open
 
 ## 2. 网格体检（audit_scene，175 个 mesh）
@@ -33,14 +33,14 @@ v5 眼球/虹膜/眨眼盖用封闭实体，避免 v4 之前的 solidify 自交�
 | 指标 | 数值 |
 |---|---|
 | objects | 175 |
-| 候选对 / 测试对 | 1884 / 1884 |
+| 候选 / 邻近 / 实测 | 1892 / 140 / 2032 |
 | clash | **0** |
 | contained | **0** |
 | float | **0** |
 | unresolved | **0** |
-| contact | 5 |
-| gap | 1163 |
-| hidden_ok（组级 allow） | 716 |
+| contact | 12 |
+| gap | 1264 |
+| hidden_ok（组级 allow） | 756 |
 | verdict | **pass** |
 
 回执：reports/asm_scan.txt
@@ -62,25 +62,32 @@ v5 眼球/虹膜/眨眼盖用封闭实体，避免 v4 之前的 solidify 自交�
 - 8 个逻辑组；组级 allow max_depth 120 mm / max_volume 2e7。
 - 新增眼睑/眼球/虹膜/眨眼盖/睫毛的互叠登记在 P-Head 组内；证明没有未登记 clash/float，不是逐对工艺证书。
 
-## 5. 导出复验
-- GLB：175 GEO mesh、89 骨、1 skin、5 段 animation（FaceDemo/FaceDemoV5/Idle/SecondaryFlow/WingFlap）、7 个 morph 对象；重导入后 89 骨、5 Action、7 morph 均在；18 材质。
-- 角色 bbox：x ±1124.5 mm，y -182.7..+363.0，z 0..2176.3。
-- 重导入时 glTF importer 会额外生成骨骼显示 Icosphere helper；不在 175 GEO mesh 内。
-- FBX 19 MB，OBJ 4.3 MB + MTL 3.3 KB；md5 见 export/manifest.json。
-- glTF-Validator：插件 runner 返回 ok=false、info=null，外部 validator 未跑通；用 Blender 重导入替代。
+## 5. 前后复测与导出
 
-## 6. 视觉/面部 QC
-- 6 格面部：render/final/expression_sheet_v5.png（neutral / blink / surprise / squint / smile / 3/4 profile）。
-- 单张：render/face/v5_*.png；中性主图：render/final/expression.png。
-- 四视图/hero/portrait 已用 v5 眼睛重渲；转台/二次物理 MP4 也已重渲。
-- 绑定 8 格：render/rig/pose_sheet.png。
+| 指标 | v5（06b20dc） | v6 |
+|---|---:|---:|
+| audit_scene，启用自交 | pass | pass |
+| asm_scan | pass | pass |
+| 实测对数 | 1875 | 2032 |
+| 组内或组间允许重叠 | 712 | 756 |
+| 接触 / 间隙 | 4 / 1159 | 12 / 1264 |
+| 冲突 / 包含 / 浮空 / 未判定 | 0 / 0 / 0 / 0 | 0 / 0 / 0 / 0 |
+| asm_gate（严格） | pass，允许导出 | pass，允许导出 |
+| GLB 骨 / Action / morph 对象 | 89 / 5 / 7 | 89 / 5 / 7 |
+| FBX 骨 / Action / morph 对象 | 89 / 48 / 7 | 89 / 5 / 7 |
 
-### 视觉限制
-- 3D 眼从侧面有眼球体积，不是原画纯平面；风格化取舍。
-- blink 是隐藏眨眼盖 morph，不是连续眼睑皮肤；4 眼睑骨有权重但示例动作有限。
-- squint/wide_open 为眼睑片整体位移；嘴角只有 simple smile/open morph，无口腔内部。
-- 极端 IK 姿态仍有少量裙/鞋/袜穿插；二次物理无碰撞。
-- 背面头发高光偏整块。
+v5 历史回执列出的实测对数为 1884。本表取自相同环境重新打开已保存工程后的结果，基线文件见 [baseline_v5](baseline_v5)。两版均覆盖 175 个网格，分组、7 个接口、36 条允许重叠规则和上限未变。
+
+v5 的 FBX 重导入生成了 6 组动作，每组包括骨架和 7 个静态形态键数据块。v6 在导出进程中只遍历 5 个 Action，关闭额外 NLA 导出，保留骨骼关键帧，允许 Blender 简化恒零曲线。Blender 5.2 的 FBX 导出器在 All Actions 模式强制保留常量曲线，因此 work/export_v6.py 仅在本次调用期间覆盖该选项。更换 Blender 版本后请重跑验证。
+
+原文件保留 IK、驱动器和 5 段动作。导出前对 289 帧逐帧烘焙并比较 89 根骨骼的矩阵，最大元素误差 9.54 × 10⁻⁷。所有帧中 12 个形态键通道均为中性。验收使用全新空场景，GLB 导入关闭额外骨显示辅助球。两种格式都验证了骨架层级、动作名、7 个对象各自的键名与 4 张贴图。详见 [烘焙记录](bake_v6.json) 和 [重导入结果](verify_v6.json)。
+
+## 6. 视觉与表情
+
+- [8 格表情](../render/final/expression_sheet_v6.png)全部通过按钮驱动逻辑的 0、0.37、1 三档强度测试。逐一检查 12 个输出，包括切换后应归零的通道。强度为 1 时逐预设执行的 [audit_scene](presets_v6.json) 全部通过。
+- [原画对照](../render/final/compare_ref.png)、[四视图](../render/final/contact_sheet.png)、[绑定测试](../render/rig/pose_sheet.png)、转台与二次运动视频均已更新。
+- 仍使用 v5 的眨眼盖与简单嘴线，轻微微笑和张口没有口腔内部。三阶光照仅在 EEVEE 渲染中生效。验收不覆盖所有姿态间的布料碰撞。
 
 ## 7. 复现
-见 README.md §4 与 work/；数字对应 spec.json、reports/measures.json、reports/assembly.json、audit/scan/gate 回执、export/manifest.json。
+
+见 [README](../README.md#4-复现)。[文件清单](../export/manifest.json)包含交付件大小与校验值。
