@@ -42,29 +42,29 @@
     {
       "id": "clash_all",
       "state": "pass",
-      "reason": "扫了 175 件 / 2032 对候选：clash=0 contained=0 hidden_ok=756 contact=12 gap=1264 float=0 unresolved=0 → pass",
+      "reason": "扫了 175 件 / 2028 对候选：clash=0 contained=0 hidden_ok=756 contact=11 gap=1261 float=0 unresolved=0 → pass",
       "receipt": {
         "ok": true,
         "verdict": "pass",
         "counts": {
           "clash": 0,
           "hidden_ok": 756,
-          "contact": 12,
-          "gap": 1264,
+          "contact": 11,
+          "gap": 1261,
           "float": 0,
           "contained": 0,
           "unresolved": 0,
-          "gap_far": 13193,
-          "candidates": 1892,
-          "near_pairs": 140,
-          "tested": 2032,
+          "gap_far": 13197,
+          "candidates": 1891,
+          "near_pairs": 137,
+          "tested": 2028,
           "pairs_total": 15225
         },
         "coverage": {
           "objects": 175,
-          "aabb_pairs": 1892,
-          "near_pairs": 140,
-          "tested": 2032,
+          "aabb_pairs": 1891,
+          "near_pairs": 137,
+          "tested": 2028,
           "complete": true,
           "truncated": false,
           "budget_hit": false,
@@ -275,8 +275,8 @@
     "clash": 0,
     "contained": 0,
     "hidden_ok": 756,
-    "contact": 12,
-    "gap": 1264,
+    "contact": 11,
+    "gap": 1261,
     "unresolved": 0,
     "float": 0,
     "max_depth_mm": 73.8983
@@ -302,7 +302,7 @@
   "manifest": {
     "assembly": "Reinforce_Eins_TV",
     "sealed": false,
-    "manifest_md5": "ab4658abcf507f77353149a34ae680389d81fc0d43cfcefd933d6d44a215338e",
+    "manifest_md5": "d5bfb8cba59b85917e2c7ad390afebe7a8f2061fdb8130e9e49852625523fd9e",
     "counts": {
       "parts": 8,
       "interfaces": 7,
@@ -327,9 +327,9 @@
     "md_errors": {},
     "hidden_skipped": 0
   },
-  "receipt_md5": "dfbca37c2bee9f6caf77523659c6d6cb237b74dc077644a030b4c416d24f3a81",
+  "receipt_md5": "b7ddd5badf5a08f5277c1fdcc7e488d75555ab9005ec72f34cf1f162fd6893e9",
   "units": {
     "mm_per_unit": 1000.0
   },
-  "ms": 31296
+  "ms": 33516
 }

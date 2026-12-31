@@ -1,4 +1,4 @@
-# Reinforce Eins（TV版）· DSH × Blender 建模交付（v6 · 表情预设与三阶赛璐璐渲染）
+# Reinforce Eins（TV版）· DSH × Blender 建模交付（v6.1 · 后发、衣摆、眨眼与三阶赛璐璐）
 
 这是用 **Blender 5.2.2 + dsh-blender-plugin v3.0.6** 从零制作的《魔法少女リリカルなのはA's》角色 **Reinforce Eins（リインフォース）TV版** 风格化 3D 展示模型。
 
@@ -9,17 +9,23 @@
 
 - v6 在 v5 文件上原位修改，增加 8 个表情预设、强度控制与可选按钮面板，调整服饰、羽毛和发束，修复 FBX 重复生成 Action 的问题。
 
-![v6 主视觉](render/final/hero.png)
+- v6.1 原位分开七束后发，用右侧衣摆骨在五段动作中提前避让，修正双眼 blink 目标的厚度与覆盖范围。渲染采用单 Sun、冷色三阶和渲染专用描边。
+
+![v6.1 主视觉](render/v61/hero.png)
+
+**[v6.1 实施与验收报告](reports/v61/README.md)** · [半闭眼](render/v61/blink_half.png) · [30 帧对照](render/v61/rotation.png) · [局部慢转](render/v61/detail.mp4) · [整圈转台](render/v61/orbit.mp4)
 
 > 设计取向：TV 版（头侧羽饰、无高光红瞳、两对黑羽、黑裙金边）。不是 Movie 2nd A's，也不是 Reinforce II。
 
-## v6 后续研究
+## v6 历史研究（实施前）
 
 - [约束冲突与分阶段实施方案](reports/research_v6/constraints.md) 单独列出了需要先确认的形态键和拓扑变更。
 - [连续眼睑、口腔、分束与衣摆实验](reports/research_v6/README.md) 包含斜侧面眨眼图、289 帧相交统计与两条 IK 过渡对照。实验未写入交付模型。
-- 插件的基础网格审计通过，但 `blink=1` 时求值后的眨眼盖前后重合，每眼出现 96 个零面积三角形。原预设回执不能用于判断所有形变后的几何健康状况。
+- 原 v6 的基础网格审计通过，但 `blink=1` 时求值后的眨眼盖前后重合，每眼出现 96 个零面积三角形。v6.1 已消除这 192 个零面积三角形，见[形变后检查](reports/v61/blink.json)。
 
 ## 1. 先看什么
+
+当前效果请看 render/v61，下表中其他渲染目录保留旧版样张以供对照。
 
 | 文件 | 内容 |
 |---|---|
@@ -66,7 +72,7 @@
 
 每个通道的输出等于表中系数乘以强度，未列出的通道为 0。按钮保留当前强度。切换时不会清空姿态、切换动作或修改 Pupil、Lid、jaw、brow。给属性打关键帧时，建议对编号使用常量插值，对强度使用渐变。现有 5 段动作保留 v5 的骨骼动画。
 
-![预设实测](render/final/expression_sheet_v6.png)
+![v6 历史预设实测](render/final/expression_sheet_v6.png)
 
 ### 画面与服装
 
@@ -99,6 +105,8 @@ EEVEE 的光照分段仅在 Blender 内生效。GLB / FBX 使用 Principled 材�
 
 ## 3. 验收
 
+[当前 v6.1 回执和逐帧残留清单](reports/v61/README.md)涵盖 289 帧、双眼求值检查和 GLB / FBX 重导入。下表为历史数据。
+
 | 检查 | v5 复测 | v6 |
 |---|---|---|
 | audit_scene（含自交） | pass | pass |
@@ -121,29 +129,35 @@ set -e
 B=/Applications/Blender.app/Contents/MacOS/Blender
 MODEL=Reinforce_Eins_TV.blend
 
-# 仅在需要从 v5 重新生成 v6 时执行以下四行。已有 v6 可直接从检查开始。
-mkdir -p work/backup
-V5="$(mktemp -d ./work/backup/v5.XXXXXX)/v5.blend"
-git show "06b20dc:$MODEL" > "$V5"
-"$B" --factory-startup -b "$V5" --python-exit-code 1 -P work/upgrade_v6.py
+# 重新构建 v6.1 时执行。只复验当前文件时可跳到下方检查段。
+D=work/backup/v61
+mkdir -p "$D"
+git show "a0483f3:$MODEL" > "$D/v6.blend"
+run_blender() {
+    "$B" --factory-startup -b "$1" --python-exit-code 1 -P "$2" -- "$3"
+}
+run_blender "$D/v6.blend" work/upgrade_v61.py a1
+run_blender "$D/a1.blend" work/upgrade_v61.py a2
+run_blender "$D/a2.blend" work/upgrade_v61.py b
+run_blender "$D/b.blend" work/style_v61.py style
+run_blender "$D/v6.blend" work/verify_v61.py reference
+cp "$D/$MODEL" "$MODEL"
 
-# 检查、导出、空场景重导入。每次均从保存的 v6 文件启动。
-"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/make_manifest.py -P work/check_scene.py
-"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/check_expressions.py
-"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/export_v6.py
-"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/verify_v6.py
-
-# 预览和清单。只重渲静帧时可以去掉末尾的 -- --movies。
-"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/render_v6.py -P work/render_poses.py -P work/render_ik_tuned.py -- --movies
-python3 work/compose_v6.py
-python3 work/finalize_v6.py
+# 检查、烘焙导出、独立重导入。保留 v6 的原始 verify_v6.json 作对照。
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/make_manifest.py -P work/check_scene.py -P work/check_expressions.py
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/verify_v61.py -- validate
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/export_v6.py -- --v61
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/verify_v61.py -- imports
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/render_v61.py
+python3 work/compose_v61.py
+python3 work/finalize_v6.py --v61
 ```
 
 基线来自提交 `06b20dc` 的完整工程和原始导出件。复测时在独立的 v5 副本里放入 v6 的 work 脚本，先运行 `make_manifest.py`，再分别对 `check_scene.py` 和 `verify_v6.py` 传入 `-- --baseline`。请保留正式仓库的基线回执用于对照。
 
 ### v5 历史构建顺序
 
-以下仅用于查阅原始建模过程。旧的建模、渲染和导出脚本可能重建对象或保存旧状态，v6 迁移请使用上面的命令。
+以下仅用于查阅原始建模过程。旧的建模、渲染和导出脚本可能重建对象或保存旧状态，v6.1 迁移请使用上面的命令。
 
 1. build_body.py / build_head.py / build_hair.py
 2. build_outfit.py → fix_legwear.py

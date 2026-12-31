@@ -1,0 +1,100 @@
+{
+  "glb": {
+    "meshes": 175,
+    "bones": 89,
+    "textures": [
+      "M_Bolero",
+      "M_ClosedLash",
+      "M_Mantle",
+      "M_Peplum"
+    ],
+    "hierarchy_matches": true,
+    "actions": 5,
+    "names": [
+      "FaceDemo",
+      "FaceDemoV5",
+      "Idle",
+      "SecondaryFlow",
+      "WingFlap"
+    ],
+    "morph_objects": 7,
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    },
+    "triangles": 66916
+  },
+  "fbx": {
+    "meshes": 175,
+    "bones": 89,
+    "textures": [
+      "M_Bolero",
+      "M_ClosedLash",
+      "M_Mantle",
+      "M_Peplum"
+    ],
+    "hierarchy_matches": true,
+    "actions": 5,
+    "names": [
+      "RIG-Reinforce|RIG-Reinforce|FaceDemo",
+      "RIG-Reinforce|RIG-Reinforce|FaceDemoV5",
+      "RIG-Reinforce|RIG-Reinforce|Idle",
+      "RIG-Reinforce|RIG-Reinforce|SecondaryFlow",
+      "RIG-Reinforce|RIG-Reinforce|WingFlap"
+    ],
+    "morph_objects": 7,
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    },
+    "triangles": 66916
+  }
+}

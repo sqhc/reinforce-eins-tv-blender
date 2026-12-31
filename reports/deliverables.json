@@ -1,6 +1,6 @@
 {
   "name": "Reinforce_Eins_TV",
-  "version": 6,
+  "version": 6.1,
   "units": "mm",
   "coordinate": {
     "up": "Z",
@@ -16,12 +16,12 @@
   ],
   "files": {
     "README.md": {
-      "bytes": 11695,
-      "md5": "b5fd7c709729fbc3c9427801eadce311"
+      "bytes": 12592,
+      "md5": "187baa963817dcfbe12aff0c19561635"
     },
     "Reinforce_Eins_TV.blend": {
-      "bytes": 1088763,
-      "md5": "9f5572eaa2e9e0d6b3f08aed0f94caf3"
+      "bytes": 1154662,
+      "md5": "e9c2e0d6073d123ac2a1de1fc6142123"
     },
     "design_preview_eye_v5.md": {
       "bytes": 1167,
@@ -44,20 +44,20 @@
       "md5": "dc6c429efba42efa510d4bf3f6e9f95d"
     },
     "export/Reinforce_Eins_TV.fbx": {
-      "bytes": 19055596,
-      "md5": "c676c8e3d2ed7ec3a831c04f6ce0b6b3"
+      "bytes": 19070972,
+      "md5": "2b2460aad6fcd4750d2161e42bbf298f"
     },
     "export/Reinforce_Eins_TV.glb": {
-      "bytes": 2512280,
-      "md5": "3a5982e497194f1a1e7b9e4cb2f73f1f"
+      "bytes": 2524688,
+      "md5": "eea89935c837873be99dca7002ca25ee"
     },
     "export/Reinforce_Eins_TV.mtl": {
       "bytes": 4199,
       "md5": "55dff7a3d9cf6c29fbe37e78408d2d2e"
     },
     "export/Reinforce_Eins_TV.obj": {
-      "bytes": 4674586,
-      "md5": "c81ca0a6c413429ee400e5002b391d3b"
+      "bytes": 4674584,
+      "md5": "48041db1957e15d8f91ffcfc1460337f"
     },
     "render/anim/secondary.mp4": {
       "bytes": 224290,
@@ -207,17 +207,45 @@
       "bytes": 836254,
       "md5": "3615c31465e93068b76cf371251f7011"
     },
+    "render/v61/blink_full.png": {
+      "bytes": 1264838,
+      "md5": "41993f4591462f6b7307205ed448aab8"
+    },
+    "render/v61/blink_half.png": {
+      "bytes": 1274315,
+      "md5": "2a2293b4b2aa22824f7efb215d1fcb54"
+    },
+    "render/v61/detail.mp4": {
+      "bytes": 532403,
+      "md5": "313f142112c4f0b3ab2665fba538bccd"
+    },
+    "render/v61/hero.png": {
+      "bytes": 3197765,
+      "md5": "cb4bceb4f58045e105f2a844d192c889"
+    },
+    "render/v61/neutral.png": {
+      "bytes": 1273030,
+      "md5": "056f445ae3d8fc75d2a83957d9a80575"
+    },
+    "render/v61/orbit.mp4": {
+      "bytes": 858352,
+      "md5": "ef7dbd33e8bc28459ac365b0bc236118"
+    },
+    "render/v61/rotation.png": {
+      "bytes": 837158,
+      "md5": "35efe5019349f506777032718adef3f7"
+    },
     "reports/asm_gate.txt": {
       "bytes": 9021,
-      "md5": "62902081f7d1533b03bc2d9e4b51cf3e"
+      "md5": "962b6f8ebad934b31564b807b05dfde3"
     },
     "reports/asm_scan.txt": {
       "bytes": 10528,
-      "md5": "f679b20cf908c84a37de3f6b41ed5f0a"
+      "md5": "ecf7ad156d0c7d51efb50de469311eab"
     },
     "reports/assembly.json": {
       "bytes": 19865,
-      "md5": "aa1350a1840b4dfec9a076d1cecefaa3"
+      "md5": "da069451d3124e8d054fd4f9ef3da8e7"
     },
     "reports/audit_scene.txt": {
       "bytes": 15207,
@@ -260,8 +288,8 @@
       "md5": "937abbef01e650aad8659dfdaa581c66"
     },
     "reports/qc_report.md": {
-      "bytes": 4895,
-      "md5": "0db229dab701f23ccc7f1c1bb6a7187a"
+      "bytes": 5009,
+      "md5": "737ba3e9f1a3a2c8d4d371ccce70692b"
     },
     "reports/research_v6/README.md": {
       "bytes": 7936,
@@ -286,6 +314,42 @@
     "reports/rig_report.md": {
       "bytes": 3006,
       "md5": "c4d970c48a486c5d65613fc56a43672c"
+    },
+    "reports/v61/README.md": {
+      "bytes": 6289,
+      "md5": "1ca276be4a4f543bbf2cb8a9b8fa7e42"
+    },
+    "reports/v61/after.json": {
+      "bytes": 12734,
+      "md5": "db874fbdc454e6a9b2d08f9e22ba5fa7"
+    },
+    "reports/v61/bake.json": {
+      "bytes": 94,
+      "md5": "1a9f0a4762c9f232fda56da3d5304acc"
+    },
+    "reports/v61/before.json": {
+      "bytes": 15533,
+      "md5": "d28ba1e72830cc48779422bee026466f"
+    },
+    "reports/v61/blink.json": {
+      "bytes": 3465,
+      "md5": "2de0cf9880e54304a440726fb4bd1c0a"
+    },
+    "reports/v61/expected.json": {
+      "bytes": 1686,
+      "md5": "9042d7cca578134a6d1686a0c063bbe4"
+    },
+    "reports/v61/hair.json": {
+      "bytes": 209,
+      "md5": "df690324a7dd58a85630e6a688cee028"
+    },
+    "reports/v61/imports.json": {
+      "bytes": 1831,
+      "md5": "d3dc9b806cb1a27d2567b5ecec3c922d"
+    },
+    "reports/v61/scene.json": {
+      "bytes": 7786,
+      "md5": "0e27aa784658fdb0e13e6c982e76ff11"
     },
     "reports/verify_v6.json": {
       "bytes": 3561,
@@ -379,6 +443,10 @@
       "bytes": 2150,
       "md5": "6014614da608638a4b7f6d2ea31e4b80"
     },
+    "work/compose_v61.py": {
+      "bytes": 1216,
+      "md5": "8f5ede89d8230d33de8b574c8527ad9f"
+    },
     "work/export_assets_final.py": {
       "bytes": 2077,
       "md5": "4c78c043d59fdf44cd7859f09b66cc2a"
@@ -388,8 +456,8 @@
       "md5": "3bc8cb221d64448cff57216582094d75"
     },
     "work/export_v6.py": {
-      "bytes": 6268,
-      "md5": "3f1c117852d0a60dc492b837609d412e"
+      "bytes": 6964,
+      "md5": "4e8f11aa767fddcdbee2f7a2989477c0"
     },
     "work/expressions.py": {
       "bytes": 3270,
@@ -400,8 +468,8 @@
       "md5": "f9d7cb85cde4a20a1d154e48444279f8"
     },
     "work/finalize_v6.py": {
-      "bytes": 2075,
-      "md5": "594db8fd660f9851200557b54dd753df"
+      "bytes": 2667,
+      "md5": "e0828bef3796a55d1b2e17c90a27bcc5"
     },
     "work/fix_legwear.py": {
       "bytes": 5523,
@@ -451,6 +519,10 @@
       "bytes": 2559,
       "md5": "73480bb2355574f067d198d52820aecb"
     },
+    "work/render_v61.py": {
+      "bytes": 1793,
+      "md5": "290bc8b15d0145f1f864820164364380"
+    },
     "work/research_v6.py": {
       "bytes": 13954,
       "md5": "3cb7b6037ca0dbc8ca3438cd8e66f195"
@@ -475,13 +547,25 @@
       "bytes": 12083,
       "md5": "0e7396ac183e0f36023767a44d0db0fe"
     },
+    "work/style_v61.py": {
+      "bytes": 3487,
+      "md5": "2d24bcd300f8b11b3e2679f3b5b5564c"
+    },
     "work/upgrade_v6.py": {
       "bytes": 892,
       "md5": "ad71f5175132a42fe9a39149a40b55c4"
     },
+    "work/upgrade_v61.py": {
+      "bytes": 7287,
+      "md5": "5dd5d3a1a8da81b7989aa39299920e33"
+    },
     "work/verify_v6.py": {
       "bytes": 5009,
       "md5": "241c01beaf0f9a07fd4effba2764a7b1"
+    },
+    "work/verify_v61.py": {
+      "bytes": 5435,
+      "md5": "286b5b2ddbeb368630ea93d1ebdf8849"
     },
     "work/write_spec.py": {
       "bytes": 2597,

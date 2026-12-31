@@ -1,0 +1,16 @@
+{
+  "pairs": 11,
+  "triangle_pairs": 498,
+  "self_hits": 0,
+  "back_coat_pairs": 6,
+  "overlap_mm": [
+    16.51,
+    17.79,
+    18.29,
+    18.29,
+    17.79,
+    16.51
+  ],
+  "spread_mm": 36,
+  "taper": 0.32
+}

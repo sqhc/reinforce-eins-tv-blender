@@ -1,0 +1,309 @@
+{
+  "scene": {
+    "objects": "282a3ac6ba68154dedf02895786cb1d20e41333a5e1ddd9cba5d6d771625965c",
+    "meshes": 175,
+    "bones": 89,
+    "hierarchy": "ccbb8a4f56243eea70b3765535dc80bea39ed1ffa55ef20954dfec97cfc8df37",
+    "topology": "470d77e645fab61ef7edb0a91ea3bdc082679e503748cdd9b730252c5c492a8c",
+    "skin": "9608ff0c1be458025b0370d09176bea293ddc81511fee8821403c4c9189d4283",
+    "actions": {
+      "FaceDemo": "73cf40f3f0d99a4ba3f3b5ca536afe33f352fdef56ecfe52ce481904050f69ad",
+      "FaceDemoV5": "8868e31fbbb9b0bb99b2e4a63be66924bf2b9bbd8790ac5b98892a6cfc32bfbd",
+      "Idle": "7141a46fea73f9f26aca75d82b7c0d524a05bb746dd364a9e4bf855641c7ab32",
+      "SecondaryFlow": "7217d65de5820dadb744efcf525381250d8df06b0df2718cb64b8aaaf4b0ced5",
+      "WingFlap": "ab6967e8c44b3894df57108a16ca184df8586930e5e9d242e9de2f674c9b0e4f"
+    },
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    },
+    "shapes": "c2ceb1383ff4a685b84400b709fff963aa469afdc1fa2b6ebcdc103fe7548416"
+  },
+  "vertices": 33760,
+  "coords": "e7bfac8183de073e0babe8bbd7ca043983bf2862afc93ca172e5acd7652c29a5",
+  "drivers": "7e7a2f0d999af4a94a9491e2e8957b492e0040861e4588164d5657762bcffe55",
+  "skin_excluding_outline": "25dc62cfbd440624f471f0c7d6c2830c4a7e94a9778856876fb0581d9078116e",
+  "style": {
+    "shadows_linear_rgb": {
+      "M_AntiqueGold": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Bolero": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Boot": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Brow": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_ClosedLash": [
+        0.74,
+        0.66,
+        0.88
+      ],
+      "M_CoatLining": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Dress": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Dress2": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_EyeWhite": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Gold": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Hair": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_HeadFeather": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Iris": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Lash": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Mantle": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Mouth": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Peplum": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Pupil": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Skin": [
+        0.74,
+        0.66,
+        0.88
+      ],
+      "M_Stocking": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_White": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_Wing": [
+        0.34,
+        0.36,
+        0.48
+      ],
+      "M_WingCovert": [
+        0.34,
+        0.36,
+        0.48
+      ]
+    },
+    "solidify_m": {
+      "GEO-Head": -0.0024,
+      "GEO-Hair_Cap": -0.0022,
+      "GEO-Hair_Bang_0": -0.0022,
+      "GEO-Hair_Bang_1": -0.0022,
+      "GEO-Hair_Bang_2": -0.0022,
+      "GEO-Hair_Bang_3": -0.0022,
+      "GEO-Hair_Bang_4": -0.0022,
+      "GEO-Hair_Bang_5": -0.0022,
+      "GEO-Hair_Side_L_0": -0.0022,
+      "GEO-Hair_Side_L_1": -0.0022,
+      "GEO-Hair_Side_R_0": -0.0022,
+      "GEO-Hair_Side_R_1": -0.0022,
+      "GEO-Hair_Back_0": -0.0022,
+      "GEO-Hair_Back_1": -0.0022,
+      "GEO-Hair_Back_2": -0.0022,
+      "GEO-Hair_Back_3": -0.0022,
+      "GEO-Hair_Back_4": -0.0022,
+      "GEO-Hair_Back_5": -0.0022,
+      "GEO-Hair_Back_6": -0.0022,
+      "GEO-Hair_Front_L": -0.0022,
+      "GEO-Hair_Front_R": -0.0022,
+      "GEO-Hair_Feather_0": -0.0022,
+      "GEO-Hair_Feather_1": -0.0022,
+      "GEO-Hair_Feather_2": -0.0022,
+      "GEO-Dress_Skirt": -0.0028,
+      "GEO-Coat_Back_L": -0.0032,
+      "GEO-Coat_Side_L": -0.0032,
+      "GEO-Coat_Back_R": -0.0032,
+      "GEO-Coat_Side_R": -0.0032,
+      "GEO-Wing_Upper_L_Backing": -0.0025,
+      "GEO-Wing_Lower_L_Backing": -0.0025,
+      "GEO-Wing_Upper_L_F00": -0.0025,
+      "GEO-Wing_Upper_L_F01": -0.0025,
+      "GEO-Wing_Upper_L_F02": -0.0025,
+      "GEO-Wing_Upper_L_F03": -0.0025,
+      "GEO-Wing_Upper_L_F04": -0.0025,
+      "GEO-Wing_Upper_L_F05": -0.0025,
+      "GEO-Wing_Upper_L_F06": -0.0025,
+      "GEO-Wing_Upper_L_F07": -0.0025,
+      "GEO-Wing_Upper_L_F08": -0.0025,
+      "GEO-Wing_Upper_L_F09": -0.0025,
+      "GEO-Wing_Upper_L_F10": -0.0025,
+      "GEO-Wing_Upper_L_F11": -0.0025,
+      "GEO-Wing_Upper_L_F12": -0.0025,
+      "GEO-Wing_Upper_L_C00": -0.0025,
+      "GEO-Wing_Upper_L_C01": -0.0025,
+      "GEO-Wing_Upper_L_C02": -0.0025,
+      "GEO-Wing_Upper_L_C03": -0.0025,
+      "GEO-Wing_Upper_L_C04": -0.0025,
+      "GEO-Wing_Upper_L_C05": -0.0025,
+      "GEO-Wing_Lower_L_F00": -0.0025,
+      "GEO-Wing_Lower_L_F01": -0.0025,
+      "GEO-Wing_Lower_L_F02": -0.0025,
+      "GEO-Wing_Lower_L_F03": -0.0025,
+      "GEO-Wing_Lower_L_F04": -0.0025,
+      "GEO-Wing_Lower_L_F05": -0.0025,
+      "GEO-Wing_Lower_L_F06": -0.0025,
+      "GEO-Wing_Lower_L_F07": -0.0025,
+      "GEO-Wing_Lower_L_F08": -0.0025,
+      "GEO-Wing_Lower_L_F09": -0.0025,
+      "GEO-Wing_Lower_L_F10": -0.0025,
+      "GEO-Wing_Lower_L_C00": -0.0025,
+      "GEO-Wing_Lower_L_C01": -0.0025,
+      "GEO-Wing_Lower_L_C02": -0.0025,
+      "GEO-Wing_Lower_L_C03": -0.0025,
+      "GEO-Wing_Lower_L_C04": -0.0025,
+      "GEO-Wing_Upper_R_Backing": -0.0025,
+      "GEO-Wing_Lower_R_Backing": -0.0025,
+      "GEO-Wing_Upper_R_F00": -0.0025,
+      "GEO-Wing_Upper_R_F01": -0.0025,
+      "GEO-Wing_Upper_R_F02": -0.0025,
+      "GEO-Wing_Upper_R_F03": -0.0025,
+      "GEO-Wing_Upper_R_F04": -0.0025,
+      "GEO-Wing_Upper_R_F05": -0.0025,
+      "GEO-Wing_Upper_R_F06": -0.0025,
+      "GEO-Wing_Upper_R_F07": -0.0025,
+      "GEO-Wing_Upper_R_F08": -0.0025,
+      "GEO-Wing_Upper_R_F09": -0.0025,
+      "GEO-Wing_Upper_R_F10": -0.0025,
+      "GEO-Wing_Upper_R_F11": -0.0025,
+      "GEO-Wing_Upper_R_F12": -0.0025,
+      "GEO-Wing_Upper_R_C00": -0.0025,
+      "GEO-Wing_Upper_R_C01": -0.0025,
+      "GEO-Wing_Upper_R_C02": -0.0025,
+      "GEO-Wing_Upper_R_C03": -0.0025,
+      "GEO-Wing_Upper_R_C04": -0.0025,
+      "GEO-Wing_Upper_R_C05": -0.0025,
+      "GEO-Wing_Lower_R_F00": -0.0025,
+      "GEO-Wing_Lower_R_F01": -0.0025,
+      "GEO-Wing_Lower_R_F02": -0.0025,
+      "GEO-Wing_Lower_R_F03": -0.0025,
+      "GEO-Wing_Lower_R_F04": -0.0025,
+      "GEO-Wing_Lower_R_F05": -0.0025,
+      "GEO-Wing_Lower_R_F06": -0.0025,
+      "GEO-Wing_Lower_R_F07": -0.0025,
+      "GEO-Wing_Lower_R_F08": -0.0025,
+      "GEO-Wing_Lower_R_F09": -0.0025,
+      "GEO-Wing_Lower_R_F10": -0.0025,
+      "GEO-Wing_Lower_R_C00": -0.0025,
+      "GEO-Wing_Lower_R_C01": -0.0025,
+      "GEO-Wing_Lower_R_C02": -0.0025,
+      "GEO-Wing_Lower_R_C03": -0.0025,
+      "GEO-Wing_Lower_R_C04": -0.0025
+    },
+    "lights": [
+      [
+        "LGT_Key",
+        "SUN"
+      ]
+    ],
+    "filter_px": 2.0,
+    "samples": 64,
+    "view": "Standard"
+  },
+  "presets": {
+    "Neutral": {},
+    "Blink": {
+      "blink": 1.0
+    },
+    "Squint": {
+      "squint": 1.0
+    },
+    "Wide": {
+      "wide_open": 1.0
+    },
+    "Smile": {
+      "smile": 1.0
+    },
+    "Open": {
+      "open": 1.0
+    },
+    "Joy": {
+      "smile": 1.0,
+      "squint": 0.5
+    },
+    "Surprise": {
+      "wide_open": 1.0,
+      "open": 0.8
+    }
+  }
+}

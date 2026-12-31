@@ -1,0 +1,50 @@
+{
+  "scene": {
+    "objects": "282a3ac6ba68154dedf02895786cb1d20e41333a5e1ddd9cba5d6d771625965c",
+    "meshes": 175,
+    "bones": 89,
+    "hierarchy": "ccbb8a4f56243eea70b3765535dc80bea39ed1ffa55ef20954dfec97cfc8df37",
+    "topology": "470d77e645fab61ef7edb0a91ea3bdc082679e503748cdd9b730252c5c492a8c",
+    "skin": "9608ff0c1be458025b0370d09176bea293ddc81511fee8821403c4c9189d4283",
+    "actions": {
+      "FaceDemo": "73cf40f3f0d99a4ba3f3b5ca536afe33f352fdef56ecfe52ce481904050f69ad",
+      "FaceDemoV5": "8868e31fbbb9b0bb99b2e4a63be66924bf2b9bbd8790ac5b98892a6cfc32bfbd",
+      "Idle": "7141a46fea73f9f26aca75d82b7c0d524a05bb746dd364a9e4bf855641c7ab32",
+      "SecondaryFlow": "7217d65de5820dadb744efcf525381250d8df06b0df2718cb64b8aaaf4b0ced5",
+      "WingFlap": "ab6967e8c44b3894df57108a16ca184df8586930e5e9d242e9de2f674c9b0e4f"
+    },
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    },
+    "shapes": "c2ceb1383ff4a685b84400b709fff963aa469afdc1fa2b6ebcdc103fe7548416"
+  },
+  "vertices": 33760,
+  "coords": "e7bfac8183de073e0babe8bbd7ca043983bf2862afc93ca172e5acd7652c29a5",
+  "drivers": "7e7a2f0d999af4a94a9491e2e8957b492e0040861e4588164d5657762bcffe55",
+  "skin_excluding_outline": "25dc62cfbd440624f471f0c7d6c2830c4a7e94a9778856876fb0581d9078116e"
+}

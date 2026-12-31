@@ -20,7 +20,13 @@ stem = "Reinforce_Eins_TV"
 
 
 def preflight():
-    assert snapshot() == json.loads((BASE / "verify.json").read_text())["scene"]
+    if "--v61" in sys.argv:
+        import verify_v61
+        assert verify_v61.contract() == verify_v61.read("expected")
+        assert verify_v61.render_contract()
+        assert not any(p[k] for p in verify_v61.read("after").values() for k in verify_v61.u.TARGETS)
+    else:
+        assert snapshot() == json.loads((BASE / "verify.json").read_text())["scene"]
     manifest = ROOT / "reports/assembly.json"
     file_hash = hashlib.sha256(Path(bpy.data.filepath).read_bytes()).hexdigest()
     assert all(p["file_md5"] == file_hash for p in json.loads(manifest.read_text())["parts"])
@@ -133,7 +139,14 @@ def export():
 
 
 preflight()
+if "--v61" in sys.argv:
+    # The negative solidify hull is a render effect, never part of a skinned export.
+    for obj in scene.objects:
+        if "TV Ink" in obj.modifiers:
+            obj.modifiers["TV Ink"].show_render = False
+            assert obj.data.materials[-1].name == "TV Ink"
+            obj.data.materials.pop(index=len(obj.data.materials)-1)
 metrics = bake()
 portable_materials()
 export()
-(ROOT / "reports/bake_v6.json").write_text(json.dumps(metrics, indent=2)+"\n")
+(ROOT / ("reports/v61/bake.json" if "--v61" in sys.argv else "reports/bake_v6.json")).write_text(json.dumps(metrics, indent=2)+"\n")
