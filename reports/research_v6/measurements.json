@@ -1,0 +1,3241 @@
+{
+  "blender": "5.2.2 LTS",
+  "blend_sha256": "aaa2ba1d016baa6c3426d10dd544ef17c7f8ab96eb0c50aa01c460825e75eea8",
+  "face": {
+    "keys": {
+      "GEO-BlinkLid_L": {
+        "blink": {
+          "vertices": 578,
+          "max_mm": 22.0,
+          "dz_mm": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "GEO-BlinkLid_R": {
+        "blink": {
+          "vertices": 578,
+          "max_mm": 22.0,
+          "dz_mm": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "GEO-Eyelid_Dn_L": {
+        "squint": {
+          "vertices": 200,
+          "max_mm": 2.154,
+          "dz_mm": [
+            2.0,
+            2.0
+          ]
+        },
+        "wide_open": {
+          "vertices": 200,
+          "max_mm": 2.088,
+          "dz_mm": [
+            -2.0,
+            -2.0
+          ]
+        }
+      },
+      "GEO-Eyelid_Dn_R": {
+        "squint": {
+          "vertices": 200,
+          "max_mm": 2.154,
+          "dz_mm": [
+            2.0,
+            2.0
+          ]
+        },
+        "wide_open": {
+          "vertices": 200,
+          "max_mm": 2.088,
+          "dz_mm": [
+            -2.0,
+            -2.0
+          ]
+        }
+      },
+      "GEO-Eyelid_Up_L": {
+        "squint": {
+          "vertices": 200,
+          "max_mm": 4.1231,
+          "dz_mm": [
+            -3.9999,
+            -3.9999
+          ]
+        },
+        "wide_open": {
+          "vertices": 200,
+          "max_mm": 3.1049,
+          "dz_mm": [
+            3.0,
+            3.0
+          ]
+        }
+      },
+      "GEO-Eyelid_Up_R": {
+        "squint": {
+          "vertices": 200,
+          "max_mm": 4.1231,
+          "dz_mm": [
+            -3.9999,
+            -3.9999
+          ]
+        },
+        "wide_open": {
+          "vertices": 200,
+          "max_mm": 3.1049,
+          "dz_mm": [
+            3.0,
+            3.0
+          ]
+        }
+      },
+      "GEO-Mouth": {
+        "smile": {
+          "vertices": 72,
+          "max_mm": 2.6,
+          "dz_mm": [
+            0.0,
+            2.6
+          ]
+        },
+        "open": {
+          "vertices": 72,
+          "max_mm": 3.4,
+          "dz_mm": [
+            -3.4,
+            0.0
+          ]
+        }
+      }
+    },
+    "blink_strength": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "visible_eye": {
+      "0": {
+        "L": {
+          "open_rays": 2338,
+          "percent": [
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            99.91,
+            98.16,
+            95.0,
+            90.63,
+            84.26,
+            74.34,
+            65.65,
+            37.34,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "R": {
+          "open_rays": 2334,
+          "percent": [
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            99.91,
+            98.24,
+            95.16,
+            90.79,
+            84.4,
+            74.46,
+            65.77,
+            37.4,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "30": {
+        "L": {
+          "open_rays": 2349,
+          "percent": [
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            99.57,
+            97.57,
+            93.74,
+            87.99,
+            81.44,
+            75.1,
+            67.13,
+            60.03,
+            36.4,
+            6.81,
+            8.94,
+            10.98,
+            13.37
+          ]
+        },
+        "R": {
+          "open_rays": 1820,
+          "percent": [
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            99.95,
+            98.63,
+            95.0,
+            89.67,
+            80.05,
+            72.69,
+            41.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "card": {
+      "L": [
+        {
+          "strength": 0,
+          "y_span_mm": 1.0,
+          "distinct_points": 578,
+          "zero_area_triangles": 0
+        },
+        {
+          "strength": 0.85,
+          "y_span_mm": 0.15,
+          "distinct_points": 578,
+          "zero_area_triangles": 0
+        },
+        {
+          "strength": 0.9,
+          "y_span_mm": 0.1,
+          "distinct_points": 578,
+          "zero_area_triangles": 0
+        },
+        {
+          "strength": 0.95,
+          "y_span_mm": 0.05,
+          "distinct_points": 578,
+          "zero_area_triangles": 0
+        },
+        {
+          "strength": 1,
+          "y_span_mm": 0.0,
+          "distinct_points": 289,
+          "zero_area_triangles": 96
+        }
+      ],
+      "R": [
+        {
+          "strength": 0,
+          "y_span_mm": 1.0,
+          "distinct_points": 578,
+          "zero_area_triangles": 0
+        },
+        {
+          "strength": 0.85,
+          "y_span_mm": 0.15,
+          "distinct_points": 578,
+          "zero_area_triangles": 0
+        },
+        {
+          "strength": 0.9,
+          "y_span_mm": 0.1,
+          "distinct_points": 578,
+          "zero_area_triangles": 0
+        },
+        {
+          "strength": 0.95,
+          "y_span_mm": 0.05,
+          "distinct_points": 578,
+          "zero_area_triangles": 0
+        },
+        {
+          "strength": 1,
+          "y_span_mm": 0.0,
+          "distinct_points": 289,
+          "zero_area_triangles": 96
+        }
+      ]
+    },
+    "mouth_faces": 66,
+    "mouth_materials": [
+      "M_Mouth"
+    ],
+    "head_has_keys": false,
+    "jaw_weights": [
+      0.85
+    ]
+  },
+  "hair": {
+    "counts": {
+      "Back": 7,
+      "Bang": 6,
+      "Cap": 1,
+      "Feather": 3,
+      "Front": 2,
+      "Side": 4
+    },
+    "back_groups": [
+      "hair_back_01",
+      "hair_back_02",
+      "hair_back_03",
+      "head"
+    ],
+    "trials": [
+      {
+        "outer_tip_shift_mm": 0,
+        "taper": 0,
+        "pairs": 11,
+        "triangle_pairs": 585,
+        "ring6_x_gap_mm": [
+          -37.1,
+          -38.15,
+          -38.56,
+          -38.56,
+          -38.15,
+          -37.1
+        ],
+        "self_hits": 0,
+        "back_coat_pairs": 8
+      },
+      {
+        "outer_tip_shift_mm": 18,
+        "taper": 0.18,
+        "pairs": 11,
+        "triangle_pairs": 508,
+        "ring6_x_gap_mm": [
+          -25.88,
+          -27.07,
+          -27.55,
+          -27.55,
+          -27.07,
+          -25.88
+        ],
+        "self_hits": 0,
+        "back_coat_pairs": 8
+      },
+      {
+        "outer_tip_shift_mm": 36,
+        "taper": 0.32,
+        "pairs": 11,
+        "triangle_pairs": 500,
+        "ring6_x_gap_mm": [
+          -16.48,
+          -17.77,
+          -18.31,
+          -18.31,
+          -17.77,
+          -16.48
+        ],
+        "self_hits": 0,
+        "back_coat_pairs": 6
+      },
+      {
+        "outer_tip_shift_mm": 54,
+        "taper": 0.45,
+        "pairs": 9,
+        "triangle_pairs": 428,
+        "ring6_x_gap_mm": [
+          -7.53,
+          -8.92,
+          -9.51,
+          -9.51,
+          -8.92,
+          -7.53
+        ],
+        "self_hits": 0,
+        "back_coat_pairs": 6
+      }
+    ]
+  },
+  "garments": {
+    "garments": [
+      "Dress_Skirt",
+      "Coat_Back_L",
+      "Coat_Back_R",
+      "Coat_Side_L",
+      "Coat_Side_R"
+    ],
+    "limbs": [
+      "Leg_L",
+      "Leg_R",
+      "Stocking_Long_R",
+      "Sock_Short_L",
+      "Shoe_L",
+      "Shoe_R"
+    ],
+    "actions": {
+      "FaceDemo": {
+        "frames": 48,
+        "overlaps": {
+          "Coat_Side_R/Stocking_Long_R": {
+            "frames": 48,
+            "peak": 16,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Back_L": {
+            "frames": 48,
+            "peak": 48,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Back_R": {
+            "frames": 48,
+            "peak": 38,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_L": {
+            "frames": 48,
+            "peak": 66,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_R": {
+            "frames": 48,
+            "peak": 96,
+            "first_peak": 1
+          }
+        },
+        "offset_mm": {
+          "0": {
+            "leg": 0,
+            "stocking": 48,
+            "back_panel": 0
+          },
+          "5": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "10": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "15": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "20": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "25": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "30": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "35": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "40": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          }
+        }
+      },
+      "FaceDemoV5": {
+        "frames": 42,
+        "overlaps": {
+          "Coat_Side_R/Stocking_Long_R": {
+            "frames": 42,
+            "peak": 16,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Back_L": {
+            "frames": 42,
+            "peak": 48,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Back_R": {
+            "frames": 42,
+            "peak": 38,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_L": {
+            "frames": 42,
+            "peak": 66,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_R": {
+            "frames": 42,
+            "peak": 96,
+            "first_peak": 1
+          }
+        },
+        "offset_mm": {
+          "0": {
+            "leg": 0,
+            "stocking": 42,
+            "back_panel": 0
+          },
+          "5": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "10": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "15": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "20": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "25": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "30": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "35": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "40": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          }
+        }
+      },
+      "Idle": {
+        "frames": 72,
+        "overlaps": {
+          "Coat_Side_R/Stocking_Long_R": {
+            "frames": 72,
+            "peak": 16,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Back_L": {
+            "frames": 72,
+            "peak": 46,
+            "first_peak": 37
+          },
+          "Dress_Skirt/Coat_Back_R": {
+            "frames": 72,
+            "peak": 36,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_L": {
+            "frames": 72,
+            "peak": 66,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_R": {
+            "frames": 72,
+            "peak": 96,
+            "first_peak": 1
+          }
+        },
+        "offset_mm": {
+          "0": {
+            "leg": 0,
+            "stocking": 72,
+            "back_panel": 0
+          },
+          "5": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "10": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "15": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "20": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "25": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "30": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "35": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "40": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          }
+        }
+      },
+      "SecondaryFlow": {
+        "frames": 96,
+        "overlaps": {
+          "Coat_Side_R/Stocking_Long_R": {
+            "frames": 60,
+            "peak": 24,
+            "first_peak": 14
+          },
+          "Dress_Skirt/Coat_Back_L": {
+            "frames": 81,
+            "peak": 68,
+            "first_peak": 32
+          },
+          "Dress_Skirt/Coat_Back_R": {
+            "frames": 86,
+            "peak": 58,
+            "first_peak": 30
+          },
+          "Dress_Skirt/Coat_Side_L": {
+            "frames": 96,
+            "peak": 66,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_R": {
+            "frames": 96,
+            "peak": 96,
+            "first_peak": 1
+          },
+          "Coat_Side_R/Leg_R": {
+            "frames": 22,
+            "peak": 8,
+            "first_peak": 81
+          },
+          "Coat_Back_R/Coat_Side_R": {
+            "frames": 18,
+            "peak": 30,
+            "first_peak": 38
+          },
+          "Coat_Back_L/Coat_Side_L": {
+            "frames": 19,
+            "peak": 58,
+            "first_peak": 44
+          }
+        },
+        "offset_mm": {
+          "0": {
+            "leg": 22,
+            "stocking": 60,
+            "back_panel": 18
+          },
+          "5": {
+            "leg": 0,
+            "stocking": 49,
+            "back_panel": 15
+          },
+          "10": {
+            "leg": 0,
+            "stocking": 22,
+            "back_panel": 13
+          },
+          "15": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 11
+          },
+          "20": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 9
+          },
+          "25": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 7
+          },
+          "30": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 5
+          },
+          "35": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 1
+          },
+          "40": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          }
+        }
+      },
+      "WingFlap": {
+        "frames": 31,
+        "overlaps": {
+          "Coat_Side_R/Stocking_Long_R": {
+            "frames": 31,
+            "peak": 20,
+            "first_peak": 5
+          },
+          "Dress_Skirt/Coat_Back_L": {
+            "frames": 31,
+            "peak": 40,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Back_R": {
+            "frames": 31,
+            "peak": 34,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_L": {
+            "frames": 31,
+            "peak": 66,
+            "first_peak": 1
+          },
+          "Dress_Skirt/Coat_Side_R": {
+            "frames": 31,
+            "peak": 96,
+            "first_peak": 1
+          }
+        },
+        "offset_mm": {
+          "0": {
+            "leg": 0,
+            "stocking": 31,
+            "back_panel": 0
+          },
+          "5": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "10": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "15": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "20": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "25": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "30": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "35": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          },
+          "40": {
+            "leg": 0,
+            "stocking": 0,
+            "back_panel": 0
+          }
+        }
+      }
+    },
+    "reach": {
+      "Coat_Side_L/Leg_L": 38,
+      "Coat_Side_R/Stocking_Long_R": 16,
+      "Dress_Skirt/Coat_Back_L": 70,
+      "Dress_Skirt/Coat_Back_R": 90,
+      "Dress_Skirt/Coat_Side_L": 68,
+      "Dress_Skirt/Coat_Side_R": 88
+    },
+    "transitions": {
+      "reach": {
+        "baseline": {
+          "limb_pairs": [
+            [
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ]
+          ],
+          "cloth_pair_counts": {
+            "Dress_Skirt/Coat_Back_L": 101,
+            "Dress_Skirt/Coat_Back_R": 101,
+            "Dress_Skirt/Coat_Side_L": 101,
+            "Dress_Skirt/Coat_Side_R": 101
+          },
+          "hit_samples": 101,
+          "sample_count": 101
+        },
+        "trial": {
+          "limb_pairs": [
+            [],
+            [],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "cloth_pair_counts": {
+            "Dress_Skirt/Coat_Back_L": 101,
+            "Dress_Skirt/Coat_Back_R": 101,
+            "Dress_Skirt/Coat_Side_L": 101,
+            "Dress_Skirt/Coat_Side_R": 101
+          },
+          "hit_samples": 64,
+          "sample_count": 101
+        },
+        "early": {
+          "limb_pairs": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "cloth_pair_counts": {
+            "Dress_Skirt/Coat_Back_L": 101,
+            "Dress_Skirt/Coat_Back_R": 101,
+            "Dress_Skirt/Coat_Side_L": 101,
+            "Dress_Skirt/Coat_Side_R": 101
+          },
+          "hit_samples": 0,
+          "sample_count": 101
+        }
+      },
+      "crouch": {
+        "baseline": {
+          "limb_pairs": [
+            [
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Dress_Skirt/Leg_L",
+              "Coat_Back_L/Leg_L",
+              "Coat_Back_R/Leg_R",
+              "Coat_Back_R/Stocking_Long_R",
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ]
+          ],
+          "cloth_pair_counts": {
+            "Dress_Skirt/Coat_Back_L": 101,
+            "Dress_Skirt/Coat_Back_R": 101,
+            "Dress_Skirt/Coat_Side_L": 101,
+            "Dress_Skirt/Coat_Side_R": 101
+          },
+          "hit_samples": 101,
+          "sample_count": 101
+        },
+        "trial": {
+          "limb_pairs": [
+            [],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R",
+              "Coat_Side_R/Stocking_Long_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L",
+              "Coat_Side_R/Leg_R"
+            ],
+            [
+              "Coat_Side_L/Leg_L"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "cloth_pair_counts": {
+            "Dress_Skirt/Coat_Back_L": 101,
+            "Dress_Skirt/Coat_Back_R": 101,
+            "Dress_Skirt/Coat_Side_L": 101,
+            "Dress_Skirt/Coat_Side_R": 101
+          },
+          "hit_samples": 93,
+          "sample_count": 101
+        },
+        "early": {
+          "limb_pairs": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "cloth_pair_counts": {
+            "Dress_Skirt/Coat_Back_L": 101,
+            "Dress_Skirt/Coat_Back_R": 101,
+            "Dress_Skirt/Coat_Side_L": 101,
+            "Dress_Skirt/Coat_Side_R": 101
+          },
+          "hit_samples": 0,
+          "sample_count": 101
+        }
+      }
+    },
+    "reach_left_offset_mm": {
+      "5": {
+        "Coat_Side_L/Leg_L": 30,
+        "Coat_Side_R/Stocking_Long_R": 16,
+        "Dress_Skirt/Coat_Back_L": 70,
+        "Dress_Skirt/Coat_Back_R": 90,
+        "Dress_Skirt/Coat_Side_L": 66,
+        "Dress_Skirt/Coat_Side_R": 88
+      },
+      "10": {
+        "Coat_Side_L/Leg_L": 30,
+        "Coat_Side_R/Stocking_Long_R": 16,
+        "Dress_Skirt/Coat_Back_L": 70,
+        "Dress_Skirt/Coat_Back_R": 90,
+        "Dress_Skirt/Coat_Side_L": 66,
+        "Dress_Skirt/Coat_Side_R": 88
+      },
+      "15": {
+        "Coat_Side_L/Leg_L": 29,
+        "Coat_Side_R/Stocking_Long_R": 16,
+        "Dress_Skirt/Coat_Back_L": 70,
+        "Dress_Skirt/Coat_Back_R": 90,
+        "Dress_Skirt/Coat_Side_L": 66,
+        "Dress_Skirt/Coat_Side_R": 88
+      },
+      "20": {
+        "Coat_Side_L/Leg_L": 26,
+        "Coat_Side_R/Stocking_Long_R": 16,
+        "Dress_Skirt/Coat_Back_L": 70,
+        "Dress_Skirt/Coat_Back_R": 90,
+        "Dress_Skirt/Coat_Side_L": 66,
+        "Dress_Skirt/Coat_Side_R": 88
+      },
+      "25": {
+        "Coat_Side_L/Leg_L": 22,
+        "Coat_Side_R/Stocking_Long_R": 16,
+        "Dress_Skirt/Coat_Back_L": 70,
+        "Dress_Skirt/Coat_Back_R": 90,
+        "Dress_Skirt/Coat_Side_L": 66,
+        "Dress_Skirt/Coat_Side_R": 88
+      },
+      "30": {
+        "Coat_Side_L/Leg_L": 22,
+        "Coat_Side_R/Stocking_Long_R": 16,
+        "Dress_Skirt/Coat_Back_L": 70,
+        "Dress_Skirt/Coat_Back_R": 90,
+        "Dress_Skirt/Coat_Side_L": 66,
+        "Dress_Skirt/Coat_Side_R": 88
+      },
+      "35": {
+        "Coat_Side_L/Leg_L": 22,
+        "Coat_Side_R/Stocking_Long_R": 16,
+        "Dress_Skirt/Coat_Back_L": 70,
+        "Dress_Skirt/Coat_Back_R": 90,
+        "Dress_Skirt/Coat_Side_L": 66,
+        "Dress_Skirt/Coat_Side_R": 88
+      },
+      "40": {
+        "Coat_Side_L/Leg_L": 16,
+        "Coat_Side_R/Stocking_Long_R": 16,
+        "Dress_Skirt/Coat_Back_L": 70,
+        "Dress_Skirt/Coat_Back_R": 90,
+        "Dress_Skirt/Coat_Side_L": 66,
+        "Dress_Skirt/Coat_Side_R": 88
+      }
+    },
+    "crouch": {
+      "Dress_Skirt/Leg_L": 61,
+      "Coat_Back_L/Leg_L": 194,
+      "Coat_Back_R/Leg_R": 194,
+      "Coat_Back_R/Stocking_Long_R": 248,
+      "Coat_Side_L/Leg_L": 43,
+      "Coat_Side_R/Leg_R": 39,
+      "Coat_Side_R/Stocking_Long_R": 46,
+      "Dress_Skirt/Coat_Back_L": 88,
+      "Dress_Skirt/Coat_Back_R": 96,
+      "Dress_Skirt/Coat_Side_L": 68,
+      "Dress_Skirt/Coat_Side_R": 84
+    },
+    "missing_pose_targets": [
+      "coat_back_L",
+      "coat_back_R"
+    ],
+    "crouch_trials": [
+      {
+        "back": 0,
+        "side": 0,
+        "skirt_L": -10,
+        "pairs": 11,
+        "limb_pairs": 7,
+        "triangle_pairs": 1161,
+        "overlaps": {
+          "Dress_Skirt/Leg_L": 61,
+          "Coat_Back_L/Leg_L": 194,
+          "Coat_Back_R/Leg_R": 194,
+          "Coat_Back_R/Stocking_Long_R": 248,
+          "Coat_Side_L/Leg_L": 43,
+          "Coat_Side_R/Leg_R": 39,
+          "Coat_Side_R/Stocking_Long_R": 46,
+          "Dress_Skirt/Coat_Back_L": 88,
+          "Dress_Skirt/Coat_Back_R": 96,
+          "Dress_Skirt/Coat_Side_L": 68,
+          "Dress_Skirt/Coat_Side_R": 84
+        }
+      },
+      {
+        "back": 0,
+        "side": 0,
+        "skirt_L": 0,
+        "pairs": 10,
+        "limb_pairs": 6,
+        "triangle_pairs": 1118,
+        "overlaps": {
+          "Coat_Back_L/Leg_L": 194,
+          "Coat_Back_R/Leg_R": 194,
+          "Coat_Back_R/Stocking_Long_R": 248,
+          "Coat_Side_L/Leg_L": 43,
+          "Coat_Side_R/Leg_R": 39,
+          "Coat_Side_R/Stocking_Long_R": 46,
+          "Dress_Skirt/Coat_Back_L": 108,
+          "Dress_Skirt/Coat_Back_R": 96,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 84
+        }
+      },
+      {
+        "back": 0,
+        "side": -10,
+        "skirt_L": -10,
+        "pairs": 8,
+        "limb_pairs": 4,
+        "triangle_pairs": 1023,
+        "overlaps": {
+          "Dress_Skirt/Leg_L": 61,
+          "Coat_Back_L/Leg_L": 194,
+          "Coat_Back_R/Leg_R": 194,
+          "Coat_Back_R/Stocking_Long_R": 248,
+          "Dress_Skirt/Coat_Back_L": 88,
+          "Dress_Skirt/Coat_Back_R": 96,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 76
+        }
+      },
+      {
+        "back": 0,
+        "side": -10,
+        "skirt_L": 0,
+        "pairs": 7,
+        "limb_pairs": 3,
+        "triangle_pairs": 982,
+        "overlaps": {
+          "Coat_Back_L/Leg_L": 194,
+          "Coat_Back_R/Leg_R": 194,
+          "Coat_Back_R/Stocking_Long_R": 248,
+          "Dress_Skirt/Coat_Back_L": 108,
+          "Dress_Skirt/Coat_Back_R": 96,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 76
+        }
+      },
+      {
+        "back": -8,
+        "side": 0,
+        "skirt_L": -10,
+        "pairs": 14,
+        "limb_pairs": 8,
+        "triangle_pairs": 1897,
+        "overlaps": {
+          "Dress_Skirt/Leg_L": 61,
+          "Coat_Back_L/Leg_L": 324,
+          "Coat_Back_L/Sock_Short_L": 126,
+          "Coat_Back_R/Leg_R": 324,
+          "Coat_Back_R/Stocking_Long_R": 426,
+          "Coat_Side_L/Leg_L": 43,
+          "Coat_Side_R/Leg_R": 39,
+          "Coat_Side_R/Stocking_Long_R": 46,
+          "Dress_Skirt/Coat_Back_L": 106,
+          "Dress_Skirt/Coat_Back_R": 106,
+          "Dress_Skirt/Coat_Side_L": 68,
+          "Dress_Skirt/Coat_Side_R": 84,
+          "Coat_Back_L/Coat_Side_L": 72,
+          "Coat_Back_R/Coat_Side_R": 72
+        }
+      },
+      {
+        "back": -8,
+        "side": 0,
+        "skirt_L": 0,
+        "pairs": 13,
+        "limb_pairs": 7,
+        "triangle_pairs": 1854,
+        "overlaps": {
+          "Coat_Back_L/Leg_L": 324,
+          "Coat_Back_L/Sock_Short_L": 126,
+          "Coat_Back_R/Leg_R": 324,
+          "Coat_Back_R/Stocking_Long_R": 426,
+          "Coat_Side_L/Leg_L": 43,
+          "Coat_Side_R/Leg_R": 39,
+          "Coat_Side_R/Stocking_Long_R": 46,
+          "Dress_Skirt/Coat_Back_L": 126,
+          "Dress_Skirt/Coat_Back_R": 106,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 84,
+          "Coat_Back_L/Coat_Side_L": 72,
+          "Coat_Back_R/Coat_Side_R": 72
+        }
+      },
+      {
+        "back": -8,
+        "side": -10,
+        "skirt_L": -10,
+        "pairs": 9,
+        "limb_pairs": 5,
+        "triangle_pairs": 1615,
+        "overlaps": {
+          "Dress_Skirt/Leg_L": 61,
+          "Coat_Back_L/Leg_L": 324,
+          "Coat_Back_L/Sock_Short_L": 126,
+          "Coat_Back_R/Leg_R": 324,
+          "Coat_Back_R/Stocking_Long_R": 426,
+          "Dress_Skirt/Coat_Back_L": 106,
+          "Dress_Skirt/Coat_Back_R": 106,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 76
+        }
+      },
+      {
+        "back": -8,
+        "side": -10,
+        "skirt_L": 0,
+        "pairs": 8,
+        "limb_pairs": 4,
+        "triangle_pairs": 1574,
+        "overlaps": {
+          "Coat_Back_L/Leg_L": 324,
+          "Coat_Back_L/Sock_Short_L": 126,
+          "Coat_Back_R/Leg_R": 324,
+          "Coat_Back_R/Stocking_Long_R": 426,
+          "Dress_Skirt/Coat_Back_L": 126,
+          "Dress_Skirt/Coat_Back_R": 106,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 76
+        }
+      },
+      {
+        "back": 8,
+        "side": 0,
+        "skirt_L": -10,
+        "pairs": 9,
+        "limb_pairs": 5,
+        "triangle_pairs": 609,
+        "overlaps": {
+          "Dress_Skirt/Leg_L": 61,
+          "Coat_Back_R/Stocking_Long_R": 106,
+          "Coat_Side_L/Leg_L": 43,
+          "Coat_Side_R/Leg_R": 39,
+          "Coat_Side_R/Stocking_Long_R": 46,
+          "Dress_Skirt/Coat_Back_L": 72,
+          "Dress_Skirt/Coat_Back_R": 90,
+          "Dress_Skirt/Coat_Side_L": 68,
+          "Dress_Skirt/Coat_Side_R": 84
+        }
+      },
+      {
+        "back": 8,
+        "side": 0,
+        "skirt_L": 0,
+        "pairs": 8,
+        "limb_pairs": 4,
+        "triangle_pairs": 552,
+        "overlaps": {
+          "Coat_Back_R/Stocking_Long_R": 106,
+          "Coat_Side_L/Leg_L": 43,
+          "Coat_Side_R/Leg_R": 39,
+          "Coat_Side_R/Stocking_Long_R": 46,
+          "Dress_Skirt/Coat_Back_L": 78,
+          "Dress_Skirt/Coat_Back_R": 90,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 84
+        }
+      },
+      {
+        "back": 8,
+        "side": -10,
+        "skirt_L": -10,
+        "pairs": 6,
+        "limb_pairs": 2,
+        "triangle_pairs": 471,
+        "overlaps": {
+          "Dress_Skirt/Leg_L": 61,
+          "Coat_Back_R/Stocking_Long_R": 106,
+          "Dress_Skirt/Coat_Back_L": 72,
+          "Dress_Skirt/Coat_Back_R": 90,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 76
+        }
+      },
+      {
+        "back": 8,
+        "side": -10,
+        "skirt_L": 0,
+        "pairs": 5,
+        "limb_pairs": 1,
+        "triangle_pairs": 416,
+        "overlaps": {
+          "Coat_Back_R/Stocking_Long_R": 106,
+          "Dress_Skirt/Coat_Back_L": 78,
+          "Dress_Skirt/Coat_Back_R": 90,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 76
+        }
+      },
+      {
+        "back": 16,
+        "side": 0,
+        "skirt_L": -10,
+        "pairs": 8,
+        "limb_pairs": 4,
+        "triangle_pairs": 451,
+        "overlaps": {
+          "Dress_Skirt/Leg_L": 61,
+          "Coat_Side_L/Leg_L": 43,
+          "Coat_Side_R/Leg_R": 39,
+          "Coat_Side_R/Stocking_Long_R": 46,
+          "Dress_Skirt/Coat_Back_L": 62,
+          "Dress_Skirt/Coat_Back_R": 48,
+          "Dress_Skirt/Coat_Side_L": 68,
+          "Dress_Skirt/Coat_Side_R": 84
+        }
+      },
+      {
+        "back": 16,
+        "side": 0,
+        "skirt_L": 0,
+        "pairs": 7,
+        "limb_pairs": 3,
+        "triangle_pairs": 384,
+        "overlaps": {
+          "Coat_Side_L/Leg_L": 43,
+          "Coat_Side_R/Leg_R": 39,
+          "Coat_Side_R/Stocking_Long_R": 46,
+          "Dress_Skirt/Coat_Back_L": 58,
+          "Dress_Skirt/Coat_Back_R": 48,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 84
+        }
+      },
+      {
+        "back": 16,
+        "side": -10,
+        "skirt_L": -10,
+        "pairs": 5,
+        "limb_pairs": 1,
+        "triangle_pairs": 313,
+        "overlaps": {
+          "Dress_Skirt/Leg_L": 61,
+          "Dress_Skirt/Coat_Back_L": 62,
+          "Dress_Skirt/Coat_Back_R": 48,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 76
+        }
+      },
+      {
+        "back": 16,
+        "side": -10,
+        "skirt_L": 0,
+        "pairs": 4,
+        "limb_pairs": 0,
+        "triangle_pairs": 248,
+        "overlaps": {
+          "Dress_Skirt/Coat_Back_L": 58,
+          "Dress_Skirt/Coat_Back_R": 48,
+          "Dress_Skirt/Coat_Side_L": 66,
+          "Dress_Skirt/Coat_Side_R": 76
+        }
+      }
+    ]
+  }
+}

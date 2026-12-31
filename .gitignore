@@ -6,3 +6,6 @@ render/wip/
 export/test_*.glb
 *.blend1
 render/ref_crops/
+
+# Offline incremental Git backups stay local.
+*.bundle

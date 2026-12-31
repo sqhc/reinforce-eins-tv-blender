@@ -27,9 +27,9 @@ write("spec.json", spec)
 write("reports/measures.json", m)
 paths = {Path(p) for p in ("README.md", "spec.json", "spec.md", "Reinforce_Eins_TV.blend", "design_preview_eye_v5.md")}
 for folder in ("render/final", "render/qc", "render/anim", "render/face", "render/rig",
-               "reports", "reports/baseline_v5", "export", "work"):
+               "reports", "reports/baseline_v5", "reports/research_v6", "export", "work"):
     for f in (root/folder).iterdir():
-        if f.is_file() and f.suffix in {".png", ".mp4", ".py", ".md", ".json", ".txt", ".glb", ".obj", ".mtl", ".fbx"}:
+        if f.is_file() and f.suffix in {".png", ".jpg", ".mp4", ".py", ".md", ".json", ".txt", ".glb", ".obj", ".mtl", ".fbx"}:
             if f.name not in {"manifest.json", "deliverables.json"}:
                 paths.add(f.relative_to(root))
 files = {}

@@ -16,8 +16,8 @@
   ],
   "files": {
     "README.md": {
-      "bytes": 10997,
-      "md5": "5a7b3fe3126f8848ae36e015113bdd72"
+      "bytes": 11695,
+      "md5": "b5fd7c709729fbc3c9427801eadce311"
     },
     "Reinforce_Eins_TV.blend": {
       "bytes": 1088763,
@@ -260,8 +260,28 @@
       "md5": "937abbef01e650aad8659dfdaa581c66"
     },
     "reports/qc_report.md": {
-      "bytes": 4636,
-      "md5": "b7f9b497d2b9a3463734e2d8a491cf28"
+      "bytes": 4895,
+      "md5": "0db229dab701f23ccc7f1c1bb6a7187a"
+    },
+    "reports/research_v6/README.md": {
+      "bytes": 7936,
+      "md5": "78014bda17792261a2fe74887a825995"
+    },
+    "reports/research_v6/blink.jpg": {
+      "bytes": 280315,
+      "md5": "9f3768b38100727aa11aac05b42ea10d"
+    },
+    "reports/research_v6/constraints.md": {
+      "bytes": 4273,
+      "md5": "d6463ca174b70e88507b81d1f87dcffb"
+    },
+    "reports/research_v6/crouch.jpg": {
+      "bytes": 361060,
+      "md5": "c8aa20e01b6cd2823cf91df662f7d6de"
+    },
+    "reports/research_v6/measurements.json": {
+      "bytes": 82166,
+      "md5": "4b90611a28a99b3e110055d359337ee1"
     },
     "reports/rig_report.md": {
       "bytes": 3006,
@@ -351,6 +371,10 @@
       "bytes": 893,
       "md5": "89791450ef4b9d56f46884b791ab3abf"
     },
+    "work/compose_research.py": {
+      "bytes": 2042,
+      "md5": "79fc479ced5c3cf8b50efc1754f72ff7"
+    },
     "work/compose_v6.py": {
       "bytes": 2150,
       "md5": "6014614da608638a4b7f6d2ea31e4b80"
@@ -376,8 +400,8 @@
       "md5": "f9d7cb85cde4a20a1d154e48444279f8"
     },
     "work/finalize_v6.py": {
-      "bytes": 2044,
-      "md5": "970855d893981525101838361ff60b16"
+      "bytes": 2075,
+      "md5": "594db8fd660f9851200557b54dd753df"
     },
     "work/fix_legwear.py": {
       "bytes": 5523,
@@ -426,6 +450,10 @@
     "work/render_v6.py": {
       "bytes": 2559,
       "md5": "73480bb2355574f067d198d52820aecb"
+    },
+    "work/research_v6.py": {
+      "bytes": 13954,
+      "md5": "3cb7b6037ca0dbc8ca3438cd8e66f195"
     },
     "work/reweight.py": {
       "bytes": 2010,

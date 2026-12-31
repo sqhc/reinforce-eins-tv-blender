@@ -13,6 +13,12 @@
 
 > 设计取向：TV 版（头侧羽饰、无高光红瞳、两对黑羽、黑裙金边）。不是 Movie 2nd A's，也不是 Reinforce II。
 
+## v6 后续研究
+
+- [约束冲突与分阶段实施方案](reports/research_v6/constraints.md) 单独列出了需要先确认的形态键和拓扑变更。
+- [连续眼睑、口腔、分束与衣摆实验](reports/research_v6/README.md) 包含斜侧面眨眼图、289 帧相交统计与两条 IK 过渡对照。实验未写入交付模型。
+- 插件的基础网格审计通过，但 `blink=1` 时求值后的眨眼盖前后重合，每眼出现 96 个零面积三角形。原预设回执不能用于判断所有形变后的几何健康状况。
+
 ## 1. 先看什么
 
 | 文件 | 内容 |
@@ -108,15 +114,16 @@ EEVEE 的光照分段仅在 Blender 内生效。GLB / FBX 使用 Principled 材�
 
 ## 4. 复现
 
-使用 Blender 5.2.2、dsh-blender-plugin 3.0.6。插件默认位于 `~/.dsh/profiles/desktop/node_modules/dsh-blender-plugin`，其他位置可设置 `DSH_BLENDER_PLUGIN` 指向插件根目录。生成拼图需要 Python 3.10+ 与 Pillow 10.1+，视频需要 ffmpeg。以下命令从仓库根目录执行，重新生成时会覆盖交付文件，建议在干净的工作副本中运行。
+使用 Blender 5.2.2、dsh-blender-plugin 3.0.6。插件默认位于 `~/.dsh/profiles/desktop/node_modules/dsh-blender-plugin`，其他位置可设置 `DSH_BLENDER_PLUGIN` 指向插件根目录。生成拼图需要 Python 3.10+ 与 Pillow 10.1+，视频需要 ffmpeg。后续改进和研究文件统一放在 Model_test 仓库内，离线 Git 增量包仅作本地备份。以下命令从仓库根目录执行，重新生成时会覆盖交付文件，建议在干净的工作副本中运行。
 
 ```sh
 set -e
 B=/Applications/Blender.app/Contents/MacOS/Blender
 MODEL=Reinforce_Eins_TV.blend
 
-# 仅在需要从 v5 重新生成 v6 时执行以下三行。已有 v6 可直接从检查开始。
-V5="$(mktemp -d)/v5.blend"
+# 仅在需要从 v5 重新生成 v6 时执行以下四行。已有 v6 可直接从检查开始。
+mkdir -p work/backup
+V5="$(mktemp -d ./work/backup/v5.XXXXXX)/v5.blend"
 git show "06b20dc:$MODEL" > "$V5"
 "$B" --factory-startup -b "$V5" --python-exit-code 1 -P work/upgrade_v6.py
 

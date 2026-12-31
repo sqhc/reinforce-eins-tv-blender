@@ -2,6 +2,8 @@
 
 Blender 5.2.2 · dsh-blender-plugin 3.0.6
 
+> 后续[形变实测](research_v6/README.md)补充了基础网格检查的覆盖范围。DSH 3.0.6 对原始网格返回 pass，但强度为 1 的 blink 在求值后每眼产生 96 个零面积三角形。头部及形态键未修改，问题仍然存在。
+
 ## 1. 结论
 - audit_scene：**pass**（175 个 mesh，0 缺陷）
 - asm_scan：**pass**（175 件 / 2032 对实测）
