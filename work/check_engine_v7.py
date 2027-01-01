@@ -15,6 +15,39 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def check_outline_and_cheek(glb, rgb):
+    ref=json.loads(subprocess.check_output(['git','show','bb177b1:engine_test/verification.json'],cwd=root))
+    assert rgb==ref['rgb24_sha256']
+    subprocess.run(['git','diff','--exit-code','bb177b1','--','engine_test/outline',
+                    'reports/v7/style.json','engine_test/godot_open.png'],cwd=root,check=True)
+    folder=engine/'outline_v2'
+    export=read(folder/'export_check.json')
+    audit=read(folder/'audit.json')
+    assert glb==export['source_sha256'] and export['original_accessors_equal']
+    assert export['copy_sha256']==audit['glb_sha256']==digest(folder/'Reinforce_Eins_TV_outline.glb')
+    assert audit['shader_sha256']==digest(engine/'outline.gdshader')==digest(engine/'outline_v2.gdshader')
+    assert audit['fixed_rgb']=={'head':True,'coat':True} and audit['open']==1
+    spec=read(reports/'style.json')['outline']
+    assert len(spec)==103 and spec.keys()==audit['objects'].keys()==export['objects'].keys()
+    for name,row in audit['objects'].items():
+        source=export['objects'][name]
+        assert row['width_m']==spec[name]['thickness_m']
+        assert not (row['normal_splits'] or row['uv_splits'] or row['color_splits'])
+        assert row['attenuated']==source['below_one']>0
+        assert abs(row['red_min']-source['minimum'])<=1/255
+    for view in ('head','coat','rear'):
+        assert (folder/(view+'_comparison.png')).is_file()
+        for row in audit['ink_pixels'][view].values():
+            assert 0<row['variable']<row['fixed']
+    cheek=read(engine/'cheek/results.json')
+    assert cheek['baseline_rgb_equal'] and cheek['directional_lights']==0
+    for row in cheek['samples'].values():
+        assert row['other']==0 and row['shadow']+row['mid']+row['light']==31103
+    samples=cheek['samples']
+    assert samples['0.63']['mid']<samples['0.70']['mid']<samples['0.72']['mid']
+    assert samples['0.63']['pixel_1160_590']==[255,230,215]
+
+
 def check():
     # Verify unchanged delivery files and the two 4.5.1 inputs against the release.
     fixed=['Reinforce_Eins_TV.blend','export','reports/v7/lip_profile.csv',
@@ -51,9 +84,10 @@ def check():
     assert len(frames)==896*720*3*30
     rgb=hashlib.sha256(frames).hexdigest()
     assert rgb==read(reports/'render_regression.json')['after']
+    check_outline_and_cheek(glb,rgb)
     data=dict(release='09b5d2e',blend_sha256=digest(root/fixed[0]),frames=30,rgb24_sha256=rgb,
               godot_versions=[r['godot'] for r in (old,new)],samples_equal=True,
-              unity='Simulation only. No editor license.',shader_sha256=digest(engine/'toon.gdshader'),
+              unity='See reports/v7/engine_drive.md for Editor status. This check validates simulation only.',shader_sha256=digest(engine/'toon.gdshader'),
               godot_png_sha256=digest(engine/'godot_open.png'),comparison_png_sha256=digest(engine/'open_comparison.png'))
     (engine/'verification.json').write_text(json.dumps(data,indent=2)+'\n')
     print('Engine receipts and Blender RGB regression verified')

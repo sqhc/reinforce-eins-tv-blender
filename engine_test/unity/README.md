@@ -1,58 +1,23 @@
-# Unity 实测待补
+# Unity Personal 登录后复测
 
-目标是 **Unity 6000.3.11f1、Editor 批处理、原始 FBX**。本轮两次 Editor 启动均在许可检查退出，提示 `No valid Unity Editor license found`。已用该版本自带 Roslyn 和 UnityEditor、UnityEngine 程序集编译 [EinsTest.cs](Assets/Editor/EinsTest.cs)。编辑器没有完成 FBX 导入，不能把编译结果或 [simulation.json](simulation.json) 当成 Unity 实测。
+## 用户操作清单
 
-## 本轮激活记录
-
-**已尝试 Hub 刷新、serial 激活、username/password 激活，均未取得许可。Unity 实测待补，复现步骤见下。** Hub 未登录，独立 CLI 未安装，Editor 激活在本机缺少输入时停止。没有向服务器提交空序列号或空密码，也没有收到账号密码被拒绝的响应。下表区分本地条件检查和真实进程退出码。
-
-从 Model_test 运行。表中 `E` 指向 `/Applications/Unity/Hub/Editor/6000.3.11f1/Unity.app/Contents/MacOS/Unity`。未记录账号、令牌或密码。
-
-| 顺序 | 执行命令或界面检查 | 退出码 | 观察 |
-|---|---|---:|---|
-| 1 | `test -d "/Applications/Unity Hub.app"` | 0 | 已安装 |
-| 2 | `/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' '/Applications/Unity Hub.app/Contents/Info.plist'` | 0 | Hub 3.17.2 |
-| 3 | `test -d "$HOME/Library/Application Support/Unity/licenses"` | 1 | 刷新前目录不存在 |
-| 4 | `open -a "Unity Hub"` | 0 | 启动成功。欢迎页显示 Sign in，未登录 |
-| 5 | 等待 Hub 初始化后再次执行第 3 步 | 1 | 未生成该缓存目录 |
-| 6 | `cd engine_test/unity && "$E" -batchmode -nographics -projectPath "$PWD" -logFile "$PWD/unity.log" -executeMethod EinsTest.Run -quit` | 198 | 许可检查退出，尚未进入 FBX 导入 |
-| 7 | `command -v unity` 和 `unity license activate --help` | 1 / 127 | PATH 中没有独立 CLI |
-| 8 | 分别执行 `test -n "$UNITY_SERIAL"`、`test -n "$UNITY_EMAIL"`、`test -n "$UNITY_USERNAME"`、`test -n "$UNITY_PASSWORD"` | 各 1 | 当前进程没有这些输入 |
-| 9 | `unity license activate --serial "$UNITY_SERIAL" --non-interactive` | 127 | shell 未找到 unity 命令 |
-| 10 | `test -n "$UNITY_SERIAL" && test -n "$UNITY_EMAIL" && test -n "$UNITY_PASSWORD" && "$E" -quit -batchmode -serial "$UNITY_SERIAL" -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD"` | 1 | 串联命令在首个 test 停止，未发出激活请求 |
-| 11 | `test -n "$UNITY_EMAIL" && test -n "$UNITY_PASSWORD" && "$E" -quit -batchmode -serial -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD"` | 1 | 命名用户路径同样缺少本地输入，Editor 没有启动 |
-| 12 | `sh engine_test/unity/run.sh` | 198 | 再次在许可阶段退出，包装脚本保留编辑器原始退出码 |
-| 13 | `blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P work/unity_sim_v7.py` | 0 | 仅降级模拟，输出与上一轮相同 |
-
-Editor 日志中许可客户端返回 404，匹配的授权组和免费授权均为 0，缺少 `com.unity.editor.headless`。最后提示 `No valid Unity Editor license found`。404 是许可客户端状态，198 是本机 Editor 退出码。未将含机器信息的完整日志提交到 Git。
-
-### 需要用户手动执行的命令
-
-Unity Personal 通过 Hub 登录并启用许可。商业授权使用已分配的席位或序列号。请按本机已有方案只选一种方式，优先使用 [Hub 许可界面](https://docs.unity.com/en-us/hub/manage-license)。以下命令只供适用许可的持有人在本机操作，所需变量须由本人安全设置。命令行参数可能对本机其他进程可见，不在聊天、脚本、历史或提交中粘贴真实密码。参考 [Unity 命令行许可说明](https://docs.unity.com/en-us/engine/6000.5/manual/get-started/install-and-upgrade/licenses-and-activation/managing-your-unity-license)。
+1. 打开 Unity Hub，登录持有 Unity Personal 许可证的账号。
+2. 等待 Hub 完成 entitlement 刷新，通常需要数秒。在 Settings → Licenses 确认许可有效。关闭本工程的其他 Editor 窗口。
+3. 从仓库根目录运行以下命令。需要 Python 3 和 Unity Editor，默认使用 macOS 的 6000.3.11f1。
 
 ```sh
-# A. Personal 或已有 Hub 许可
-open -a "Unity Hub"
-# 在 Hub 中登录，检查 Settings > Licenses
-
-# B. 已安装 Unity CLI 且持有可用序列号
-unity license activate --serial "${UNITY_SERIAL:?}" --non-interactive
-
-# C. 适用序列号激活的 Editor
-E="/Applications/Unity/Hub/Editor/6000.3.11f1/Unity.app/Contents/MacOS/Unity"
-"$E" -quit -batchmode -serial "${UNITY_SERIAL:?}" -username "${UNITY_EMAIL:?}" -password "${UNITY_PASSWORD:?}"
-
-# D. 支持命名用户授权的 Editor
-"$E" -quit -batchmode -serial -username "${UNITY_EMAIL:?}" -password "${UNITY_PASSWORD:?}"
+sh engine_test/unity/run.sh
 ```
 
-### 导入设置与验证范围
+4. 脚本自动导入 FBX 副本，开启并回读 `importBlendShapeDeformPercent = true`，把 open=0.5 和 1 分别写为 50 和 100，测量中央唇距与正面可见开口，写入 `engine_test/unity/results.json`。两档补偿误差均小于 0.5 mm、版本与输入校验通过后，自动更新本地 [engine_drive.md](../../reports/v7/engine_drive.md) 兼容性表。脚本不提交或推送。
+5. 返回 198 时，终端会打印 `~/Library/Application Support/Unity/licenses/UnityEntitlementLicense.xml` 的完整路径和 UpdateDate，文件不存在或不可读时会说明原因。请结合 Hub 状态判断刷新情况。脚本不输出文件全文，不发起命令行激活。
 
-工程显式设定 `ModelImporter.importBlendShapes = true` 和 `ModelImporter.importBlendShapeDeformPercent = true`，保存并重新导入后重新获取 importer 进行断言，并在成功回执中写入读回值。Unity 文档说明关闭后导入的变形百分比会归零。该设置针对文件中的初始值，与运行时 SetBlendShapeWeight 的输入单位分开检查。原 FBX 的中性初始值本身为 0，不能仅凭该值判断开关是否启用。[Unity ModelImporter 文档](https://docs.unity3d.com/cn/6000.0/ScriptReference/ModelImporter-importBlendShapeDeformPercent.html)
+### 验收状态
 
-本机已确认 Unity 6000.3.11f1 程序集存在该属性，更新后的 C# 编译返回 0。许可阻止了本次运行时读回，故不能把脚本设定标为 Editor 已确认。
+以[兼容性表](../../reports/v7/engine_drive.md)和本次实测回执为准。上次 Editor 因许可未完成导入，simulation.json 只记录 Blender 模拟。旧 results.json 会在重试前移到 Logs/previous-results.json。
 
-## 已有许可证的复跑步骤
+## 非默认安装路径与其他平台
 
 工程只用内置模块，无需插件、手工挂脚本、建立场景或另行复制模型。已有已激活的对应编辑器和完整本地仓库时，按以下步骤可在约 10 分钟内完成，首次导入耗时会受机器影响。这个时间是预算，本机未能实测耗时。
 

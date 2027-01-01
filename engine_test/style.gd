@@ -49,9 +49,12 @@ func _ready():
     cam.current = true
     for i in range(12):
         await RenderingServer.frame_post_draw
+    await capture_style(root,viewport,model,materials)
+
+func capture_style(root: String, viewport: SubViewport, _model: Node, _materials: Dictionary):
     var capture := viewport.get_texture().get_image()
     check(capture.save_png("res://godot_open.png")==OK,"Failed to save viewport")
-    print("Open 1.0 / ",materials.size()," materials / ",capture.get_size()," / ",Engine.get_version_info().string)
+    print("Open 1.0 / ",_materials.size()," materials / ",capture.get_size()," / ",Engine.get_version_info().string)
     await compare(root,capture)
     done = true
     get_tree().quit()

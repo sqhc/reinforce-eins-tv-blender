@@ -43,11 +43,9 @@ GODOT="/path/to/Godot" sh engine_test/retest_46.sh --rendering-driver vulkan --r
 
 本机 4.6.3 Metal 也返回相同四组数值，但结束时发生过 SIGSEGV，系统栈包含 RenderingDeviceDriverMetal::shader_cache_free_entry。没有把崩溃进程当作通过依据。上述 Vulkan 命令正常退出。
 
-## Unity 实测待补
+## Unity Personal 登录后复测
 
-本机 Unity 6000.3.11f1 未获得有效编辑器许可证。Hub 未登录，Editor 返回 198，独立 CLI 不可用，未配置序列号或账号凭据。已编译[独立最小工程](unity/README.md)，没有 Unity 数值回执。[Blender 模拟](unity/simulation.json)使用 FBX、0–100 百分比和主动 Clamp，半开、全开分别为 5.56 / 3.00、9.16 / 6.75 mm。模拟结果不能代替实测。
-
-有已激活编辑器时，在仓库根目录执行 `sh engine_test/unity/run.sh`。也可用 Unity Hub 打开 `engine_test/unity`，选择 **Eins → Run mouth regression**。检查本次生成的 `engine_test/unity/results.json` 及 passed 字段。无需安装插件或手工绑定模型。路径、版本和 Windows 命令见[复测步骤](unity/README.md)。
+在 Unity Hub 登录并等待授权刷新。从仓库根目录运行 `sh engine_test/unity/run.sh`，读取本次 results.json。脚本在实测通过后自动更新本地[兼容性表](../reports/v7/engine_drive.md)。bb177b1 基线为 Unity 实测待补，Editor 返回 198，[模拟数据](unity/simulation.json)仅作参考。详见[用户操作清单和 198 诊断](unity/README.md)。
 
 ## Godot 三阶外观验证
 
@@ -72,15 +70,21 @@ blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P wor
 python3 work/check_engine_v7.py
 ```
 
-## Godot 4.6.3 反向外壳
+## Godot 4.6.3 变宽描边与右颊测量
 
-[头部对照](outline/head_comparison.png) · [外套对照](outline/coat_comparison.png) · [对象覆盖及接缝回执](outline/audit.json) · [已知差异](../reports/v7/engine_style.md)
+[头部](outline_v2/head_comparison.png) · [外套](outline_v2/coat_comparison.png) · [后发](outline_v2/rear_comparison.png) · [右颊](cheek/comparison.png) · [量化方法与结果](../reports/v7/engine_style.md)
 
-从仓库根目录执行。仓库已包含 Blender 参考图和相机数据，复跑 Godot 可直接运行第二条命令。第一条命令只在需要重渲染参考图时使用。
+仓库已含 [COLOR_0 副本](outline_v2/Reinforce_Eins_TV_outline.glb)，从根目录运行以下两条命令。使用带显示设备的 Godot 4.6.3 Vulkan Mobile。原 [Blender 与固定描边对照](outline/)保留为 bb177b1 基准。
 
 ```sh
-blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P work/outline_reference_v7.py
 godot --path engine_test --audio-driver Dummy --rendering-driver vulkan --rendering-method mobile --max-fps 30 --quit-after 600 res://outline.tscn
+godot --path engine_test --audio-driver Dummy --rendering-driver vulkan --rendering-method mobile --max-fps 30 --quit-after 600 res://cheek.tscn
 ```
 
-独立场景保持原有 test.gd、toon.gdshader 和 GLB 不变，使用 Idle 第 1 帧与 open=1。运行后检查控制台没有脚本或 shader 错误，并确认打印 open 为 1、outlined 为 103、175 个节点均为单位缩放。结果写入 outline/。原来的 style.tscn 保留无外壳的色阶对照。
+- outline.tscn 使用 Idle 0 秒、open=1 和原相机，按顺序渲染固定与变宽外壳及单独的描边掩码。输出到 [outline_v2](outline_v2/audit.json)。固定宽度的头、外套 RGB 与基准逐像素比较，附加背面视角使用同次运行的固定宽度对照。
+- cheek.tscn 使用原 GLB 并继承 style.tscn 的近景与驱动。在 M_Skin 上测试亮阶阈值，输出到 [cheek](cheek/results.json)。脚本结束前恢复默认 0.72。
+- 只有需要重新生成副本时才先运行下面的命令。使用 Blender 5.2.2，在内存中烘焙，检查原始数据一致后只写测试副本与核对记录。原始工程和 export/ 保持不变。
+
+```sh
+blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P work/export_outline_v2.py -- --v7
+```

@@ -1,0 +1,840 @@
+{
+  "source_sha256": "53d66ac0c1e2d0a26abe8d8f06b43e5eda96ddfe9d08d830e817d752bf8ae8a3",
+  "copy_sha256": "5e103444612d18b847351b0fcbd831c9aa89c217f4d476c63b17e9e8600e5bb8",
+  "meshes": 175,
+  "morphs": 7,
+  "bones": 89,
+  "actions": 5,
+  "original_accessors_equal": true,
+  "objects": {
+    "GEO-Coat_Back_L": {
+      "points": 178,
+      "minimum": 0.027237354085603113,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 34,
+      "max_error": 7.579811306758499e-06
+    },
+    "GEO-Coat_Back_R": {
+      "points": 178,
+      "minimum": 0.018738078889143205,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 34,
+      "max_error": 7.195663532133523e-06
+    },
+    "GEO-Coat_Side_L": {
+      "points": 62,
+      "minimum": 0.06314183260852979,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 4,
+      "max_error": 6.91924636675445e-06
+    },
+    "GEO-Coat_Side_R": {
+      "points": 62,
+      "minimum": 0.05296406500343328,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 4,
+      "max_error": 3.015183630286633e-06
+    },
+    "GEO-Dress_Skirt": {
+      "points": 576,
+      "minimum": 0.021011673151750974,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 54,
+      "max_error": 7.266703883068715e-06
+    },
+    "GEO-Hair_Back_0": {
+      "points": 90,
+      "minimum": 0.0014496070801861601,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 62,
+      "max_error": 7.5270347976719165e-06
+    },
+    "GEO-Hair_Back_1": {
+      "points": 90,
+      "minimum": 0.0032043945983062485,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 76,
+      "max_error": 7.544373896578582e-06
+    },
+    "GEO-Hair_Back_2": {
+      "points": 90,
+      "minimum": 0.0036774242771038376,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 80,
+      "max_error": 7.581056878758208e-06
+    },
+    "GEO-Hair_Back_3": {
+      "points": 90,
+      "minimum": 0.007095445181963836,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 88,
+      "max_error": 7.5916913078316606e-06
+    },
+    "GEO-Hair_Back_4": {
+      "points": 90,
+      "minimum": 0.013076981765468834,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 86,
+      "max_error": 7.611183213573902e-06
+    },
+    "GEO-Hair_Back_5": {
+      "points": 90,
+      "minimum": 0.0032043945983062485,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 69,
+      "max_error": 7.544258616376531e-06
+    },
+    "GEO-Hair_Back_6": {
+      "points": 90,
+      "minimum": 0.02903791866941329,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 42,
+      "max_error": 7.446795222243452e-06
+    },
+    "GEO-Hair_Bang_0": {
+      "points": 60,
+      "minimum": 0.00018310826276035706,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 55,
+      "max_error": 7.48624697588518e-06
+    },
+    "GEO-Hair_Bang_1": {
+      "points": 60,
+      "minimum": 0.009857328145265888,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 48,
+      "max_error": 7.503639508410487e-06
+    },
+    "GEO-Hair_Bang_2": {
+      "points": 60,
+      "minimum": 0.0013885709925993744,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 52,
+      "max_error": 7.593237927205898e-06
+    },
+    "GEO-Hair_Bang_3": {
+      "points": 60,
+      "minimum": 0.007614251926451514,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 47,
+      "max_error": 7.4304290700877296e-06
+    },
+    "GEO-Hair_Bang_4": {
+      "points": 60,
+      "minimum": 0.01667811093308919,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 56,
+      "max_error": 7.602358138139587e-06
+    },
+    "GEO-Hair_Bang_5": {
+      "points": 60,
+      "minimum": 0.0012817578393224994,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 47,
+      "max_error": 6.692577046885084e-06
+    },
+    "GEO-Hair_Cap": {
+      "points": 1198,
+      "minimum": 0.00045777065690089265,
+      "maximum": 0.77778286411841,
+      "zero": 0,
+      "below_one": 1198,
+      "max_error": 7.616602861519606e-06
+    },
+    "GEO-Hair_Feather_0": {
+      "points": 40,
+      "minimum": 0.002349889372091249,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 10,
+      "max_error": 5.836335656095315e-06
+    },
+    "GEO-Hair_Feather_1": {
+      "points": 40,
+      "minimum": 0.005523765926604105,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 9,
+      "max_error": 7.377012750098971e-06
+    },
+    "GEO-Hair_Feather_2": {
+      "points": 40,
+      "minimum": 0.0069428549629968715,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 10,
+      "max_error": 6.163964663224303e-06
+    },
+    "GEO-Hair_Front_L": {
+      "points": 70,
+      "minimum": 0.029022659647516595,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 10,
+      "max_error": 6.855960713370024e-06
+    },
+    "GEO-Hair_Front_R": {
+      "points": 70,
+      "minimum": 0.007736324101625086,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 10,
+      "max_error": 6.855960713370024e-06
+    },
+    "GEO-Hair_Side_L_0": {
+      "points": 70,
+      "minimum": 0.043076218814374,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 12,
+      "max_error": 7.544510095547352e-06
+    },
+    "GEO-Hair_Side_L_1": {
+      "points": 70,
+      "minimum": 0.05024795910582132,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 10,
+      "max_error": 6.50888087050383e-06
+    },
+    "GEO-Hair_Side_R_0": {
+      "points": 70,
+      "minimum": 0.04301518272678721,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 12,
+      "max_error": 7.3095030830860885e-06
+    },
+    "GEO-Hair_Side_R_1": {
+      "points": 70,
+      "minimum": 0.3770504310673686,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 8,
+      "max_error": 7.018392124358286e-06
+    },
+    "GEO-Head": {
+      "points": 1303,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "zero": 121,
+      "below_one": 1068,
+      "max_error": 7.612635386140126e-06
+    },
+    "GEO-Wing_Lower_L_Backing": {
+      "points": 224,
+      "minimum": 0.007858396276798657,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 101,
+      "max_error": 7.523639147355432e-06
+    },
+    "GEO-Wing_Lower_L_C00": {
+      "points": 144,
+      "minimum": 0.00018310826276035706,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 100,
+      "max_error": 7.5798717891206735e-06
+    },
+    "GEO-Wing_Lower_L_C01": {
+      "points": 144,
+      "minimum": 3.0518043793392844e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 120,
+      "max_error": 7.518993604904711e-06
+    },
+    "GEO-Wing_Lower_L_C02": {
+      "points": 144,
+      "minimum": 0.0009613183794918746,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 126,
+      "max_error": 7.628026857720016e-06
+    },
+    "GEO-Wing_Lower_L_C03": {
+      "points": 144,
+      "minimum": 1.5259021896696422e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 130,
+      "max_error": 7.606333031651147e-06
+    },
+    "GEO-Wing_Lower_L_C04": {
+      "points": 144,
+      "minimum": 0.0007629510948348211,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 106,
+      "max_error": 7.58466376241107e-06
+    },
+    "GEO-Wing_Lower_L_F00": {
+      "points": 182,
+      "minimum": 0.0004119935912108034,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 92,
+      "max_error": 7.36163162417397e-06
+    },
+    "GEO-Wing_Lower_L_F01": {
+      "points": 182,
+      "minimum": 0.000289921416037232,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 122,
+      "max_error": 7.4906462688845155e-06
+    },
+    "GEO-Wing_Lower_L_F02": {
+      "points": 182,
+      "minimum": 0.0005493247882810712,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 147,
+      "max_error": 7.62823213665189e-06
+    },
+    "GEO-Wing_Lower_L_F03": {
+      "points": 182,
+      "minimum": 0.0003356984817273213,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 131,
+      "max_error": 7.620079919924694e-06
+    },
+    "GEO-Wing_Lower_L_F04": {
+      "points": 182,
+      "minimum": 4.5777065690089265e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 127,
+      "max_error": 7.56723700957862e-06
+    },
+    "GEO-Wing_Lower_L_F05": {
+      "points": 182,
+      "minimum": 3.0518043793392844e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 129,
+      "max_error": 7.6110040119672234e-06
+    },
+    "GEO-Wing_Lower_L_F06": {
+      "points": 182,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "zero": 2,
+      "below_one": 131,
+      "max_error": 7.622436108481456e-06
+    },
+    "GEO-Wing_Lower_L_F07": {
+      "points": 182,
+      "minimum": 3.0518043793392844e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 132,
+      "max_error": 7.519734470710915e-06
+    },
+    "GEO-Wing_Lower_L_F08": {
+      "points": 182,
+      "minimum": 6.103608758678569e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 132,
+      "max_error": 7.616126250600472e-06
+    },
+    "GEO-Wing_Lower_L_F09": {
+      "points": 182,
+      "minimum": 0.0012817578393224994,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 131,
+      "max_error": 7.592834304313845e-06
+    },
+    "GEO-Wing_Lower_L_F10": {
+      "points": 182,
+      "minimum": 0.0016479743648432135,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 112,
+      "max_error": 7.563921964492959e-06
+    },
+    "GEO-Wing_Lower_R_Backing": {
+      "points": 224,
+      "minimum": 0.00392156862745098,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 147,
+      "max_error": 7.529965234343017e-06
+    },
+    "GEO-Wing_Lower_R_C00": {
+      "points": 144,
+      "minimum": 0.00018310826276035706,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 119,
+      "max_error": 7.588188193425466e-06
+    },
+    "GEO-Wing_Lower_R_C01": {
+      "points": 144,
+      "minimum": 3.0518043793392844e-05,
+      "maximum": 0.6832074464026856,
+      "zero": 0,
+      "below_one": 144,
+      "max_error": 7.587054633079182e-06
+    },
+    "GEO-Wing_Lower_R_C02": {
+      "points": 144,
+      "minimum": 0.0009613183794918746,
+      "maximum": 0.808896009765774,
+      "zero": 0,
+      "below_one": 144,
+      "max_error": 7.631518915918178e-06
+    },
+    "GEO-Wing_Lower_R_C03": {
+      "points": 144,
+      "minimum": 1.5259021896696422e-05,
+      "maximum": 0.932494087129015,
+      "zero": 0,
+      "below_one": 144,
+      "max_error": 7.539729945785223e-06
+    },
+    "GEO-Wing_Lower_R_C04": {
+      "points": 144,
+      "minimum": 0.0007629510948348211,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 123,
+      "max_error": 7.289470645009677e-06
+    },
+    "GEO-Wing_Lower_R_F00": {
+      "points": 182,
+      "minimum": 0.0004119935912108034,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 114,
+      "max_error": 7.597215208154928e-06
+    },
+    "GEO-Wing_Lower_R_F01": {
+      "points": 182,
+      "minimum": 0.000289921416037232,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 144,
+      "max_error": 7.456882468184767e-06
+    },
+    "GEO-Wing_Lower_R_F02": {
+      "points": 182,
+      "minimum": 0.0005493247882810712,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 146,
+      "max_error": 7.580740000286829e-06
+    },
+    "GEO-Wing_Lower_R_F03": {
+      "points": 182,
+      "minimum": 0.0003356984817273213,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 126,
+      "max_error": 7.62100709997271e-06
+    },
+    "GEO-Wing_Lower_R_F04": {
+      "points": 182,
+      "minimum": 4.5777065690089265e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 127,
+      "max_error": 7.540221563591583e-06
+    },
+    "GEO-Wing_Lower_R_F05": {
+      "points": 182,
+      "minimum": 3.0518043793392844e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 129,
+      "max_error": 7.557447059226494e-06
+    },
+    "GEO-Wing_Lower_R_F06": {
+      "points": 182,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "zero": 2,
+      "below_one": 131,
+      "max_error": 7.572583449182808e-06
+    },
+    "GEO-Wing_Lower_R_F07": {
+      "points": 182,
+      "minimum": 3.0518043793392844e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 132,
+      "max_error": 7.576061289191194e-06
+    },
+    "GEO-Wing_Lower_R_F08": {
+      "points": 182,
+      "minimum": 6.103608758678569e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 132,
+      "max_error": 7.308539345052267e-06
+    },
+    "GEO-Wing_Lower_R_F09": {
+      "points": 182,
+      "minimum": 0.0012817578393224994,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 131,
+      "max_error": 7.452454184597723e-06
+    },
+    "GEO-Wing_Lower_R_F10": {
+      "points": 182,
+      "minimum": 0.0016479743648432135,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 115,
+      "max_error": 7.515044063904908e-06
+    },
+    "GEO-Wing_Upper_L_Backing": {
+      "points": 224,
+      "minimum": 0.10664530403601129,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 32,
+      "max_error": 7.58551983737199e-06
+    },
+    "GEO-Wing_Upper_L_C00": {
+      "points": 144,
+      "minimum": 0.0027924010070954452,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 107,
+      "max_error": 7.572603451272419e-06
+    },
+    "GEO-Wing_Upper_L_C01": {
+      "points": 144,
+      "minimum": 0.0003662165255207141,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.412190239766692e-06
+    },
+    "GEO-Wing_Upper_L_C02": {
+      "points": 144,
+      "minimum": 0.00038147554741741054,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 133,
+      "max_error": 7.638302713053324e-06
+    },
+    "GEO-Wing_Upper_L_C03": {
+      "points": 144,
+      "minimum": 0.00039673456931410697,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 133,
+      "max_error": 7.621259943357828e-06
+    },
+    "GEO-Wing_Upper_L_C04": {
+      "points": 144,
+      "minimum": 0.0003509575036240177,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 133,
+      "max_error": 7.6237355688402175e-06
+    },
+    "GEO-Wing_Upper_L_C05": {
+      "points": 144,
+      "minimum": 0.0015564202334630351,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 106,
+      "max_error": 7.515877401165216e-06
+    },
+    "GEO-Wing_Upper_L_F00": {
+      "points": 182,
+      "minimum": 0.0004882887006942855,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 104,
+      "max_error": 7.603071875000866e-06
+    },
+    "GEO-Wing_Upper_L_F01": {
+      "points": 182,
+      "minimum": 1.5259021896696422e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 130,
+      "max_error": 7.62252644648893e-06
+    },
+    "GEO-Wing_Upper_L_F02": {
+      "points": 182,
+      "minimum": 6.103608758678569e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.4482664660299736e-06
+    },
+    "GEO-Wing_Upper_L_F03": {
+      "points": 182,
+      "minimum": 0.00022888532845044633,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.53579291051798e-06
+    },
+    "GEO-Wing_Upper_L_F04": {
+      "points": 182,
+      "minimum": 1.5259021896696422e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.600992908918247e-06
+    },
+    "GEO-Wing_Upper_L_F05": {
+      "points": 182,
+      "minimum": 0.00025940337224383917,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.59004091924545e-06
+    },
+    "GEO-Wing_Upper_L_F06": {
+      "points": 182,
+      "minimum": 6.103608758678569e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 133,
+      "max_error": 7.58610681146632e-06
+    },
+    "GEO-Wing_Upper_L_F07": {
+      "points": 182,
+      "minimum": 6.103608758678569e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 132,
+      "max_error": 7.410535012317664e-06
+    },
+    "GEO-Wing_Upper_L_F08": {
+      "points": 182,
+      "minimum": 7.629510948348211e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.584929736827173e-06
+    },
+    "GEO-Wing_Upper_L_F09": {
+      "points": 182,
+      "minimum": 0.0002746623941405356,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.496002251222711e-06
+    },
+    "GEO-Wing_Upper_L_F10": {
+      "points": 182,
+      "minimum": 0.0003662165255207141,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 132,
+      "max_error": 7.5541841119304565e-06
+    },
+    "GEO-Wing_Upper_L_F11": {
+      "points": 182,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "zero": 1,
+      "below_one": 132,
+      "max_error": 7.50098839929998e-06
+    },
+    "GEO-Wing_Upper_L_F12": {
+      "points": 182,
+      "minimum": 0.00019836728465705348,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 110,
+      "max_error": 7.556470133313065e-06
+    },
+    "GEO-Wing_Upper_R_Backing": {
+      "points": 224,
+      "minimum": 0.10647745479514763,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 98,
+      "max_error": 7.483141686220884e-06
+    },
+    "GEO-Wing_Upper_R_C00": {
+      "points": 144,
+      "minimum": 0.0027924010070954452,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 118,
+      "max_error": 7.610795421858496e-06
+    },
+    "GEO-Wing_Upper_R_C01": {
+      "points": 144,
+      "minimum": 0.00038147554741741054,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.593772718195169e-06
+    },
+    "GEO-Wing_Upper_R_C02": {
+      "points": 144,
+      "minimum": 0.00038147554741741054,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.654772549159361e-06
+    },
+    "GEO-Wing_Upper_R_C03": {
+      "points": 144,
+      "minimum": 0.00039673456931410697,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 137,
+      "max_error": 7.496200921996987e-06
+    },
+    "GEO-Wing_Upper_R_C04": {
+      "points": 144,
+      "minimum": 0.0003509575036240177,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 141,
+      "max_error": 7.63698619932196e-06
+    },
+    "GEO-Wing_Upper_R_C05": {
+      "points": 144,
+      "minimum": 0.0015564202334630351,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 121,
+      "max_error": 7.521590649822371e-06
+    },
+    "GEO-Wing_Upper_R_F00": {
+      "points": 182,
+      "minimum": 0.0004882887006942855,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 107,
+      "max_error": 7.595641218324095e-06
+    },
+    "GEO-Wing_Upper_R_F01": {
+      "points": 182,
+      "minimum": 1.5259021896696422e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 130,
+      "max_error": 7.58504073772987e-06
+    },
+    "GEO-Wing_Upper_R_F02": {
+      "points": 182,
+      "minimum": 6.103608758678569e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.594911877711885e-06
+    },
+    "GEO-Wing_Upper_R_F03": {
+      "points": 182,
+      "minimum": 0.00024414435034714275,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.597724334038741e-06
+    },
+    "GEO-Wing_Upper_R_F04": {
+      "points": 182,
+      "minimum": 1.5259021896696422e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.600992908918247e-06
+    },
+    "GEO-Wing_Upper_R_F05": {
+      "points": 182,
+      "minimum": 0.00025940337224383917,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.487131941938743e-06
+    },
+    "GEO-Wing_Upper_R_F06": {
+      "points": 182,
+      "minimum": 6.103608758678569e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 133,
+      "max_error": 7.584688788107863e-06
+    },
+    "GEO-Wing_Upper_R_F07": {
+      "points": 182,
+      "minimum": 6.103608758678569e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 132,
+      "max_error": 7.566063853647713e-06
+    },
+    "GEO-Wing_Upper_R_F08": {
+      "points": 182,
+      "minimum": 7.629510948348211e-05,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.617521720982949e-06
+    },
+    "GEO-Wing_Upper_R_F09": {
+      "points": 182,
+      "minimum": 0.000289921416037232,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 134,
+      "max_error": 7.62235147178206e-06
+    },
+    "GEO-Wing_Upper_R_F10": {
+      "points": 182,
+      "minimum": 0.0003662165255207141,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 132,
+      "max_error": 7.457796140608944e-06
+    },
+    "GEO-Wing_Upper_R_F11": {
+      "points": 182,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "zero": 1,
+      "below_one": 132,
+      "max_error": 7.602396337499928e-06
+    },
+    "GEO-Wing_Upper_R_F12": {
+      "points": 182,
+      "minimum": 0.00019836728465705348,
+      "maximum": 1.0,
+      "zero": 0,
+      "below_one": 116,
+      "max_error": 7.5148505659580755e-06
+    }
+  },
+  "bake": {
+    "frames": 289,
+    "max_matrix_error": 9.5367431640625e-07,
+    "static_morph_channels": 12
+  }
+}

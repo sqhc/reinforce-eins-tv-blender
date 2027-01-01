@@ -43,10 +43,14 @@ render_mode unshaded, cull_back;
 
 uniform vec4 base_color : source_color = vec4(1.0);
 uniform sampler2D base_map : source_color, hint_default_white;
+// Surface to light, world space. Blender Sun local +Z transformed by (x,z,-y).
 uniform vec3 toward_sun = vec3(0.400669, 0.516418, 0.756820);
 uniform vec3 shadow = vec3(0.74, 0.66, 0.88);
 uniform vec3 midtone = vec3(0.94, 0.89, 0.98);
 uniform float width : hint_range(0.0, 0.1) = 0.02;
+
+uniform float light_edge = 0.72;
+uniform bool classify = false;
 
 float band(float lightness, float edge) {
     float x = lightness - edge;
@@ -58,8 +62,11 @@ void fragment() {
     vec3 normal_world = normalize(mat3(INV_VIEW_MATRIX) * NORMAL);
     float n = max(0.0, dot(normal_world, normalize(toward_sun)));
     vec3 tint = mix(shadow, midtone, band(n, 0.36));
-    tint = mix(tint, vec3(1.0), band(n, 0.72));
+    tint = mix(tint, vec3(1.0), band(n, light_edge));
     ALBEDO = base_color.rgb * texture(base_map, UV).rgb * tint;
+    if (classify) {
+        ALBEDO = n < 0.36 ? vec3(1.,0.,0.) : (n < light_edge ? vec3(0.,1.,0.) : vec3(0.,0.,1.));
+    }
 }
 ```
 
@@ -103,7 +110,7 @@ Godot 4.6.3、Vulkan Forward Mobile、4× MSAA，应用原 open=1 补偿，保�
 
 上面的原始 Open 近景取 Blender Idle 第 1 帧，Godot 使用 GLB 绑定姿态，未播放动画。两边均为 open=1、正面方位角 0°，镜头略向上约 0.74°，96 mm 焦距，1440 × 1240。画面右颊的 M_Skin 在 (1160, 590) 处由 Blender 亮阶 (255, 230, 215) 落到 Godot 中间阶 (248, 218, 213)。此坐标仅适用于原始近景，不适用于下方范围更大的头部图。
 
-Blender 用 Shader to RGB 求光照后分阶，Godot 直接对世界法线与主光方向的点积分阶。两条管线对亮阶起点的判断有差异，但方向和冷暖关系一致。保留两边的 0.36 / 0.72 与 0.02。本轮没有重新标定阈值。
+Blender 用 Shader to RGB 求光照后分阶，Godot 直接对世界法线与主光方向的点积分阶。两条管线对亮阶起点的判断有差异，但方向和冷暖关系一致。保留两边的 0.36 / 0.72 与 0.02。下文另列 Godot 皮肤材质的阈值试验。
 
 ### 材质语义
 
@@ -111,7 +118,7 @@ GLB 携带 23 个 PBR 材质，未声明 KHR_materials_unlit。Godot 4.6.3 导�
 
 希望得到平涂效果时，需要在引擎内替换成 Unlit 或 Toon 材质。GLB 本身不包含 Blender 的灯光分阶、描边和修改器逻辑。
 
-### Godot 4.6.3 反向外壳实测
+### bb177b1 固定宽度参考
 
 **头部，正面，Idle 第 1 帧，open=1。** [Blender 原图](../../engine_test/outline/blender_head.png) · [Godot 原图](../../engine_test/outline/godot_head.png)
 
@@ -123,7 +130,7 @@ GLB 携带 23 个 PBR 材质，未声明 KHR_materials_unlit。Godot 4.6.3 导�
 
 [参考相机脚本](../../work/outline_reference_v7.py)在内存中求值，不保存 .blend。[Godot 测试场景](../../engine_test/outline.tscn)读取[同一组相机位置、目标点和水平视场](../../engine_test/outline/cameras.json)，定位到烘焙 Idle 的 0 秒并暂停，然后复用原有嘴部驱动。Godot 4.6.3 stable 在 Apple M3 Max、Vulkan Forward Mobile、4× MSAA 下运行。图片不做缩放或修图。
 
-反向外壳不会随 GLB / FBX 导出。[Godot 脚本](../../engine_test/outline.gd)按对象名读取 Blender 的 [Solidify 厚度表](style.json)，将 [outline.gdshader](../../engine_test/outline.gdshader) 作为独立 ShaderMaterial 挂到 Toon 材质的 next_pass。主材质缓存以原材质名和宽度共同区分，防止相同颜色的非描边对象继承外壳。运行时只重绘原有表面，不创建模型网格。参见 [Godot Material.next_pass](https://docs.godotengine.org/en/4.6/classes/class_material.html) 和 [Spatial Shader 坐标约定](https://docs.godotengine.org/en/4.6/tutorials/shaders/shader_reference/spatial_shader.html)。
+反向外壳不会随 GLB / FBX 导出。[Godot 脚本](../../engine_test/outline.gd)按对象名读取 Blender 的 [Solidify 厚度表](style.json)，在固定宽度对照中将 [outline_fixed.gdshader](../../engine_test/outline_fixed.gdshader) 作为独立 ShaderMaterial 挂到 Toon 材质的 next_pass。主材质缓存以原材质名和宽度共同区分，防止相同颜色的非描边对象继承外壳。运行时只重绘原有表面，不创建模型网格。参见 [Godot Material.next_pass](https://docs.godotengine.org/en/4.6/classes/class_material.html) 和 [Spatial Shader 坐标约定](https://docs.godotengine.org/en/4.6/tutorials/shaders/shader_reference/spatial_shader.html)。
 
 | 对象范围 | 数量 | 世界空间外推宽度 |
 |---|---:|---:|
@@ -139,3 +146,51 @@ Godot 侧描边仅覆盖表中 103 个对象的 157 个材质表面。其余 72 
 - **硬边与接缝。** 在每个对象内部跨材质表面对绑定坐标完全相同的点检查法线与 UV。共发现 2,016 个重复位置的额外顶点，法线点积低于 0.99999 的有 0 个，UV 不一致的有 0 个。该检查针对重复位置处分裂，不排除任意视角下的遮挡。两张同机位图未发现主轮廓开裂，无需重算法线、单独关闭对象或全局加粗。
 - **可见差别。** Blender 在邻近表面按 outline-group 衰减，最低保留 35% 厚度。最小 Godot 方案按对象使用恒定宽度，刘海内部短线、下颌与发帽重合处和衣摆叠层的局部粗细仍有不同。外套金边属于基础材质，不是额外一道描边。只验证这两个机位的主轮廓，不推断整段动作或全部翼尖的所有角度。
 - **Unity。** 未重建描边。若需要同类效果，应在 URP 另行实现剔除正面的外壳 pass，并按场景单位与蒙皮后法线验证厚度。
+
+### 描边差异与局部衰减
+
+![同机位头部，左为 bb177b1，右为顶点变宽](../../engine_test/outline_v2/head_comparison.png)
+
+![同机位外套，左为 bb177b1，右为顶点变宽](../../engine_test/outline_v2/coat_comparison.png)
+
+![后发与外套，本次补拍的固定宽度与变宽对照](../../engine_test/outline_v2/rear_comparison.png)
+
+**变宽覆盖**上表全部 103 个对象，含头、23 个头发对象、4 片外套、短裙和 74 个翼部对象。**固定宽度回退为 0 个**。原来无外壳的 72 个对象仍无外壳。三个机位未见新增主轮廓裂口。发梢之间仍会因前后遮挡出现短线，金边仍来自衣物材质。此结论仅覆盖截图视角。
+
+[导出脚本](../../work/export_outline_v2.py)读取原 outline-group，未入组的点按零权重处理。用 POINT 域的浮点 InkWeight 写入线性 (w, 1, 1, 1)，以 NAME 导出到[独立 GLB](../../engine_test/outline_v2/Reinforce_Eins_TV_outline.glb)。[导出校验](../../engine_test/outline_v2/export_check.json)逐项比较节点、原顶点属性、索引、蒙皮、形态键及动画采样，维持 175 网格、89 骨、5 Action、7 morph 对象。103 个对象的 COLOR_0 为归一化 16 位通道，17,887 条导出顶点记录中 127 条为零，12,636 条小于 1。与原组最大误差低于 0.000008。
+
+[Godot 4.6.3 回执](../../engine_test/outline_v2/audit.json)覆盖 157 个表面，读回 12,636 条衰减记录。各对象红通道最小值与 GLB 的最大差为 0.003861，低于 1/255。2,016 个重复坐标的法线、UV 和权重分裂各为 0。175 个世界缩放均为单位向量。[主着色器](../../engine_test/outline.gdshader)与[独立版本](../../engine_test/outline_v2.gdshader)内容相同。对蒙皮后的世界法线归一化，以米为单位计算厚度，公式为 `base_width × (0.35 + 0.65 × clamp(w, 0, 1))`。零权重保留 35%，满权重沿用原表。Toon 主材质不乘顶点色，防止红通道改变肤色。Unity 未重建描边。
+
+**检查方法**　在同一 GLB 副本上切换 Next Pass，固定宽度的头和外套图均与 bb177b1 的 RGB 完全一致。背面是本次新增的同机位对照。另将底色和背景清为黑、外壳输出白，保留深度测试和 4× MSAA，统计各原图矩形内 R8 ≥ 128 的像素。坐标为左上角 x、y、宽、高。掩码与原图均保存在 [outline_v2](../../engine_test/outline_v2/)。
+
+| 区域 | 矩形 px | 固定 | 变宽 | 描边覆盖减少 |
+|---|---|---:|---:|---:|
+| 刘海 | 480,300,500,305 | 12,813 | 11,296 | 11.84% |
+| 下颌与头发 | 450,800,540,175 | 8,071 | 5,625 | 30.31% |
+| 后发发梢与外套，背面 | 680,650,420,300 | 10,612 | 9,347 | 11.92% |
+| 短裙与外套 | 440,205,520,186 | 3,824 | 3,783 | 1.07% |
+| 衣摆与腿 | 450,391,530,405 | 5,488 | 5,408 | 1.46% |
+
+下颌与后发重叠处的厚线减轻。衣摆与腿附近变化小，未观察到明显少一条线。矩形内可能有多种轮廓，覆盖量能反映局部线条占用面积，不能据此推算消除了几条双线。
+
+### 右颊亮阶与光照方向
+
+![Blender 参考与 Godot 默认、微调及局部匹配试验](../../engine_test/cheek/comparison.png)
+
+[测量脚本](../../engine_test/cheek.gd)沿用最初的正面 Open 近景。基准图与原 Godot RGB 逐像素一致。在画面右侧 M_Skin 上，以原图左上角为原点，取中心 (1080,615)、半径 (127,78) 的椭圆，避开眼睛、头发和嘴。共 31,103 个像素。取 `n = max(0, dot(N_world, normalize(toward_sun)))`，以阈值中心划分，保留实际过渡总宽度 0.02。诊断渲染将暗、中、亮三阶编码为红、绿、蓝，按主通道计数。所有试验的阴影与未归类数均为零。见[数值回执](../../engine_test/cheek/results.json)与[分阶裁片](../../engine_test/cheek/)。
+
+| Godot 中间阶区间 | 中间阶像素 | 占比 | 亮阶像素 | (1160,590) 实际 RGB |
+|---|---:|---:|---:|---|
+| [0.36, 0.72) 默认 | 23,845 | 76.66% | 7,258 | 248,218,213 |
+| [0.36, 0.70) | 18,852 | 60.61% | 12,251 | 248,218,213 |
+| [0.36, 0.68) | 14,547 | 46.77% | 16,556 | 248,218,213 |
+| [0.36, 0.66) | 10,790 | 34.69% | 20,313 | 253,226,214 |
+| [0.36, 0.64) | 7,727 | 24.84% | 23,376 | 255,230,215 |
+| [0.36, 0.63) | 6,439 | 20.70% | 24,664 | 255,230,215 |
+| [0.36, 0.62) | 5,276 | 16.96% | 25,827 | 255,230,215 |
+
+**建议**　只想小幅扩展亮阶时，在 Godot 的 M_Skin 设置 `mat.set_shader_parameter("light_edge", 0.70)`，中间阶下降 16.05 个百分点。若专门匹配此近景，0.63 在本次候选中最接近参考，原采样点也回到亮阶。Blender 同一区域按成片 sRGB 到中间阶、亮阶两种标色的最近距离估计为 19.45%，与 0.63 的结果差约 1.25 个百分点。该估计包含抗锯齿和渐变，不能等同于 Blender 内部着色器分类。试验会影响整块皮肤材质，其他角度未标定，故不更改默认 0.36 / 0.72 或 Blender 参数。
+
+**方向复核**　从 [Blender 回执](engine_style.json)读取 Sun 的 +Z，换轴后与实际 shader 默认 `toward_sun` 的归一化向量差小于 0.000002。模型中 DirectionalLight3D 数量为 0，场景用 unshaded 和上述向量计算光照，无需新增灯光。亮阶位置的差异来自 Shader to RGB 与法线点积的求值方式。
+
+**Blender 回归**　重新渲染中性转台 30 帧。按帧号拼接的 896 × 720 RGB24 摘要与 bb177b1 [回执](../../engine_test/verification.json)一致，SHA-256 为 `246bf1f7afe026d819e20d3cd22382389b5172a3f0e8ce2a7887eb7b0babdd7d`。原工程、交付目录和描边厚度表未修改。

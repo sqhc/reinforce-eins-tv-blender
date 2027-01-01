@@ -167,15 +167,22 @@ def export():
     assert len(refs) == 4 and all((base/p).is_file() for p in refs), refs
 
 
-preflight()
-if any(arg in sys.argv for arg in ("--v61","--v62","--v7")):
-    # The negative solidify hull is a render effect, never part of a skinned export.
-    for obj in scene.objects:
-        if "TV Ink" in obj.modifiers:
-            obj.modifiers["TV Ink"].show_render = False
-            assert obj.data.materials[-1].name == "TV Ink"
-            obj.data.materials.pop(index=len(obj.data.materials)-1)
-metrics = bake()
-portable_materials()
-export()
-(ROOT / ("reports/v7/bake.json" if "--v7" in sys.argv else "reports/v62/bake.json" if "--v62" in sys.argv else "reports/v61/bake.json" if "--v61" in sys.argv else "reports/bake_v6.json")).write_text(json.dumps(metrics, indent=2)+"\n")
+
+def prepare_scene():
+    preflight()
+    if any(arg in sys.argv for arg in ("--v61","--v62","--v7")):
+        # The negative solidify hull is a render effect, never part of a skinned export.
+        for obj in scene.objects:
+            if "TV Ink" in obj.modifiers:
+                obj.modifiers["TV Ink"].show_render = False
+                assert obj.data.materials[-1].name == "TV Ink"
+                obj.data.materials.pop(index=len(obj.data.materials)-1)
+    metrics = bake()
+    portable_materials()
+    return metrics
+
+
+if __name__ == "__main__":
+    metrics = prepare_scene()
+    export()
+    (ROOT / ("reports/v7/bake.json" if "--v7" in sys.argv else "reports/v62/bake.json" if "--v62" in sys.argv else "reports/v61/bake.json" if "--v61" in sys.argv else "reports/bake_v6.json")).write_text(json.dumps(metrics, indent=2)+"\n")
