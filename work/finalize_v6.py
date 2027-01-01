@@ -67,7 +67,7 @@ paths = {Path(p) for p in ("README.md", "spec.json", "spec.md", "Reinforce_Eins_
 for folder in ("render/final", "render/qc", "render/anim", "render/face", "render/rig",
                "reports", "reports/baseline_v5", "reports/research_v6", "export", "work") + (("reports/v61", "render/v61") if v61 else ()) + (("reports/v62", "render/v62") if v62 else ()) + (("reports/v7", "reports/v7/phase1", "render/v7") if v7 else ()):
     for f in (root/folder).iterdir():
-        if f.is_file() and f.suffix in {".png", ".jpg", ".mp4", ".py", ".sh", ".md", ".json", ".txt", ".glb", ".obj", ".mtl", ".fbx"}:
+        if f.is_file() and f.suffix in {".png", ".jpg", ".mp4", ".py", ".sh", ".md", ".json", ".txt", ".csv", ".glb", ".obj", ".mtl", ".fbx"}:
             if f.name not in {"manifest.json", "deliverables.json"}:
                 paths.add(f.relative_to(root))
 files = {}

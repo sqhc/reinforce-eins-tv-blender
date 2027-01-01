@@ -1,0 +1,461 @@
+{
+  "sha256": "9af1cf970e199510de80ccf4388d4f353aa8a7437fc90d1c0b9781ae1f969694",
+  "patch_vertices": 321,
+  "against": [
+    "GEO-Arm_L",
+    "GEO-Arm_R",
+    "GEO-Belt",
+    "GEO-Belt_Stud_0",
+    "GEO-Belt_Stud_1",
+    "GEO-Belt_Stud_2",
+    "GEO-Belt_Stud_3",
+    "GEO-Belt_Stud_4",
+    "GEO-Belt_Stud_5",
+    "GEO-Belt_Trim_1002",
+    "GEO-Belt_Trim_1045",
+    "GEO-BlinkLid_L",
+    "GEO-BlinkLid_R",
+    "GEO-Body",
+    "GEO-Brow_L",
+    "GEO-Brow_R",
+    "GEO-Coat_Back_L",
+    "GEO-Coat_Back_R",
+    "GEO-Coat_Side_L",
+    "GEO-Coat_Side_R",
+    "GEO-Dress_Bodice",
+    "GEO-Dress_Collar",
+    "GEO-Dress_PipingCollar",
+    "GEO-Dress_PipingCollarTop",
+    "GEO-Dress_PipingSleeve_L",
+    "GEO-Dress_PipingSleeve_R",
+    "GEO-Dress_Shoulder_L",
+    "GEO-Dress_Shoulder_R",
+    "GEO-Dress_Skirt",
+    "GEO-Dress_Sleeve_L",
+    "GEO-Dress_Sleeve_R",
+    "GEO-Dress_TrimX_0",
+    "GEO-Dress_TrimX_1",
+    "GEO-Dress_TrimX_2",
+    "GEO-Eyeball_L",
+    "GEO-Eyeball_R",
+    "GEO-Eyelid_Dn_L",
+    "GEO-Eyelid_Dn_R",
+    "GEO-Eyelid_Up_L",
+    "GEO-Eyelid_Up_R",
+    "GEO-Finger_L_0",
+    "GEO-Finger_L_1",
+    "GEO-Finger_L_2",
+    "GEO-Finger_L_3",
+    "GEO-Finger_R_0",
+    "GEO-Finger_R_1",
+    "GEO-Finger_R_2",
+    "GEO-Finger_R_3",
+    "GEO-Glove_L",
+    "GEO-Glove_R",
+    "GEO-Glove_Trim_L",
+    "GEO-Glove_Trim_R",
+    "GEO-Hair_Back_0",
+    "GEO-Hair_Back_1",
+    "GEO-Hair_Back_2",
+    "GEO-Hair_Back_3",
+    "GEO-Hair_Back_4",
+    "GEO-Hair_Back_5",
+    "GEO-Hair_Back_6",
+    "GEO-Hair_Bang_0",
+    "GEO-Hair_Bang_1",
+    "GEO-Hair_Bang_2",
+    "GEO-Hair_Bang_3",
+    "GEO-Hair_Bang_4",
+    "GEO-Hair_Bang_5",
+    "GEO-Hair_Cap",
+    "GEO-Hair_Feather_0",
+    "GEO-Hair_Feather_1",
+    "GEO-Hair_Feather_2",
+    "GEO-Hair_Front_L",
+    "GEO-Hair_Front_R",
+    "GEO-Hair_Side_L_0",
+    "GEO-Hair_Side_L_1",
+    "GEO-Hair_Side_R_0",
+    "GEO-Hair_Side_R_1",
+    "GEO-Hand_L",
+    "GEO-Hand_R",
+    "GEO-Iris_L",
+    "GEO-Iris_R",
+    "GEO-Lash_Up_L",
+    "GEO-Lash_Up_R",
+    "GEO-Leg_L",
+    "GEO-Leg_R",
+    "GEO-Mouth",
+    "GEO-Shoe_CuffGold_L",
+    "GEO-Shoe_CuffGold_R",
+    "GEO-Shoe_Cuff_L",
+    "GEO-Shoe_Cuff_R",
+    "GEO-Shoe_Heel_L",
+    "GEO-Shoe_Heel_R",
+    "GEO-Shoe_L",
+    "GEO-Shoe_R",
+    "GEO-Shoe_ToeGold_L",
+    "GEO-Shoe_ToeGold_R",
+    "GEO-Shoe_Toe_L",
+    "GEO-Shoe_Toe_R",
+    "GEO-Sock_Short_L",
+    "GEO-Stocking_Long_R",
+    "GEO-Thumb_L",
+    "GEO-Thumb_R",
+    "GEO-Wing_Lower_L_Backing",
+    "GEO-Wing_Lower_L_C00",
+    "GEO-Wing_Lower_L_C01",
+    "GEO-Wing_Lower_L_C02",
+    "GEO-Wing_Lower_L_C03",
+    "GEO-Wing_Lower_L_C04",
+    "GEO-Wing_Lower_L_F00",
+    "GEO-Wing_Lower_L_F01",
+    "GEO-Wing_Lower_L_F02",
+    "GEO-Wing_Lower_L_F03",
+    "GEO-Wing_Lower_L_F04",
+    "GEO-Wing_Lower_L_F05",
+    "GEO-Wing_Lower_L_F06",
+    "GEO-Wing_Lower_L_F07",
+    "GEO-Wing_Lower_L_F08",
+    "GEO-Wing_Lower_L_F09",
+    "GEO-Wing_Lower_L_F10",
+    "GEO-Wing_Lower_R_Backing",
+    "GEO-Wing_Lower_R_C00",
+    "GEO-Wing_Lower_R_C01",
+    "GEO-Wing_Lower_R_C02",
+    "GEO-Wing_Lower_R_C03",
+    "GEO-Wing_Lower_R_C04",
+    "GEO-Wing_Lower_R_F00",
+    "GEO-Wing_Lower_R_F01",
+    "GEO-Wing_Lower_R_F02",
+    "GEO-Wing_Lower_R_F03",
+    "GEO-Wing_Lower_R_F04",
+    "GEO-Wing_Lower_R_F05",
+    "GEO-Wing_Lower_R_F06",
+    "GEO-Wing_Lower_R_F07",
+    "GEO-Wing_Lower_R_F08",
+    "GEO-Wing_Lower_R_F09",
+    "GEO-Wing_Lower_R_F10",
+    "GEO-Wing_Upper_L_Backing",
+    "GEO-Wing_Upper_L_C00",
+    "GEO-Wing_Upper_L_C01",
+    "GEO-Wing_Upper_L_C02",
+    "GEO-Wing_Upper_L_C03",
+    "GEO-Wing_Upper_L_C04",
+    "GEO-Wing_Upper_L_C05",
+    "GEO-Wing_Upper_L_F00",
+    "GEO-Wing_Upper_L_F01",
+    "GEO-Wing_Upper_L_F02",
+    "GEO-Wing_Upper_L_F03",
+    "GEO-Wing_Upper_L_F04",
+    "GEO-Wing_Upper_L_F05",
+    "GEO-Wing_Upper_L_F06",
+    "GEO-Wing_Upper_L_F07",
+    "GEO-Wing_Upper_L_F08",
+    "GEO-Wing_Upper_L_F09",
+    "GEO-Wing_Upper_L_F10",
+    "GEO-Wing_Upper_L_F11",
+    "GEO-Wing_Upper_L_F12",
+    "GEO-Wing_Upper_R_Backing",
+    "GEO-Wing_Upper_R_C00",
+    "GEO-Wing_Upper_R_C01",
+    "GEO-Wing_Upper_R_C02",
+    "GEO-Wing_Upper_R_C03",
+    "GEO-Wing_Upper_R_C04",
+    "GEO-Wing_Upper_R_C05",
+    "GEO-Wing_Upper_R_F00",
+    "GEO-Wing_Upper_R_F01",
+    "GEO-Wing_Upper_R_F02",
+    "GEO-Wing_Upper_R_F03",
+    "GEO-Wing_Upper_R_F04",
+    "GEO-Wing_Upper_R_F05",
+    "GEO-Wing_Upper_R_F06",
+    "GEO-Wing_Upper_R_F07",
+    "GEO-Wing_Upper_R_F08",
+    "GEO-Wing_Upper_R_F09",
+    "GEO-Wing_Upper_R_F10",
+    "GEO-Wing_Upper_R_F11",
+    "GEO-Wing_Upper_R_F12"
+  ],
+  "hyoid_candidates": [],
+  "garment_parts": [
+    "Dress_Skirt",
+    "Coat_Back_L",
+    "Coat_Back_R",
+    "Coat_Side_L",
+    "Coat_Side_R"
+  ],
+  "limbs": [
+    "Leg_L",
+    "Leg_R",
+    "Stocking_Long_R",
+    "Sock_Short_L",
+    "Shoe_L",
+    "Shoe_R"
+  ],
+  "hair": [
+    "Hair_Back_0",
+    "Hair_Back_1",
+    "Hair_Back_2",
+    "Hair_Back_3",
+    "Hair_Back_4",
+    "Hair_Back_5",
+    "Hair_Back_6"
+  ],
+  "targets": {
+    "coat": [
+      "Coat_Back_L",
+      "Coat_Back_R",
+      "Coat_Side_L",
+      "Coat_Side_R"
+    ],
+    "shoulder": [
+      "Dress_Shoulder_L",
+      "Dress_Shoulder_R"
+    ],
+    "wing": [
+      "Wing_Lower_L_Backing",
+      "Wing_Lower_L_C00",
+      "Wing_Lower_L_C01",
+      "Wing_Lower_L_C02",
+      "Wing_Lower_L_C03",
+      "Wing_Lower_L_C04",
+      "Wing_Lower_L_F00",
+      "Wing_Lower_L_F01",
+      "Wing_Lower_L_F02",
+      "Wing_Lower_L_F03",
+      "Wing_Lower_L_F04",
+      "Wing_Lower_L_F05",
+      "Wing_Lower_L_F06",
+      "Wing_Lower_L_F07",
+      "Wing_Lower_L_F08",
+      "Wing_Lower_L_F09",
+      "Wing_Lower_L_F10",
+      "Wing_Lower_R_Backing",
+      "Wing_Lower_R_C00",
+      "Wing_Lower_R_C01",
+      "Wing_Lower_R_C02",
+      "Wing_Lower_R_C03",
+      "Wing_Lower_R_C04",
+      "Wing_Lower_R_F00",
+      "Wing_Lower_R_F01",
+      "Wing_Lower_R_F02",
+      "Wing_Lower_R_F03",
+      "Wing_Lower_R_F04",
+      "Wing_Lower_R_F05",
+      "Wing_Lower_R_F06",
+      "Wing_Lower_R_F07",
+      "Wing_Lower_R_F08",
+      "Wing_Lower_R_F09",
+      "Wing_Lower_R_F10",
+      "Wing_Upper_L_Backing",
+      "Wing_Upper_L_C00",
+      "Wing_Upper_L_C01",
+      "Wing_Upper_L_C02",
+      "Wing_Upper_L_C03",
+      "Wing_Upper_L_C04",
+      "Wing_Upper_L_C05",
+      "Wing_Upper_L_F00",
+      "Wing_Upper_L_F01",
+      "Wing_Upper_L_F02",
+      "Wing_Upper_L_F03",
+      "Wing_Upper_L_F04",
+      "Wing_Upper_L_F05",
+      "Wing_Upper_L_F06",
+      "Wing_Upper_L_F07",
+      "Wing_Upper_L_F08",
+      "Wing_Upper_L_F09",
+      "Wing_Upper_L_F10",
+      "Wing_Upper_L_F11",
+      "Wing_Upper_L_F12",
+      "Wing_Upper_R_Backing",
+      "Wing_Upper_R_C00",
+      "Wing_Upper_R_C01",
+      "Wing_Upper_R_C02",
+      "Wing_Upper_R_C03",
+      "Wing_Upper_R_C04",
+      "Wing_Upper_R_C05",
+      "Wing_Upper_R_F00",
+      "Wing_Upper_R_F01",
+      "Wing_Upper_R_F02",
+      "Wing_Upper_R_F03",
+      "Wing_Upper_R_F04",
+      "Wing_Upper_R_F05",
+      "Wing_Upper_R_F06",
+      "Wing_Upper_R_F07",
+      "Wing_Upper_R_F08",
+      "Wing_Upper_R_F09",
+      "Wing_Upper_R_F10",
+      "Wing_Upper_R_F11",
+      "Wing_Upper_R_F12"
+    ]
+  },
+  "actions": {
+    "Idle": {
+      "frames": 72,
+      "details": {},
+      "garment": {},
+      "hair": {},
+      "head": {},
+      "sampled_clearance": {
+        "jaw": {
+          "frame": 57,
+          "mm": 37.24856674671173
+        },
+        "neck": {
+          "frame": 57,
+          "mm": 65.61298668384552
+        },
+        "jaw_tail_to_neck_tail": {
+          "frame": 57,
+          "mm": 38.670990616083145
+        }
+      },
+      "entire_head_mouth": [],
+      "added_head_mouth_frames": []
+    },
+    "WingFlap": {
+      "frames": 31,
+      "details": {},
+      "garment": {},
+      "hair": {},
+      "head": {},
+      "sampled_clearance": {
+        "jaw": {
+          "frame": 27,
+          "mm": 37.24860027432442
+        },
+        "neck": {
+          "frame": 23,
+          "mm": 65.6130462884903
+        },
+        "jaw_tail_to_neck_tail": {
+          "frame": 27,
+          "mm": 38.67103159427643
+        }
+      },
+      "entire_head_mouth": [],
+      "added_head_mouth_frames": []
+    },
+    "FaceDemo": {
+      "frames": 48,
+      "details": {},
+      "garment": {},
+      "hair": {},
+      "head": {},
+      "sampled_clearance": {
+        "jaw": {
+          "frame": 1,
+          "mm": 37.248704582452774
+        },
+        "neck": {
+          "frame": 12,
+          "mm": 60.255017131567
+        },
+        "jaw_tail_to_neck_tail": {
+          "frame": 1,
+          "mm": 38.6711061000824
+        }
+      },
+      "entire_head_mouth": [],
+      "added_head_mouth_frames": []
+    },
+    "FaceDemoV5": {
+      "frames": 42,
+      "details": {
+        "GEO-Mouth": {
+          "25": {
+            "triangle_pairs": 90,
+            "rings": [
+              "roll",
+              "crest",
+              "lip"
+            ]
+          },
+          "26": {
+            "triangle_pairs": 94,
+            "rings": [
+              "roll",
+              "crest",
+              "lip"
+            ]
+          },
+          "27": {
+            "triangle_pairs": 90,
+            "rings": [
+              "roll",
+              "crest",
+              "lip"
+            ]
+          },
+          "28": {
+            "triangle_pairs": 68,
+            "rings": [
+              "roll",
+              "crest",
+              "lip"
+            ]
+          }
+        }
+      },
+      "garment": {},
+      "hair": {},
+      "head": {
+        "GEO-Head/surface vs GEO-Mouth": {
+          "count": 4,
+          "ranges": [
+            [
+              25,
+              28
+            ]
+          ]
+        }
+      },
+      "sampled_clearance": {
+        "jaw": {
+          "frame": 26,
+          "mm": 36.75460442900658
+        },
+        "neck": {
+          "frame": 18,
+          "mm": 59.640102088451385
+        },
+        "jaw_tail_to_neck_tail": {
+          "frame": 26,
+          "mm": 38.08712959289551
+        }
+      },
+      "entire_head_mouth": [
+        [
+          25,
+          28
+        ]
+      ],
+      "added_head_mouth_frames": []
+    },
+    "SecondaryFlow": {
+      "frames": 96,
+      "details": {},
+      "garment": {},
+      "hair": {},
+      "head": {},
+      "sampled_clearance": {
+        "jaw": {
+          "frame": 1,
+          "mm": 37.248704582452774
+        },
+        "neck": {
+          "frame": 1,
+          "mm": 65.61311334371567
+        },
+        "jaw_tail_to_neck_tail": {
+          "frame": 1,
+          "mm": 38.6711061000824
+        }
+      },
+      "entire_head_mouth": [],
+      "added_head_mouth_frames": []
+    }
+  },
+  "patch_triangles": 658
+}

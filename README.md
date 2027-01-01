@@ -19,7 +19,9 @@
 
 **[v7 验收与使用说明](reports/v7/README.md)** · [张口近景](render/v7/open.png) · [腔体细节](render/v7/open_detail.png) · [半闭眼](render/v7/blink_half.png) · [30 帧对照](render/v7/rotation.png) · [局部转台](render/v7/detail.mp4)
 
-在 Blender 里选 Open 并将 Intensity 设为 1 即可检查口腔。导出后保留口腔几何和原有下颌动作。引擎手动控制嘴线形态键时，需另行驱动 jaw 或实现对应的唇缘位移，详见报告。
+在 Blender 里选 Open 并将 Intensity 设为 1 即可检查口腔。导出后保留口腔几何和原有下颌动作。引擎中将同一个 open 值传给嘴线和蒙皮前唇缘位移，保留动作原有的 jaw 角度。仅旋转下颌会使可见开口偏大。
+
+[Godot 4 与 Unity 驱动示例](reports/v7/engine_drive.md) · [牙列和舌头可见性评估](reports/v7/teeth_tongue_assessment.md) · [289 帧动态回归及嘴线残留](reports/v7/dynamic.md)
 
 ### v6.2 历史预览
 

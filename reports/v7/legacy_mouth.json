@@ -1,0 +1,71 @@
+{
+  "sha256": "3f7b03002bce7ea340227d68edd70a4dd2faf32be757ec23c4948d856ff03cd0",
+  "actions": {
+    "Idle": {
+      "frames": 72,
+      "hits": [
+        [
+          1,
+          72
+        ]
+      ],
+      "count": 72
+    },
+    "WingFlap": {
+      "frames": 31,
+      "hits": [
+        [
+          1,
+          31
+        ]
+      ],
+      "count": 31
+    },
+    "FaceDemo": {
+      "frames": 48,
+      "hits": [
+        [
+          1,
+          4
+        ],
+        [
+          20,
+          29
+        ],
+        [
+          43,
+          48
+        ]
+      ],
+      "count": 20
+    },
+    "FaceDemoV5": {
+      "frames": 42,
+      "hits": [
+        [
+          1,
+          6
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          37,
+          42
+        ]
+      ],
+      "count": 22
+    },
+    "SecondaryFlow": {
+      "frames": 96,
+      "hits": [
+        [
+          1,
+          96
+        ]
+      ],
+      "count": 96
+    }
+  }
+}

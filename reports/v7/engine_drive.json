@@ -1,0 +1,602 @@
+{
+  "targets": {
+    "GEO-BlinkLid_L": {
+      "mesh": 11,
+      "targetNames": [
+        "blink"
+      ],
+      "primitive_counts": [
+        1
+      ]
+    },
+    "GEO-BlinkLid_R": {
+      "mesh": 12,
+      "targetNames": [
+        "blink"
+      ],
+      "primitive_counts": [
+        1
+      ]
+    },
+    "GEO-Eyelid_Dn_L": {
+      "mesh": 36,
+      "targetNames": [
+        "squint",
+        "wide_open"
+      ],
+      "primitive_counts": [
+        2
+      ]
+    },
+    "GEO-Eyelid_Dn_R": {
+      "mesh": 37,
+      "targetNames": [
+        "squint",
+        "wide_open"
+      ],
+      "primitive_counts": [
+        2
+      ]
+    },
+    "GEO-Eyelid_Up_L": {
+      "mesh": 38,
+      "targetNames": [
+        "squint",
+        "wide_open"
+      ],
+      "primitive_counts": [
+        2
+      ]
+    },
+    "GEO-Eyelid_Up_R": {
+      "mesh": 39,
+      "targetNames": [
+        "squint",
+        "wide_open"
+      ],
+      "primitive_counts": [
+        2
+      ]
+    },
+    "GEO-Mouth": {
+      "mesh": 84,
+      "targetNames": [
+        "smile",
+        "open"
+      ],
+      "primitive_counts": [
+        2
+      ]
+    }
+  },
+  "blender": [
+    {
+      "open": 0,
+      "gap_mm": 1.9599199295043945,
+      "visible_mm": 0.0,
+      "rays": 0,
+      "upper_z_mm": 1497.480034828186,
+      "lower_z_mm": 1495.5201148986816
+    },
+    {
+      "open": 0.25,
+      "gap_mm": 3.7598609924316406,
+      "visible_mm": 1.0,
+      "rays": 170,
+      "upper_z_mm": 1498.4300136566162,
+      "lower_z_mm": 1494.6701526641846
+    },
+    {
+      "open": 0.5,
+      "gap_mm": 5.5599212646484375,
+      "visible_mm": 3.0,
+      "rays": 588,
+      "upper_z_mm": 1499.3799924850464,
+      "lower_z_mm": 1493.820071220398
+    },
+    {
+      "open": 0.75,
+      "gap_mm": 7.359981536865234,
+      "visible_mm": 4.75,
+      "rays": 1015,
+      "upper_z_mm": 1500.330090522766,
+      "lower_z_mm": 1492.9701089859009
+    },
+    {
+      "open": 1,
+      "gap_mm": 9.15992259979248,
+      "visible_mm": 6.75,
+      "rays": 1489,
+      "upper_z_mm": 1501.2800693511963,
+      "lower_z_mm": 1492.1201467514038
+    }
+  ],
+  "glb": {
+    "sha256": "95134c20b740391ef04d5cce13a78d5ffba0e56cee66959e74fc5d4bec5f2b94",
+    "imported": {
+      "meshes": 175,
+      "bones": 89,
+      "textures": [
+        "M_Bolero",
+        "M_ClosedLash",
+        "M_Mantle",
+        "M_Peplum"
+      ],
+      "hierarchy_matches": true,
+      "actions": 5,
+      "names": [
+        "FaceDemo",
+        "FaceDemoV5",
+        "Idle",
+        "SecondaryFlow",
+        "WingFlap"
+      ],
+      "morph_objects": 7,
+      "morphs": {
+        "GEO-BlinkLid_L": [
+          "blink"
+        ],
+        "GEO-BlinkLid_R": [
+          "blink"
+        ],
+        "GEO-Eyelid_Dn_L": [
+          "squint",
+          "wide_open"
+        ],
+        "GEO-Eyelid_Dn_R": [
+          "squint",
+          "wide_open"
+        ],
+        "GEO-Eyelid_Up_L": [
+          "squint",
+          "wide_open"
+        ],
+        "GEO-Eyelid_Up_R": [
+          "squint",
+          "wide_open"
+        ],
+        "GEO-Mouth": [
+          "smile",
+          "open"
+        ]
+      }
+    },
+    "head_vertices": 1303,
+    "mapped": 342,
+    "profile_rows": 266,
+    "jaw_weights": [
+      0.20999999344348907,
+      0.8500000238418579
+    ],
+    "morph_only": [
+      {
+        "open": 0,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9598007202148438,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5202341079712,
+        "gap_error_mm": -0.00011920928955078125,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0003593746830071274
+      },
+      {
+        "open": 0.25,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9598007202148438,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5202341079712,
+        "gap_error_mm": -1.8000602722167969,
+        "visible_error_mm": -1.0,
+        "max_head_error_mm": 0.9499788209506118
+      },
+      {
+        "open": 0.5,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9598007202148438,
+        "visible_mm": 1.0,
+        "rays": 118,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5202341079712,
+        "gap_error_mm": -3.6001205444335938,
+        "visible_error_mm": -2.0,
+        "max_head_error_mm": 1.8999576419012236
+      },
+      {
+        "open": 0.75,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9598007202148438,
+        "visible_mm": 1.75,
+        "rays": 257,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5202341079712,
+        "gap_error_mm": -5.400180816650391,
+        "visible_error_mm": -3.0,
+        "max_head_error_mm": 2.8500556546907387
+      },
+      {
+        "open": 1,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9598007202148438,
+        "visible_mm": 1.75,
+        "rays": 379,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5202341079712,
+        "gap_error_mm": -7.200121879577637,
+        "visible_error_mm": -5.0,
+        "max_head_error_mm": 3.800034476264446
+      }
+    ],
+    "morph_jaw": [
+      {
+        "open": 0,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9598007202148438,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5202341079712,
+        "gap_error_mm": -0.00011920928955078125,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0003593746830071274
+      },
+      {
+        "open": 0.25,
+        "added_jaw_deg": 2.4513,
+        "gap_mm": 3.777146339416504,
+        "visible_mm": 2.0,
+        "rays": 404,
+        "upper_z_mm": 1496.8832731246948,
+        "lower_z_mm": 1493.1061267852783,
+        "gap_error_mm": 0.01728534698486328,
+        "visible_error_mm": 1.0,
+        "max_head_error_mm": 2.330118022531959
+      },
+      {
+        "open": 0.5,
+        "added_jaw_deg": 4.9026,
+        "gap_mm": 5.585074424743652,
+        "visible_mm": 5.0,
+        "rays": 1102,
+        "upper_z_mm": 1496.288537979126,
+        "lower_z_mm": 1490.7034635543823,
+        "gap_error_mm": 0.025153160095214844,
+        "visible_error_mm": 2.0,
+        "max_head_error_mm": 4.659152088225602
+      },
+      {
+        "open": 0.75,
+        "added_jaw_deg": 7.353899999999999,
+        "gap_mm": 7.380366325378418,
+        "visible_mm": 7.25,
+        "rays": 1803,
+        "upper_z_mm": 1495.6969022750854,
+        "lower_z_mm": 1488.316535949707,
+        "gap_error_mm": 0.020384788513183594,
+        "visible_error_mm": 2.5,
+        "max_head_error_mm": 6.986191049452278
+      },
+      {
+        "open": 1,
+        "added_jaw_deg": 9.8052,
+        "gap_mm": 9.15980339050293,
+        "visible_mm": 8.25,
+        "rays": 2081,
+        "upper_z_mm": 1495.1095581054688,
+        "lower_z_mm": 1485.9497547149658,
+        "gap_error_mm": -0.00011920928955078125,
+        "visible_error_mm": 1.5,
+        "max_head_error_mm": 9.31005966157323
+      }
+    ],
+    "morph_profile": [
+      {
+        "open": 0,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9598007202148438,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5202341079712,
+        "gap_error_mm": -0.00011920928955078125,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0003593746830071274
+      },
+      {
+        "open": 0.25,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 3.75974178314209,
+        "visible_mm": 1.0,
+        "rays": 170,
+        "upper_z_mm": 1498.4300136566162,
+        "lower_z_mm": 1494.6702718734741,
+        "gap_error_mm": -0.00011920928955078125,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0003593746830071274
+      },
+      {
+        "open": 0.5,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 5.559802055358887,
+        "visible_mm": 3.0,
+        "rays": 588,
+        "upper_z_mm": 1499.3799924850464,
+        "lower_z_mm": 1493.8201904296875,
+        "gap_error_mm": -0.00011920928955078125,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0003593746830071274
+      },
+      {
+        "open": 0.75,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 7.359862327575684,
+        "visible_mm": 4.75,
+        "rays": 1015,
+        "upper_z_mm": 1500.330090522766,
+        "lower_z_mm": 1492.9702281951904,
+        "gap_error_mm": -0.00011920928955078125,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0003593746830071274
+      },
+      {
+        "open": 1,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 9.15980339050293,
+        "visible_mm": 6.75,
+        "rays": 1489,
+        "upper_z_mm": 1501.2800693511963,
+        "lower_z_mm": 1492.1202659606934,
+        "gap_error_mm": -0.00011920928955078125,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0003593746830071274
+      }
+    ]
+  },
+  "fbx": {
+    "sha256": "9bcb8cd31d7b9b82817854ac54d391d20f2d958ce72237887f6cdfa215a87485",
+    "imported": {
+      "meshes": 175,
+      "bones": 89,
+      "textures": [
+        "M_Bolero",
+        "M_ClosedLash",
+        "M_Mantle",
+        "M_Peplum"
+      ],
+      "hierarchy_matches": true,
+      "actions": 5,
+      "names": [
+        "RIG-Reinforce|RIG-Reinforce|FaceDemo",
+        "RIG-Reinforce|RIG-Reinforce|FaceDemoV5",
+        "RIG-Reinforce|RIG-Reinforce|Idle",
+        "RIG-Reinforce|RIG-Reinforce|SecondaryFlow",
+        "RIG-Reinforce|RIG-Reinforce|WingFlap"
+      ],
+      "morph_objects": 7,
+      "morphs": {
+        "GEO-BlinkLid_L": [
+          "blink"
+        ],
+        "GEO-BlinkLid_R": [
+          "blink"
+        ],
+        "GEO-Eyelid_Dn_L": [
+          "squint",
+          "wide_open"
+        ],
+        "GEO-Eyelid_Dn_R": [
+          "squint",
+          "wide_open"
+        ],
+        "GEO-Eyelid_Up_L": [
+          "squint",
+          "wide_open"
+        ],
+        "GEO-Eyelid_Up_R": [
+          "squint",
+          "wide_open"
+        ],
+        "GEO-Mouth": [
+          "smile",
+          "open"
+        ]
+      }
+    },
+    "head_vertices": 1223,
+    "mapped": 266,
+    "profile_rows": 266,
+    "jaw_weights": [
+      0.20999999344348907,
+      0.8500000238418579
+    ],
+    "morph_only": [
+      {
+        "open": 0,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816,
+        "gap_error_mm": 0.0,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0002738088369369507
+      },
+      {
+        "open": 0.25,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816,
+        "gap_error_mm": -1.799941062927246,
+        "visible_error_mm": -1.0,
+        "max_head_error_mm": 0.9499788490281933
+      },
+      {
+        "open": 0.5,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 1.0,
+        "rays": 118,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816,
+        "gap_error_mm": -3.600001335144043,
+        "visible_error_mm": -2.0,
+        "max_head_error_mm": 1.8999576559400146
+      },
+      {
+        "open": 0.75,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 1.75,
+        "rays": 257,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816,
+        "gap_error_mm": -5.40006160736084,
+        "visible_error_mm": -3.0,
+        "max_head_error_mm": 2.8500556640495414
+      },
+      {
+        "open": 1,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 1.75,
+        "rays": 379,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816,
+        "gap_error_mm": -7.200002670288086,
+        "visible_error_mm": -5.0,
+        "max_head_error_mm": 3.800034483283621
+      }
+    ],
+    "morph_jaw": [
+      {
+        "open": 0,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816,
+        "gap_error_mm": 0.0,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0002738088369369507
+      },
+      {
+        "open": 0.25,
+        "added_jaw_deg": 2.451275,
+        "gap_mm": 3.7772655487060547,
+        "visible_mm": 2.0,
+        "rays": 404,
+        "upper_z_mm": 1496.8832731246948,
+        "lower_z_mm": 1493.1060075759888,
+        "gap_error_mm": 0.017404556274414062,
+        "visible_error_mm": 1.0,
+        "max_head_error_mm": 2.3301445703280725
+      },
+      {
+        "open": 0.5,
+        "added_jaw_deg": 4.90255,
+        "gap_mm": 5.585193634033203,
+        "visible_mm": 5.0,
+        "rays": 1102,
+        "upper_z_mm": 1496.288537979126,
+        "lower_z_mm": 1490.7033443450928,
+        "gap_error_mm": 0.025272369384765625,
+        "visible_error_mm": 2.0,
+        "max_head_error_mm": 4.659301631964855
+      },
+      {
+        "open": 0.75,
+        "added_jaw_deg": 7.353825,
+        "gap_mm": 7.380485534667969,
+        "visible_mm": 7.25,
+        "rays": 1803,
+        "upper_z_mm": 1495.6969022750854,
+        "lower_z_mm": 1488.3164167404175,
+        "gap_error_mm": 0.020503997802734375,
+        "visible_error_mm": 2.5,
+        "max_head_error_mm": 6.986228558798303
+      },
+      {
+        "open": 1,
+        "added_jaw_deg": 9.8051,
+        "gap_mm": 9.15992259979248,
+        "visible_mm": 8.25,
+        "rays": 2081,
+        "upper_z_mm": 1495.1095581054688,
+        "lower_z_mm": 1485.9496355056763,
+        "gap_error_mm": 0.0,
+        "visible_error_mm": 1.5,
+        "max_head_error_mm": 9.310102193024768
+      }
+    ],
+    "morph_profile": [
+      {
+        "open": 0,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816,
+        "gap_error_mm": 0.0,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0002738088369369507
+      },
+      {
+        "open": 0.25,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 3.7598609924316406,
+        "visible_mm": 1.0,
+        "rays": 170,
+        "upper_z_mm": 1498.4300136566162,
+        "lower_z_mm": 1494.6701526641846,
+        "gap_error_mm": 0.0,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0002738088369369507
+      },
+      {
+        "open": 0.5,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 5.5599212646484375,
+        "visible_mm": 3.0,
+        "rays": 588,
+        "upper_z_mm": 1499.3799924850464,
+        "lower_z_mm": 1493.820071220398,
+        "gap_error_mm": 0.0,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0002738088369369507
+      },
+      {
+        "open": 0.75,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 7.359981536865234,
+        "visible_mm": 4.75,
+        "rays": 1015,
+        "upper_z_mm": 1500.330090522766,
+        "lower_z_mm": 1492.9701089859009,
+        "gap_error_mm": 0.0,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0002738088369369507
+      },
+      {
+        "open": 1,
+        "added_jaw_deg": 0.0,
+        "gap_mm": 9.15992259979248,
+        "visible_mm": 6.75,
+        "rays": 1489,
+        "upper_z_mm": 1501.2800693511963,
+        "lower_z_mm": 1492.1201467514038,
+        "gap_error_mm": 0.0,
+        "visible_error_mm": 0.0,
+        "max_head_error_mm": 0.0002738088369369507
+      }
+    ]
+  }
+}

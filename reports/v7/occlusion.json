@@ -1,0 +1,163 @@
+{
+  "parameters_mm": {
+    "small": [
+      7,
+      1,
+      0.5,
+      5,
+      1.5
+    ],
+    "medium": [
+      8.5,
+      2,
+      1,
+      7,
+      3
+    ],
+    "large": [
+      10,
+      3,
+      1.5,
+      8,
+      4.5
+    ],
+    "raised": [
+      8.5,
+      2,
+      1,
+      7,
+      7
+    ]
+  },
+  "angles": {
+    "-30": {
+      "visible": 1487,
+      "small": {
+        "upper": 41,
+        "lower": 0,
+        "tongue": 0,
+        "tongue_only": 0,
+        "teeth_union": 41,
+        "blocked": 41,
+        "remaining": 1446,
+        "percent": 2.76
+      },
+      "medium": {
+        "upper": 255,
+        "lower": 14,
+        "tongue": 0,
+        "tongue_only": 0,
+        "teeth_union": 269,
+        "blocked": 269,
+        "remaining": 1218,
+        "percent": 18.09
+      },
+      "large": {
+        "upper": 591,
+        "lower": 28,
+        "tongue": 22,
+        "tongue_only": 0,
+        "teeth_union": 619,
+        "blocked": 619,
+        "remaining": 868,
+        "percent": 41.63
+      },
+      "raised": {
+        "upper": 255,
+        "lower": 14,
+        "tongue": 53,
+        "tongue_only": 40,
+        "teeth_union": 269,
+        "blocked": 309,
+        "remaining": 1178,
+        "percent": 20.78
+      }
+    },
+    "0": {
+      "visible": 1489,
+      "small": {
+        "upper": 19,
+        "lower": 0,
+        "tongue": 0,
+        "tongue_only": 0,
+        "teeth_union": 19,
+        "blocked": 19,
+        "remaining": 1470,
+        "percent": 1.28
+      },
+      "medium": {
+        "upper": 289,
+        "lower": 23,
+        "tongue": 0,
+        "tongue_only": 0,
+        "teeth_union": 312,
+        "blocked": 312,
+        "remaining": 1177,
+        "percent": 20.95
+      },
+      "large": {
+        "upper": 658,
+        "lower": 30,
+        "tongue": 0,
+        "tongue_only": 0,
+        "teeth_union": 688,
+        "blocked": 688,
+        "remaining": 801,
+        "percent": 46.21
+      },
+      "raised": {
+        "upper": 289,
+        "lower": 23,
+        "tongue": 78,
+        "tongue_only": 78,
+        "teeth_union": 312,
+        "blocked": 390,
+        "remaining": 1099,
+        "percent": 26.19
+      }
+    },
+    "30": {
+      "visible": 1487,
+      "small": {
+        "upper": 41,
+        "lower": 0,
+        "tongue": 0,
+        "tongue_only": 0,
+        "teeth_union": 41,
+        "blocked": 41,
+        "remaining": 1446,
+        "percent": 2.76
+      },
+      "medium": {
+        "upper": 255,
+        "lower": 16,
+        "tongue": 0,
+        "tongue_only": 0,
+        "teeth_union": 271,
+        "blocked": 271,
+        "remaining": 1216,
+        "percent": 18.22
+      },
+      "large": {
+        "upper": 590,
+        "lower": 28,
+        "tongue": 22,
+        "tongue_only": 0,
+        "teeth_union": 618,
+        "blocked": 618,
+        "remaining": 869,
+        "percent": 41.56
+      },
+      "raised": {
+        "upper": 255,
+        "lower": 16,
+        "tongue": 53,
+        "tongue_only": 38,
+        "teeth_union": 271,
+        "blocked": 309,
+        "remaining": 1178,
+        "percent": 20.78
+      }
+    }
+  }
+}

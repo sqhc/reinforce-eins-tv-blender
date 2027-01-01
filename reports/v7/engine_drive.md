@@ -1,0 +1,165 @@
+# v7 外部引擎的 Open 驱动
+
+对外只暴露一个标量 `w = clamp(open, 0, 1)`。把它写给 GEO-Mouth 的 `open`，并用同一个值在骨骼蒙皮**之前**移动 GEO-Head 口周顶点。保留动作中已有的下颌姿态，映射为 **Δjaw(w) = 0°，jaw 最终角度 = 当前动作角度**。不要把骨骼的当前旋转清零。
+
+## 为什么需要补偿
+
+Blender 中的嘴线形态键只移动 GEO-Mouth，最大位移为 3.40 mm。GEO-Head 没有形态键。它的两个局部位移修改器读取嘴线 open，并沿头部局部 Z 改变唇形。导出后，原有的骨骼蒙皮和嘴线目标都在，两个修改器没有在引擎中执行。
+
+使用顶点位移，公式为 `Δ上方向(mm) = w × (3.8 × Open upper 权重 − 3.4 × Open lower 权重)`。以未变形的绑定坐标为起点，每帧重新计算。硬件或 CPU 顶点缓冲均可。不要直接在已蒙皮的世界坐标上叠加。这样不需要第 8 个 morph 对象，也不会把下颌动画重复施加一次。示例只处理 open，其他形态键取零。
+
+[坐标与位移表](lip_profile.csv)包含 266 个非零位置，单位为米，列为 Blender 绑定空间的 `(X, Z, −Y, ΔZ)`。前三列已经转成 glTF 的 Y 向上坐标。最后一列是 w=1 的有符号位移。对每个导入顶点，在相同坐标系中用半径 0.00001 m 查找唯一的行，未命中取 0，全部 266 行必须至少命中一次。材质边界处的重复点都要应用。GLB 重导入头部共 1,303 点，实际命中 342 点。FBX 为 1,223 点，命中 266 点。不能直接使用 Blender 顶点序号。
+
+## 两种格式的无修改器验证
+
+[脚本](../../work/engine_v7.py)先测量 Blender 源场景 Idle 第 1 帧，再在两个空场景分别导入原始 GLB 和 FBX。引擎计算只读绑定坐标、嘴线目标差、骨骼枢轴与权重。对每个点先施加目标差，再以 jaw 权重混合绕枢轴旋转后的点和原点。未调用导入对象的求值网格或修改器。对照组不读位移表进行变形，补偿组另用上面的 CSV。两次导入均为 175 网格、89 骨、5 Action、7 morph 对象。
+
+每格依次为**中央唇距 / 正面中央可见开口**，单位 mm。前者是上下唇环中央点的高度差。后者是中央列首个命中内壁且未被嘴线遮住的射线数乘 0.25 mm。整个窗口 161 × 63，测量条件与 v7 一致。
+
+| 格式 | w | Blender | 仅 morph | morph + 拟合 jaw | morph + 顶点补偿 | 补偿后正面内壁采样 |
+|---|---:|---:|---:|---:|---:|---:|
+| GLB | 0.5 | 5.56 / 3.00 | 1.96 / 1.00 | 5.59 / 5.00 | 5.56 / 3.00 | 588 |
+| GLB | 1 | 9.16 / 6.75 | 1.96 / 1.75 | 9.16 / 8.25 | 9.16 / 6.75 | 1,489 |
+| FBX | 0.5 | 5.56 / 3.00 | 1.96 / 1.00 | 5.59 / 5.00 | 5.56 / 3.00 | 588 |
+| FBX | 1 | 9.16 / 6.75 | 1.96 / 1.75 | 9.16 / 8.25 | 9.16 / 6.75 | 1,489 |
+
+- **仅骨骼近似的限制**。为拟合满开唇距，沿 Blender 绑定空间 +X 轴绕 jaw 根部 (0,0,1.5) m 增加 `9.8052° × w`（GLB）或 `9.8051° × w`（FBX）。半开约 4.903°。上、下唇中心的 jaw 权重为 0.21、0.85，旋转把两唇和嘴线一起带低。满开时两唇中心各比目标低约 6.17 mm。半开、满开可见高度分别多 2.00、1.50 mm，超过 0.5 mm，不能只按唇距验收。
+- **引擎补偿参数**。撤掉以上拟合角，附加角回到 0°，应用位移表。半开时上唇中央 +1.90 mm、下唇 −1.70 mm，满开时 +3.80、−3.40 mm。0、0.25、0.5、0.75、1 五档中，两格式最大唇距绝对误差小于 0.001 mm，可见高度差均为 0 个采样格，全部头部顶点的最大位置误差小于 0.001 mm。[完整数据](engine_drive.json)包括原文件 SHA-256、角度、各档误差与射线数。该结果验证静态几何和投影，不保证不同渲染器的法线、阴影或像素一致。
+
+## 按名寻址
+
+直接解析 GLB 的 JSON 块。由 `nodes[].mesh` 定位 `meshes[index].extras.targetNames`，按大小写取名，再使用相同下标的 `primitives[].targets`。七个节点共 12 个目标，逐个 primitive 已核对数量，两个格式重导入后均与源键名及顺序相同。
+
+| 节点 | mesh 索引 | targetNames，按 0 起算 |
+|---|---|---|
+| GEO-Mouth | 84 | smile、open |
+| GEO-BlinkLid_L / R | 11、12 | blink |
+| GEO-Eyelid_Dn_L / R | 36、37 | squint、wide_open |
+| GEO-Eyelid_Up_L / R | 38、39 | squint、wide_open |
+
+当前嘴线 open 的下标是 1。`extras.targetNames` 是[导入器约定](https://github.com/KhronosGroup/glTF/issues/2585)。若第三方导入器丢弃名称，可从原 GLB 的上述路径读表并核对顺序，不能假定任一导入器都保留名称。FBX 走自身的 blend shape 通道。
+
+## Godot 4 示例
+
+使用未压缩的 GLB 头部 ArrayMesh，绑定空间与表一致。将 CSV 作为原文件保留在 `res://lip_profile.csv`，关闭顶点压缩与自动生成的独立阴影网格。给已有节点挂脚本并指定两个 MeshInstance3D。每个角色使用自己的运行时头部缓冲。示例展示半开 1 秒后全开，不编辑场景资产。接口见 [MeshInstance3D](https://docs.godotengine.org/en/stable/classes/class_meshinstance3d.html)、[ArrayMesh 顶点更新](https://docs.godotengine.org/en/stable/classes/class_arraymesh.html#class-arraymesh-method-surface-update-vertex-region) 和 [Mesh 格式](https://docs.godotengine.org/en/stable/classes/class_mesh.html)。
+
+```gdscript
+extends Node
+@export var head: MeshInstance3D
+@export var mouth: MeshInstance3D
+var mesh: ArrayMesh
+var base := []
+var delta := []
+var index: int
+
+func _ready():
+    index = mouth.find_blend_shape_by_name("open")
+    assert(index >= 0)
+    var file := FileAccess.open("res://lip_profile.csv", FileAccess.READ)
+    file.get_csv_line()
+    var rows := []
+    while not file.eof_reached():
+        var c := file.get_csv_line()
+        if c.size() == 4:
+            rows.append([Vector3(float(c[0]), float(c[1]), float(c[2])), float(c[3])])
+    var used := {}
+    mesh = head.mesh.duplicate() as ArrayMesh
+    head.mesh = mesh
+    for s in range(mesh.get_surface_count()):
+        var fmt := mesh.surface_get_format(s)
+        assert((fmt & Mesh.ARRAY_FLAG_COMPRESS_ATTRIBUTES) == 0)
+        var v: PackedVector3Array = mesh.surface_get_arrays(s)[Mesh.ARRAY_VERTEX]
+        var dz := PackedFloat32Array()
+        dz.resize(v.size())
+        for i in range(v.size()):
+            for k in range(rows.size()):
+                if v[i].distance_to(rows[k][0]) <= 0.00001:
+                    dz[i] = rows[k][1]
+                    used[k] = true
+                    break
+        base.append(v)
+        delta.append(dz)
+    if used.size() != 266:
+        push_error("Check CSV, axes, scale and compression")
+        return
+    drive(0.5)
+    await get_tree().create_timer(1.0).timeout
+    drive(1.0)
+
+func drive(value: float):
+    var w := clampf(value, 0.0, 1.0)
+    mouth.set_blend_shape_value(index, w)
+    for s in range(base.size()):
+        var v: PackedVector3Array = base[s].duplicate()
+        for i in range(v.size()):
+            v[i] += Vector3.UP * delta[s][i] * w
+        mesh.surface_update_vertex_region(s, 0, v.to_byte_array())
+```
+
+## Unity 示例
+
+保存为 `LipOpen.cs`，挂到已有节点，指定两个 SkinnedMeshRenderer 和 CSV TextAsset。启用头部网格 Read/Write，关闭网格压缩。示例默认导入转换为 X 镜像，模型朝 +Z，单位米。若导入器翻转 Z 而非 X，改 `axis` 为 (1,1,−1)。若 FBX 轴交换、单位或偏移保存在父节点，需先将头部绑定坐标转换为表坐标，并用逆变换将位移向量转回头部空间。不要用动画后的世界坐标查表。权重取导入的[目标帧满权重](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Mesh.GetBlendShapeFrameWeight.html)，由 [SetBlendShapeWeight](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/SkinnedMeshRenderer.SetBlendShapeWeight.html) 写入。
+
+```csharp
+using UnityEngine;
+using System.Collections;
+using System.Globalization;
+using System;
+
+public class LipOpen : MonoBehaviour {
+    public SkinnedMeshRenderer head, mouth;
+    public TextAsset profile;
+    public Vector3 axis = new Vector3(-1, 1, 1);
+    Mesh original, runtime;
+    Vector3[] basis, current;
+    float[] dz;
+    int index;
+    float full;
+
+    IEnumerator Start() {
+        Mesh m = mouth.sharedMesh;
+        index = m.GetBlendShapeIndex("open");
+        if (index < 0) throw new Exception("Missing open");
+        full = m.GetBlendShapeFrameWeight(index, m.GetBlendShapeFrameCount(index)-1);
+        original = head.sharedMesh;
+        basis = original.vertices;
+        current = new Vector3[basis.Length];
+        dz = new float[basis.Length];
+        int matched = 0;
+        foreach (string row in profile.text.Trim().Split('\n')) {
+            if (row.StartsWith("x_m,")) continue;
+            var r = Array.ConvertAll(row.Split(','), s => float.Parse(s, CultureInfo.InvariantCulture));
+            Vector3 p = Vector3.Scale(new Vector3(r[0],r[1],r[2]), axis);
+            bool found = false;
+            for (int i=0; i<basis.Length; ++i) {
+                if ((basis[i]-p).sqrMagnitude > 1e-10f) continue;
+                dz[i] = axis.y * r[3];
+                found = true;
+            }
+            if (found) ++matched;
+        }
+        if (matched != 266) throw new Exception("Check CSV, axes, scale and compression");
+        runtime = Instantiate(original);
+        head.sharedMesh = runtime;
+        Drive(0.5f);
+        yield return new WaitForSeconds(1f);
+        Drive(1f);
+    }
+
+    public void Drive(float value) {
+        float w = Mathf.Clamp01(value);
+        mouth.SetBlendShapeWeight(index, w*full);
+        for (int i=0; i<basis.Length; ++i)
+            current[i] = basis[i] + Vector3.up * (w*dz[i]);
+        runtime.vertices = current;
+    }
+
+    void OnDestroy() {
+        if (runtime == null) return;
+        if (head && head.sharedMesh == runtime) head.sharedMesh = original;
+        Destroy(runtime);
+    }
+}
+```
+
+两个示例只复制实例的运行时顶点数据，不创建角色节点、骨骼或形态键。若动画控制器每帧回写嘴线权重，在动画求值后调用驱动。示例用于比较顶点位置，沿用原法线。验证工作在 Blender 内独立模拟完成，Unity 示例已用本机 6000.3.11f1 程序集编译通过，未在两款引擎中运行示例。
