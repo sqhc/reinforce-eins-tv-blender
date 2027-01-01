@@ -14,10 +14,10 @@
   "wing_span_mm": 2249.0,
   "wing_top_mm": 2140.6,
   "mesh_objects": 175,
-  "vertices": 33760,
+  "vertices": 34071,
   "max_influences": 3,
   "unweighted_vertices": 0,
-  "triangles_audit": 66916,
+  "triangles_audit": 67538,
   "face_objects": {
     "eyeballs": 2,
     "iris_pupil_disks": 2,
@@ -25,5 +25,6 @@
     "blink_cards": 2,
     "lashes": 2
   },
-  "wing_span_note": "measured tip-to-tip; design target 2400mm, actual 2249mm (-6.3%)"
+  "wing_span_note": "measured tip-to-tip; design target 2400mm, actual 2249mm (-6.3%)",
+  "oral_depth_mm": 20.0
 }

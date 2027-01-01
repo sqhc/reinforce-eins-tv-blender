@@ -23,7 +23,7 @@ def install():
     save('lashes')
 
 
-def audit():
+def audit(triangles=66916, output=write):
     plugin=Path(os.environ.get('DSH_BLENDER_PLUGIN',Path.home()/'.dsh/profiles/desktop/node_modules/dsh-blender-plugin'))
     sys.path.insert(0,str(plugin/'runtime/py/core'))
     import offline_bootstrap
@@ -52,9 +52,9 @@ def audit():
             zero+=sum(t.area<=1e-14 for t in ob.data.loop_triangles)
         results[name]=dict(totals=totals,failed=bad,zero_triangles=zero,hide_upper_lashes=expected)
         print(name,totals['objects'],totals['tris'],bad,zero,flush=True)
-        assert totals['objects']==175 and totals['tris']==66916 and not bad and not zero,totals
+        assert totals['objects']==175 and totals['tris']==triangles and not bad and not zero,totals
     expressions.select(0,1)
-    write('expressions',results)
+    output('expressions',results)
 
 
 def preview():

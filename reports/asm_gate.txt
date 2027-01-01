@@ -13,7 +13,7 @@
         "mode": "audit_mesh",
         "totals": {
           "objects": 175,
-          "tris": 66916,
+          "tris": 67538,
           "boundary_edges": 0,
           "nonmanifold_edges": 0,
           "degenerate_faces": 0,
@@ -42,14 +42,14 @@
     {
       "id": "clash_all",
       "state": "pass",
-      "reason": "扫了 175 件 / 2028 对候选：clash=0 contained=0 hidden_ok=694 contact=11 gap=1323 float=0 unresolved=0 → pass",
+      "reason": "扫了 175 件 / 2028 对候选：clash=0 contained=0 hidden_ok=693 contact=12 gap=1323 float=0 unresolved=0 → pass",
       "receipt": {
         "ok": true,
         "verdict": "pass",
         "counts": {
           "clash": 0,
-          "hidden_ok": 694,
-          "contact": 11,
+          "hidden_ok": 693,
+          "contact": 12,
           "gap": 1323,
           "float": 0,
           "contained": 0,
@@ -120,7 +120,7 @@
           "a": "P-Head",
           "b": "P-Hair",
           "state": "contact",
-          "gap_mm": 0.0004,
+          "gap_mm": 0.0018,
           "limit_mm": 12.0
         },
         {
@@ -188,13 +188,13 @@
           "id": "IF-02",
           "a": "P-Head",
           "b": "P-Hair",
-          "measured_gap_mm": 0.0004,
+          "measured_gap_mm": 0.0018,
           "bbox_gap_mm": 0.0,
           "expected_mm": 0.0,
           "tol_mm": 12.0,
-          "deviation_mm": 0.0004,
+          "deviation_mm": 0.0018,
           "state": "pass",
-          "why": "接口 IF-02 实测单边间隙 0.000 mm，期望 0.000 ± 12.000 mm"
+          "why": "接口 IF-02 实测单边间隙 0.002 mm，期望 0.000 ± 12.000 mm"
         },
         {
           "kind": "interface",
@@ -274,8 +274,8 @@
   "trend": {
     "clash": 0,
     "contained": 0,
-    "hidden_ok": 694,
-    "contact": 11,
+    "hidden_ok": 693,
+    "contact": 12,
     "gap": 1323,
     "unresolved": 0,
     "float": 0,
@@ -302,7 +302,7 @@
   "manifest": {
     "assembly": "Reinforce_Eins_TV",
     "sealed": false,
-    "manifest_md5": "28ecfed72b352eb2f3b05d351889e887f0890c5110a96954197dda270884c6fa",
+    "manifest_md5": "8b27eed830f4ef540460f8652eea48886e1e72e4d353ba3d79a5a36d2046ef16",
     "counts": {
       "parts": 8,
       "interfaces": 7,
@@ -327,9 +327,9 @@
     "md_errors": {},
     "hidden_skipped": 0
   },
-  "receipt_md5": "1d176ee4b253b2a331786bb2593ce3c3f0f7c1abf48040da2518bfdb802327b9",
+  "receipt_md5": "a0b191b1c5c0d641ec0daddef1d2a1db69fa79ece69b9b111214941dca703236",
   "units": {
     "mm_per_unit": 1000.0
   },
-  "ms": 31607
+  "ms": 30939
 }

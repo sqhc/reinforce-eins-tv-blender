@@ -10,7 +10,7 @@
     "heads": 7.5,
     "head_mm": 224,
     "pose_rest": "A-pose",
-    "face": "ellipsoid eyeballs + iris/pupil disks + 4 eyelid caps + 2 blink cards + upper lashes; jaw/brow expression bones",
+    "face": "ellipsoid eyeballs, iris/pupil disks, 4 eyelid caps, 2 blink cards, upper lashes, jaw/brow bones and closed oral pocket in Head",
     "eye_shape_keys": [
       "blink",
       "squint",
@@ -21,7 +21,7 @@
       "open"
     ],
     "wing_span_target_mm": 2400,
-    "render": "EEVEE, Standard, three-tone cel shading"
+    "render": "EEVEE, Standard, Constant three-tone cel shading, 0.02 band edge width"
   },
   "measured": {
     "overall_bbox_mm": [
@@ -39,10 +39,10 @@
     "wing_span_mm": 2249.0,
     "wing_top_mm": 2140.6,
     "mesh_objects": 175,
-    "vertices": 33760,
+    "vertices": 34071,
     "max_influences": 3,
     "unweighted_vertices": 0,
-    "triangles_audit": 66916,
+    "triangles_audit": 67538,
     "face_objects": {
       "eyeballs": 2,
       "iris_pupil_disks": 2,
@@ -50,7 +50,8 @@
       "blink_cards": 2,
       "lashes": 2
     },
-    "wing_span_note": "measured tip-to-tip; design target 2400mm, actual 2249mm (-6.3%)"
+    "wing_span_note": "measured tip-to-tip; design target 2400mm, actual 2249mm (-6.3%)",
+    "oral_depth_mm": 20.0
   },
   "rig": {
     "armature": "RIG-Reinforce",

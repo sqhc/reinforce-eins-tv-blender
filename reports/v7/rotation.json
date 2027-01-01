@@ -1,0 +1,22 @@
+{
+  "cheek": {
+    "pre": {
+      "pixels_delta_ge_32": 0,
+      "peak": 0
+    },
+    "detail": {
+      "pixels_delta_ge_32": 0,
+      "peak": 0
+    }
+  },
+  "hair": {
+    "pre": {
+      "pixels_delta_ge_32": 65575,
+      "peak": 2403
+    },
+    "detail": {
+      "pixels_delta_ge_32": 64684,
+      "peak": 2378
+    }
+  }
+}

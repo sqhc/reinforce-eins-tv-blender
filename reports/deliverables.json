@@ -1,6 +1,6 @@
 {
   "name": "Reinforce_Eins_TV",
-  "version": 6.2,
+  "version": 7,
   "units": "mm",
   "coordinate": {
     "up": "Z",
@@ -16,12 +16,12 @@
   ],
   "files": {
     "README.md": {
-      "bytes": 14822,
-      "md5": "56f65a7a0304519782ae88f27db5e445"
+      "bytes": 16141,
+      "md5": "71aa8ef9ae7320f301c614a085188884"
     },
     "Reinforce_Eins_TV.blend": {
-      "bytes": 1150671,
-      "md5": "6ecd22b30a6456c75fa1a63524627c68"
+      "bytes": 1173238,
+      "md5": "d2a4f99ff35f528f81b2a5d56fc303aa"
     },
     "design_preview_eye_v5.md": {
       "bytes": 1167,
@@ -44,20 +44,20 @@
       "md5": "dc6c429efba42efa510d4bf3f6e9f95d"
     },
     "export/Reinforce_Eins_TV.fbx": {
-      "bytes": 19070508,
-      "md5": "bdb8f0d9a8ccc919eb2c1e97fb7f6fb0"
+      "bytes": 19083596,
+      "md5": "f00cc9478152abd09780a56a77677e38"
     },
     "export/Reinforce_Eins_TV.glb": {
-      "bytes": 2524688,
-      "md5": "0dbdccf251e5a0b348dceb62bd146341"
+      "bytes": 2547464,
+      "md5": "61a462d88dc056fde85adeaba759f7f8"
     },
     "export/Reinforce_Eins_TV.mtl": {
       "bytes": 4199,
       "md5": "55dff7a3d9cf6c29fbe37e78408d2d2e"
     },
     "export/Reinforce_Eins_TV.obj": {
-      "bytes": 4674588,
-      "md5": "ba9c0504b7c5f8f644df07783f5c5e4f"
+      "bytes": 4717162,
+      "md5": "3e22f9a20025bfd030cb141c819828e8"
     },
     "render/anim/secondary.mp4": {
       "bytes": 224290,
@@ -263,21 +263,49 @@
       "bytes": 830067,
       "md5": "c8c86aefc75348919b700e744a49c6ba"
     },
+    "render/v7/blink_half.png": {
+      "bytes": 1482576,
+      "md5": "3dac04a8253ce55744dfe48b8b767006"
+    },
+    "render/v7/detail.mp4": {
+      "bytes": 534965,
+      "md5": "626d49a7d2ac280b3816ed38fd686c29"
+    },
+    "render/v7/neutral.png": {
+      "bytes": 3207813,
+      "md5": "7373f245b9d6d6adcd997a2b7ecbf3c7"
+    },
+    "render/v7/open.png": {
+      "bytes": 1499220,
+      "md5": "665572189026bc7cea39c778d9eab74d"
+    },
+    "render/v7/open_detail.png": {
+      "bytes": 668258,
+      "md5": "18544b527b4699abb4c180bb2fdebb16"
+    },
+    "render/v7/rest.png": {
+      "bytes": 1490752,
+      "md5": "f0c3f8e9f24cff9b557944a0d80f2abb"
+    },
+    "render/v7/rotation.png": {
+      "bytes": 819658,
+      "md5": "ea89b29a10ada2f744f8a7c8f7f70332"
+    },
     "reports/asm_gate.txt": {
       "bytes": 9021,
-      "md5": "9751fdeed239ae48a80b0ffb4cbf057f"
+      "md5": "cf6363362a2e0511a465c9eeda83a919"
     },
     "reports/asm_scan.txt": {
       "bytes": 10528,
-      "md5": "d28ff5c218364c7766a75ecb7f53ba54"
+      "md5": "0fb75428d257ce1361cd3ed2b19a3940"
     },
     "reports/assembly.json": {
       "bytes": 19865,
-      "md5": "1a77d2ab78998aaf4f2c0a841459d49a"
+      "md5": "99190753ddb458dfa942cbf647e548f1"
     },
     "reports/audit_scene.txt": {
       "bytes": 15207,
-      "md5": "625bb2be6127a7936b02a09f4b6f6668"
+      "md5": "a0177fea4e3c2ba44ccd806dd0f005ee"
     },
     "reports/bake_v6.json": {
       "bytes": 94,
@@ -308,16 +336,16 @@
       "md5": "03373c9f7e9171902faf746418ccd32a"
     },
     "reports/measures.json": {
-      "bytes": 601,
-      "md5": "20018e57b8a9c01ad657828ce4de3ce8"
+      "bytes": 626,
+      "md5": "a4728dbd322e3d2ee67237327e72b5d7"
     },
     "reports/presets_v6.json": {
       "bytes": 4117,
       "md5": "937abbef01e650aad8659dfdaa581c66"
     },
     "reports/qc_report.md": {
-      "bytes": 5123,
-      "md5": "d5b7ec94e1945748515e48ff58e39938"
+      "bytes": 5210,
+      "md5": "f854e85546ca2fc9d113f3fa437501fe"
     },
     "reports/research_v6/README.md": {
       "bytes": 7936,
@@ -439,17 +467,105 @@
       "bytes": 22094,
       "md5": "ee17638d3e1d96d24437197cb9d13945"
     },
+    "reports/v7/README.md": {
+      "bytes": 5976,
+      "md5": "165b369d7f415322f0a4f368422364d1"
+    },
+    "reports/v7/bake.json": {
+      "bytes": 94,
+      "md5": "1a9f0a4762c9f232fda56da3d5304acc"
+    },
+    "reports/v7/expressions.json": {
+      "bytes": 4727,
+      "md5": "7071f50ce99df11a8fe9d52e77c85160"
+    },
+    "reports/v7/fbx.json": {
+      "bytes": 1387,
+      "md5": "ed91c97679d1f70509b2ef889c8175c1"
+    },
+    "reports/v7/glb.json": {
+      "bytes": 1247,
+      "md5": "255b0eb10dc69ad567efb3130b328a21"
+    },
+    "reports/v7/hair.json": {
+      "bytes": 366,
+      "md5": "37e2d877167989f092dd7bedb7070f2f"
+    },
+    "reports/v7/phase1/asm_gate.txt": {
+      "bytes": 9021,
+      "md5": "7fd739884de2925d3d405b36cf5e3010"
+    },
+    "reports/v7/phase1/asm_scan.txt": {
+      "bytes": 10528,
+      "md5": "7a153ca956806e1d27b2677528a30da3"
+    },
+    "reports/v7/phase1/assembly.json": {
+      "bytes": 19865,
+      "md5": "c03f6121a41c89c186d723250b9632f1"
+    },
+    "reports/v7/phase1/audit_scene.txt": {
+      "bytes": 15207,
+      "md5": "a0177fea4e3c2ba44ccd806dd0f005ee"
+    },
+    "reports/v7/phase1/bake.json": {
+      "bytes": 94,
+      "md5": "1a9f0a4762c9f232fda56da3d5304acc"
+    },
+    "reports/v7/phase1/expressions.json": {
+      "bytes": 4727,
+      "md5": "7071f50ce99df11a8fe9d52e77c85160"
+    },
+    "reports/v7/phase1/fbx.json": {
+      "bytes": 1387,
+      "md5": "ed91c97679d1f70509b2ef889c8175c1"
+    },
+    "reports/v7/phase1/glb.json": {
+      "bytes": 1247,
+      "md5": "255b0eb10dc69ad567efb3130b328a21"
+    },
+    "reports/v7/phase1/hair.json": {
+      "bytes": 366,
+      "md5": "37e2d877167989f092dd7bedb7070f2f"
+    },
+    "reports/v7/phase1/scene.json": {
+      "bytes": 4218,
+      "md5": "104c78913a7ccd07f5170020854cb0e8"
+    },
+    "reports/v7/presets.json": {
+      "bytes": 4117,
+      "md5": "ad97ec7d7b5fc7bd8a73659a1edeb178"
+    },
+    "reports/v7/protected.json": {
+      "bytes": 1390,
+      "md5": "0df359cc46237049ed30b583e9f308bd"
+    },
+    "reports/v7/rings.json": {
+      "bytes": 3256,
+      "md5": "5a763e6801035236abde75ea9ab71f23"
+    },
+    "reports/v7/rotation.json": {
+      "bytes": 324,
+      "md5": "51da8e593c476eb21fa51da1bc89b01e"
+    },
+    "reports/v7/scene.json": {
+      "bytes": 4218,
+      "md5": "deb8de6ae8d15a6c86926e00fc97ae41"
+    },
+    "reports/v7/style.json": {
+      "bytes": 19210,
+      "md5": "f0956a2d00f37c3a1489208197596505"
+    },
     "reports/verify_v6.json": {
       "bytes": 3561,
       "md5": "da7370a2437c55c084ce82b06152a5dd"
     },
     "spec.json": {
-      "bytes": 5568,
-      "md5": "b106f135b8c72bc08da8b93b5ae63a77"
+      "bytes": 5642,
+      "md5": "fa3a2ff59b6f391041e407c4c3d91c7b"
     },
     "spec.md": {
-      "bytes": 4560,
-      "md5": "56d8d1f49c2960ec822ed7edbe7ef2bd"
+      "bytes": 4760,
+      "md5": "ca5cb9f221c8b5ebff1065ed1fec58dd"
     },
     "work/add_face.py": {
       "bytes": 2924,
@@ -503,13 +619,17 @@
       "bytes": 10794,
       "md5": "57c419a71617c190838c1ea0e689cf89"
     },
+    "work/build_v7.sh": {
+      "bytes": 1577,
+      "md5": "75512fd98ae7af120e596e28f403e4c2"
+    },
     "work/build_wings.py": {
       "bytes": 3161,
       "md5": "d3dd9d6681e5fa652929285b6bd3ff80"
     },
     "work/check_expressions.py": {
-      "bytes": 1004,
-      "md5": "7709041bae72015a609a36587b0839a6"
+      "bytes": 1059,
+      "md5": "5091337cc21c6456a33e685729c3a596"
     },
     "work/check_scene.py": {
       "bytes": 1615,
@@ -539,6 +659,10 @@
       "bytes": 2577,
       "md5": "12ac70e2efac75b3f81b7e8834c6dec1"
     },
+    "work/compose_v7.py": {
+      "bytes": 1910,
+      "md5": "d34db37c18ab962c2879eea9833294de"
+    },
     "work/export_assets_final.py": {
       "bytes": 2077,
       "md5": "4c78c043d59fdf44cd7859f09b66cc2a"
@@ -548,8 +672,8 @@
       "md5": "3bc8cb221d64448cff57216582094d75"
     },
     "work/export_v6.py": {
-      "bytes": 7754,
-      "md5": "fd5ccddb02dd42df9f3757efa6a6d938"
+      "bytes": 8344,
+      "md5": "40c2b9f7c4b37624f03d1209b89a7205"
     },
     "work/expressions.py": {
       "bytes": 3270,
@@ -560,20 +684,20 @@
       "md5": "f9d7cb85cde4a20a1d154e48444279f8"
     },
     "work/finalize_v6.py": {
-      "bytes": 3478,
-      "md5": "d6dc6b09d900c17abee0be3fc7639568"
+      "bytes": 4802,
+      "md5": "a17ed6e6a8c746f242e98cfc12b5ed8b"
     },
     "work/fix_legwear.py": {
       "bytes": 5523,
       "md5": "e5bfe0d3f8b37eec98e035a50a04d82a"
     },
     "work/hair_v62.py": {
-      "bytes": 2365,
-      "md5": "887ba06ee566efb3a9db26ba635797fc"
+      "bytes": 2379,
+      "md5": "31bc753f7d4135399eacbf944f43f793"
     },
     "work/lashes_v62.py": {
-      "bytes": 2984,
-      "md5": "ec0bb58ba0d212f94ca7b20ccca21be3"
+      "bytes": 3018,
+      "md5": "ad3bc60eef4ae03704e06dcbc39932f6"
     },
     "work/lib.py": {
       "bytes": 6895,
@@ -582,6 +706,10 @@
     "work/make_manifest.py": {
       "bytes": 2768,
       "md5": "3bc7be19a8b2cfbaa3967e5d96308b9b"
+    },
+    "work/mouth_v7.py": {
+      "bytes": 5451,
+      "md5": "349248fc498d3b4c30de7ed54d3d3be7"
     },
     "work/move_iris.py": {
       "bytes": 397,
@@ -627,6 +755,10 @@
       "bytes": 1645,
       "md5": "7d5453c8d34b069d846a4aac1cd2f548"
     },
+    "work/render_v7.py": {
+      "bytes": 1900,
+      "md5": "9297c9cb1657c14197631e1cc892a1c2"
+    },
     "work/research_v6.py": {
       "bytes": 13954,
       "md5": "3cb7b6037ca0dbc8ca3438cd8e66f195"
@@ -659,6 +791,10 @@
       "bytes": 3487,
       "md5": "2d24bcd300f8b11b3e2679f3b5b5564c"
     },
+    "work/style_v7.py": {
+      "bytes": 4927,
+      "md5": "ca2643c6e9b142c7c9e2c9fdec64c469"
+    },
     "work/upgrade_v6.py": {
       "bytes": 892,
       "md5": "ad71f5175132a42fe9a39149a40b55c4"
@@ -680,8 +816,12 @@
       "md5": "286b5b2ddbeb368630ea93d1ebdf8849"
     },
     "work/verify_v62.py": {
-      "bytes": 4739,
-      "md5": "d2b59fc0bf3ccbaffa0fbb0b57308377"
+      "bytes": 4775,
+      "md5": "1ddecbcf6371510edecce9f5b23be3b2"
+    },
+    "work/verify_v7.py": {
+      "bytes": 5953,
+      "md5": "dcff0fb20b83724fc14d842caf4dc244"
     },
     "work/write_spec.py": {
       "bytes": 2597,

@@ -1,0 +1,27 @@
+{
+  "Idle": {
+    "coat": {},
+    "shoulder": {},
+    "wing": {}
+  },
+  "WingFlap": {
+    "coat": {},
+    "shoulder": {},
+    "wing": {}
+  },
+  "FaceDemo": {
+    "coat": {},
+    "shoulder": {},
+    "wing": {}
+  },
+  "FaceDemoV5": {
+    "coat": {},
+    "shoulder": {},
+    "wing": {}
+  },
+  "SecondaryFlow": {
+    "coat": {},
+    "shoulder": {},
+    "wing": {}
+  }
+}

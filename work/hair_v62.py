@@ -20,7 +20,7 @@ def hits():
                     yield group,lock+'/'+name
 
 
-def scan(label):
+def scan(label,output=write):
     pose=defaults()
     data={}
     for act,end in ENDS.items():
@@ -32,7 +32,7 @@ def scan(label):
                 stats[g].setdefault(k,[]).append(f)
         data[act]=stats
         print(act,{g:(len(set(sum(p.values(),[]))),len(p)) for g,p in stats.items()},flush=True)
-    write(label,data)
+    output(label,data)
     return data
 
 

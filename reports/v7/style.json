@@ -1,0 +1,948 @@
+{
+  "softness_before": 0,
+  "softness_after": 0.02,
+  "native_softness": false,
+  "linear_shadow": {
+    "M_AntiqueGold": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Bolero": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Boot": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Brow": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_ClosedLash": [
+      0.74,
+      0.66,
+      0.88
+    ],
+    "M_CoatLining": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Dress": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Dress2": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_EyeWhite": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Gold": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Hair": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_HeadFeather": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Iris": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Lash": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Mantle": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Mouth": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Peplum": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Pupil": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Skin": [
+      0.74,
+      0.66,
+      0.88
+    ],
+    "M_Stocking": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_White": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_Wing": [
+      0.34,
+      0.36,
+      0.48
+    ],
+    "M_WingCovert": [
+      0.34,
+      0.36,
+      0.48
+    ]
+  },
+  "outline": {
+    "GEO-Head": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0024
+    },
+    "GEO-Hair_Cap": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Bang_0": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Bang_1": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Bang_2": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Bang_3": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Bang_4": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Bang_5": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Side_L_0": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Side_L_1": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Side_R_0": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Side_R_1": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Back_0": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Back_1": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Back_2": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Back_3": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Back_4": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Back_5": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Back_6": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Front_L": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Front_R": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Feather_0": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Feather_1": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Hair_Feather_2": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0022
+    },
+    "GEO-Dress_Skirt": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0028
+    },
+    "GEO-Coat_Back_L": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0032
+    },
+    "GEO-Coat_Side_L": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0032
+    },
+    "GEO-Coat_Back_R": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0032
+    },
+    "GEO-Coat_Side_R": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0032
+    },
+    "GEO-Wing_Upper_L_Backing": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_Backing": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F00": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F01": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F02": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F03": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F04": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F05": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F06": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F07": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F08": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F09": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F10": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F11": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_F12": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_C00": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_C01": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_C02": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_C03": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_C04": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_L_C05": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F00": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F01": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F02": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F03": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F04": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F05": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F06": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F07": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F08": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F09": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_F10": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_C00": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_C01": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_C02": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_C03": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_L_C04": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_Backing": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_Backing": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F00": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F01": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F02": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F03": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F04": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F05": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F06": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F07": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F08": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F09": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F10": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F11": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_F12": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_C00": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_C01": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_C02": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_C03": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_C04": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Upper_R_C05": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F00": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F01": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F02": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F03": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F04": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F05": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F06": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F07": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F08": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F09": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_F10": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_C00": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_C01": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_C02": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_C03": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    },
+    "GEO-Wing_Lower_R_C04": {
+      "boundary": 0,
+      "sharp": 0,
+      "flat": 0,
+      "marked_seams": 0,
+      "split_uv_edges": 0,
+      "thickness_m": 0.0025
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "sha256": "9af1cf970e199510de80ccf4388d4f353aa8a7437fc90d1c0b9781ae1f969694",
+  "snapshot": {
+    "objects": "282a3ac6ba68154dedf02895786cb1d20e41333a5e1ddd9cba5d6d771625965c",
+    "meshes": 175,
+    "bones": 89,
+    "hierarchy": "ccbb8a4f56243eea70b3765535dc80bea39ed1ffa55ef20954dfec97cfc8df37",
+    "topology": "95444b29fd64bd0b0361c337c2499403a7ba9f94911207559d51bc4cd36e5c2c",
+    "skin": "3b4810c3d22c67cdc97934e007264aeb5837637e26f72346659b3aebc82e5807",
+    "actions": {
+      "FaceDemo": "99525dc13cd26f9f7c5f0e15fca3c5058af01779563bd776fe4a89fa7faa69cb",
+      "FaceDemoV5": "a2d27785e89cbf12df415af650aaf2b4c057804ca263d7b5fd6371f3faeb56ea",
+      "Idle": "e34f7be93d5c78826aec90c3dd8296bd69dee049b791afb629ce76cbe030f9b8",
+      "SecondaryFlow": "a984928ad5f5712bd8a6b61ecf39745847ae4e4bf9ba6a340ef0316b81189976",
+      "WingFlap": "f20457a2010b170621131394ce09e03ae8664d0c2af56f5b589d4beaada675b4"
+    },
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    },
+    "shapes": "c2ceb1383ff4a685b84400b709fff963aa469afdc1fa2b6ebcdc103fe7548416"
+  },
+  "clothing": {
+    "Idle": {},
+    "WingFlap": {},
+    "FaceDemo": {},
+    "FaceDemoV5": {},
+    "SecondaryFlow": {}
+  },
+  "jaw": {
+    "FaceDemo/Neutral": {
+      "frames": 48,
+      "hits": []
+    },
+    "FaceDemo/Smile": {
+      "frames": 48,
+      "hits": []
+    },
+    "FaceDemo/Open": {
+      "frames": 48,
+      "hits": []
+    },
+    "FaceDemo/Surprise": {
+      "frames": 48,
+      "hits": []
+    },
+    "FaceDemoV5/Neutral": {
+      "frames": 42,
+      "hits": []
+    },
+    "FaceDemoV5/Smile": {
+      "frames": 42,
+      "hits": []
+    },
+    "FaceDemoV5/Open": {
+      "frames": 42,
+      "hits": []
+    },
+    "FaceDemoV5/Surprise": {
+      "frames": 42,
+      "hits": []
+    }
+  },
+  "mouth": {
+    "Neutral": {
+      "gap_mm": 1.9599199295043945,
+      "depth_mm": 19.99998837709427,
+      "max_head_mm": 0.0,
+      "max_mouth_mm": 0.0,
+      "visible_interior_rays": 0,
+      "projected_center_mm": 0.0,
+      "oblique_rays": [
+        0,
+        0
+      ]
+    },
+    "Blink": {
+      "gap_mm": 1.9599199295043945,
+      "depth_mm": 19.99998837709427,
+      "max_head_mm": 0.0,
+      "max_mouth_mm": 0.0,
+      "visible_interior_rays": 0,
+      "projected_center_mm": 0.0
+    },
+    "Squint": {
+      "gap_mm": 1.9599199295043945,
+      "depth_mm": 19.99998837709427,
+      "max_head_mm": 0.0,
+      "max_mouth_mm": 0.0,
+      "visible_interior_rays": 0,
+      "projected_center_mm": 0.0
+    },
+    "Wide": {
+      "gap_mm": 1.9599199295043945,
+      "depth_mm": 19.99998837709427,
+      "max_head_mm": 0.0,
+      "max_mouth_mm": 0.0,
+      "visible_interior_rays": 0,
+      "projected_center_mm": 0.0
+    },
+    "Smile": {
+      "gap_mm": 1.9599199295043945,
+      "depth_mm": 19.99998837709427,
+      "max_head_mm": 2.5999545941709217,
+      "max_mouth_mm": 2.5999545941709217,
+      "visible_interior_rays": 0,
+      "projected_center_mm": 0.0,
+      "oblique_rays": [
+        0,
+        0
+      ]
+    },
+    "Open": {
+      "gap_mm": 9.15992259979248,
+      "depth_mm": 19.99998837709427,
+      "max_head_mm": 3.800034476264446,
+      "max_mouth_mm": 3.399968111750362,
+      "visible_interior_rays": 1489,
+      "projected_center_mm": 6.75,
+      "oblique_rays": [
+        1487,
+        1487
+      ]
+    },
+    "Joy": {
+      "gap_mm": 1.9599199295043945,
+      "depth_mm": 19.99998837709427,
+      "max_head_mm": 2.5999545941709217,
+      "max_mouth_mm": 2.5999545941709217,
+      "visible_interior_rays": 0,
+      "projected_center_mm": 0.0
+    },
+    "Surprise": {
+      "gap_mm": 7.719874382019043,
+      "depth_mm": 19.99998837709427,
+      "max_head_mm": 3.0399560717983642,
+      "max_mouth_mm": 2.719998357067885,
+      "visible_interior_rays": 1109,
+      "projected_center_mm": 5.25
+    }
+  }
+}

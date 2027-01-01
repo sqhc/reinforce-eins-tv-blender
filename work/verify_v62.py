@@ -67,14 +67,14 @@ def validate():
     write('scene',data)
 
 
-def imported(ext):
+def imported(ext, triangles=66916, output=write):
     v6.hierarchy=v6.parents(RIG.data)
     r=v6.roundtrip(ext)
     assert (r['meshes'],r['bones'],r['actions'],r['morph_objects'])==(175,89,5,7)
     assert r['hierarchy_matches'] and r['morphs']==BASE['scene']['morphs']
     assert r['textures']==['M_Bolero','M_ClosedLash','M_Mantle','M_Peplum']
     r['triangles']=sum(len(o.data.loop_triangles) for o in bpy.data.objects if o.type=='MESH')
-    assert r['triangles']==66916
+    assert r['triangles']==triangles
     rig,=[o for o in bpy.data.objects if o.type=='ARMATURE']
     scene=bpy.context.scene
     anim=rig.animation_data
@@ -97,7 +97,7 @@ def imported(ext):
                 issues.setdefault(pair,[]).append(f-first+1)
         r['scan'][name]=dict(first=first,last=last,frames=end,hits=issues)
         print(ext,name,first,last,'pairs',len(issues),list(issues)[:3],flush=True)
-    write(ext,r)
+    output(ext,r)
     assert not any(row['hits'] for row in r['scan'].values())
 
 

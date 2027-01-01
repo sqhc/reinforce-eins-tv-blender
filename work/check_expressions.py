@@ -21,4 +21,4 @@ for i, (name, weights) in enumerate(expressions.PRESETS):
     assert r["verdict"] == "pass" and r["self_intersections_analyzed"] and r["totals"]["objects"] == 175
     print(name, r["verdict"])
 expressions.select(0)
-(root / "reports/presets_v6.json").write_text(json.dumps(results, indent=2)+"\n")
+(root / ("reports/v7/presets.json" if "--v7" in sys.argv else "reports/presets_v6.json")).write_text(json.dumps(results, indent=2)+"\n")

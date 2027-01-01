@@ -1,4 +1,4 @@
-# Reinforce Eins（TV版）· DSH × Blender 建模交付（v6.2 · 衣物分层、单线眨眼与后发动态）
+# Reinforce Eins（TV版）· DSH × Blender 建模交付（v7 · 局部口腔与三阶边缘过渡）
 
 这是用 **Blender 5.2.2 + dsh-blender-plugin v3.0.6** 从零制作的《魔法少女リリカルなのはA's》角色 **Reinforce Eins（リインフォース）TV版** 风格化 3D 展示模型。
 
@@ -12,6 +12,16 @@
 - v6.1 原位分开七束后发，用右侧衣摆骨在五段动作中提前避让，修正双眼 blink 目标的厚度与覆盖范围。渲染采用单 Sun、冷色三阶和渲染专用描边。
 
 - v6.2 修正五段动作中的衣物分层、半闭眼双线和后发穿插。八种表情增加求值网格检查，GLB 和 FBX 各自复扫 289 帧。
+
+- v7 在 GEO-Head 内原位构建唇缘和封底口腔。保留原有七个形态键对象，嘴线继续由 smile 和 open 控制。三阶分界增加 0.02 宽的局部过渡。
+
+![v7 中性主视觉](render/v7/neutral.png)
+
+**[v7 验收与使用说明](reports/v7/README.md)** · [张口近景](render/v7/open.png) · [腔体细节](render/v7/open_detail.png) · [半闭眼](render/v7/blink_half.png) · [30 帧对照](render/v7/rotation.png) · [局部转台](render/v7/detail.mp4)
+
+在 Blender 里选 Open 并将 Intensity 设为 1 即可检查口腔。导出后保留口腔几何和原有下颌动作。引擎手动控制嘴线形态键时，需另行驱动 jaw 或实现对应的唇缘位移，详见报告。
+
+### v6.2 历史预览
 
 **[v6.2 实施与验收报告](reports/v62/README.md)** · [半闭眼](render/v62/half_0.png) · [衣物检查图](render/v62/garments.png) · [局部旋转](render/v62/detail.mp4)
 
@@ -33,7 +43,7 @@
 
 ## 1. 先看什么
 
-当前效果请看 render/v62，下表中其他渲染目录保留旧版样张以供对照。
+当前效果请看 render/v7，下表中其他渲染目录保留旧版样张以供对照。
 
 | 文件 | 内容 |
 |---|---|
@@ -113,7 +123,7 @@ EEVEE 的光照分段仅在 Blender 内生效。GLB / FBX 使用 Principled 材�
 
 ## 3. 验收
 
-[当前 v6.2 验收报告](reports/v62/README.md)及[历史 v6.1 回执和逐帧残留清单](reports/v61/README.md)涵盖 289 帧、双眼求值检查和 GLB / FBX 重导入。下表为历史数据。
+[当前 v7 验收报告](reports/v7/README.md)、[v6.2 验收报告](reports/v62/README.md)及[历史 v6.1 回执和逐帧残留清单](reports/v61/README.md)涵盖 289 帧、双眼求值检查和 GLB / FBX 重导入。下表为历史数据。
 
 | 检查 | v5 复测 | v6 |
 |---|---|---|
@@ -132,7 +142,19 @@ EEVEE 的光照分段仅在 Blender 内生效。GLB / FBX 使用 Principled 材�
 
 使用 Blender 5.2.2、dsh-blender-plugin 3.0.6。插件默认位于 `~/.dsh/profiles/desktop/node_modules/dsh-blender-plugin`，其他位置可设置 `DSH_BLENDER_PLUGIN` 指向插件根目录。生成拼图需要 Python 3.10+ 与 Pillow 10.1+，视频需要 ffmpeg。后续改进和研究文件统一放在 Model_test 仓库内，离线 Git 增量包仅作本地备份。以下命令从仓库根目录执行，重新生成时会覆盖交付文件，建议在干净的工作副本中运行。
 
-### v6.2 构建与复验
+### v7 构建与复验
+
+在 Model_test 根目录执行。仅复验时会刷新回执和导出件，保留原工程和预览。全量构建从 `2f30816` 提取旧工程，在阶段一通过后应用材质过渡，再完整验证一次。默认使用 macOS 的 Blender，可用 BLENDER 指定其他可执行文件。
+
+```sh
+sh work/build_v7.sh verify
+# 如需从 v6.2 重新构建并渲染全部 v7 图，再执行以下命令
+sh work/build_v7.sh build
+```
+
+### v6.2 历史构建与复验
+
+以下为旧版流程，会覆盖当前模型，请在单独的旧版副本中执行。
 
 ```sh
 set -e
@@ -235,7 +257,7 @@ python3 work/finalize_v6.py --v61
 - 眼睛是风格化 3D 椭球，不是写实解剖眼球；从侧面仍能看到眼球体积，不是原画的纯平面眼。
 - blink 用隐藏式眨眼盖形态键实现，不是眼睑皮肤连续变形；眼睑 4 骨存在并有权重，但 FaceDemoV5 主要是示例姿态。
 - squint/wide_open 是眼睑片的整体位移，不是精细眼睑肌肉；极端表情仍需手调。
-- 嘴只有 smile/open 两个简单形态键，没有牙齿/口腔内部/口型音素；面部无眼睑碰撞/眼泪/腮红。
+- 嘴线保留 smile / open 两个形态键。头部有唇缘与封底口腔，没有独立牙齿、舌头或音素系统。
 - GLB 中含 morph 目标，但动画仍以骨骼 Action 为主；形态键动画需在引擎/Blender 中自行 K 帧。
 - 头发/外套/裙二次物理是弹簧-阻尼，不是碰撞布料；深蹲仍可能穿插。
 - 逐根羽毛是程序化实体叶片，不是羽枝级写实羽毛。

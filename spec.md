@@ -1,4 +1,4 @@
-# Reinforce Eins（TV版）· 设计规格（spec v6）
+# Reinforce Eins（TV版）· 设计规格（spec v7）
 
 ## 1. 身份与版本
 - 角色：Reinforce Eins（リインフォース），《魔法少女リリカルなのはA's》TV 版。
@@ -45,11 +45,11 @@
 | P-Legs | Stocking_Long_R、Sock_Short_L、Shoe_L/R、Cuff、CuffGold、Heel、Toe、ToeGold |
 | P-Wings | 70 根独立羽片 + 4 片底膜 |
 
-合计 175 个 mesh，33,760 顶点，66,916 三角面。
+合计 175 个 mesh，34,071 顶点，67,538 三角面。
 
-## 6. 面部系统（v6）
+## 6. 面部系统（v7）
 
-骨架的 Expression 与 Intensity 驱动 7 个对象的 12 个通道。[预设表](README.md#一键表情)给出编号与强度为 1 时的系数。眼睑和嘴的对象各向前调整 3 mm，保留 v5 全部形态键的局部坐标与相对关系。闭眼线来自眨眼盖的 UV 贴图。
+骨架的 Expression 与 Intensity 驱动 7 个对象的 12 个通道。[预设表](README.md#一键表情)给出编号与强度为 1 时的系数。眼睑和嘴的对象各向前调整 3 mm，保留 v6.2 全部形态键的局部坐标与相对关系。闭眼线来自眨眼盖的 UV 贴图。
 
 - 眼球：2 个椭球 GEO-Eyeball_L/R，约 48×27×16 mm；白 sclera。
 - 虹膜/瞳孔：2 个薄盘 GEO-Iris_L/R，贴合眼球前表面；红虹膜 + 黑瞳孔，无高光。
@@ -64,6 +64,8 @@
   - 眨眼盖：blink
   - 嘴：smile、open
 - 共 7 个带形态键对象；权重点最大 3。
+
+GEO-Head 内部有深 20 mm 的封底口腔。三个局部位移修改器读取原 open / smile，带动上唇、下唇和嘴角。详见 [v7 报告](reports/v7/README.md)。
 
 ## 7. 骨架（RIG-Reinforce，89 骨）
 - 躯干、手臂、腿、翼、头发、外套、裙、手指、jaw/brow、IK 控制同 v4。
@@ -83,9 +85,9 @@
 
 ## 9. 交付与验收
 - blend、GLB/FBX/OBJ/MTL、render、reports、spec。
-- audit pass（175/66,916/33,760）；asm_scan pass（2032 对实测、756 allow）；asm_gate pass。
+- audit_scene 通过，175 网格、67,538 三角面、34,071 顶点。asm_scan 共测 2,028 对，严格 asm_gate 通过。
 - GLB / FBX 重导入均为 175 GEO mesh、89 骨、5 Action、7 morph 对象。
-- 已知限制：3D 眼从侧面仍有体积；blink 为眨眼盖 morph；嘴只有 simple shape keys；无眼睑碰撞；二次物理非碰撞布料；逐根羽片非羽枝级。
+- 已知限制：3D 眼从侧面仍有体积；blink 为眨眼盖 morph；口腔未建牙齿与舌头；无眼睑碰撞；二次物理非碰撞布料；逐根羽片非羽枝级。
 
 ## 10. 设计例外
 - 面部系统用 bpy/bmesh 直接建；Kimi 的 improve_face_v5.py 未采用（API/骨位/形态键逻辑不成立），最终实现为 build_face_v5.py。

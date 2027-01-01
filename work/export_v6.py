@@ -20,7 +20,10 @@ stem = "Reinforce_Eins_TV"
 
 
 def preflight():
-    if "--v62" in sys.argv:
+    if "--v7" in sys.argv:
+        import verify_v7
+        verify_v7.preflight()
+    elif "--v62" in sys.argv:
         import verify_v62
         verify_v62.contract()
         assert verify_v62.read("scene")["sha256"] == hashlib.sha256(Path(bpy.data.filepath).read_bytes()).hexdigest()
@@ -59,7 +62,7 @@ def bake():
     samples = {}
     offsets = {}
     lashes = []
-    if "--v62" in sys.argv:
+    if "--v62" in sys.argv or "--v7" in sys.argv:
         from upgrade_v62 import defaults, obj
         offsets = defaults()
         lashes = [obj("Lash_Up_"+s) for s in "LR"]
@@ -76,8 +79,17 @@ def bake():
             scene.frame_set(frame)
             assert all(k.value == 0 for k in keys), "Animated expression needs a dedicated morph bake"
             assert all(not o.hide_viewport and not o.hide_render for o in lashes)
+            if "--v7" in sys.argv:
+                assert all(m.strength == 0 for m in obj("Head").modifiers if m.type == "DISPLACE")
             samples[name, frame] = [pb.matrix.copy() for pb in rig.pose.bones]
         bake_action(rig, action=act, frames=frames, bake_options=options)
+    if "--v7" in sys.argv:
+        from mouth_v7 import CONTROL
+        head = obj("Head")
+        for name in CONTROL:
+            mod = head.modifiers[name]
+            assert mod.strength == 0 and mod.driver_remove("strength")
+            mod.show_viewport = mod.show_render = False
     for ob in lashes:
         for prop in ("hide_viewport","hide_render"):
             assert ob.driver_remove(prop)
@@ -156,7 +168,7 @@ def export():
 
 
 preflight()
-if "--v61" in sys.argv or "--v62" in sys.argv:
+if any(arg in sys.argv for arg in ("--v61","--v62","--v7")):
     # The negative solidify hull is a render effect, never part of a skinned export.
     for obj in scene.objects:
         if "TV Ink" in obj.modifiers:
@@ -166,4 +178,4 @@ if "--v61" in sys.argv or "--v62" in sys.argv:
 metrics = bake()
 portable_materials()
 export()
-(ROOT / ("reports/v62/bake.json" if "--v62" in sys.argv else "reports/v61/bake.json" if "--v61" in sys.argv else "reports/bake_v6.json")).write_text(json.dumps(metrics, indent=2)+"\n")
+(ROOT / ("reports/v7/bake.json" if "--v7" in sys.argv else "reports/v62/bake.json" if "--v62" in sys.argv else "reports/v61/bake.json" if "--v61" in sys.argv else "reports/bake_v6.json")).write_text(json.dumps(metrics, indent=2)+"\n")

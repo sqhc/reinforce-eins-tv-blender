@@ -3,7 +3,7 @@
   "count": 175,
   "totals": {
     "objects": 175,
-    "tris": 66916,
+    "tris": 67538,
     "boundary_edges": 0,
     "nonmanifold_edges": 0,
     "degenerate_faces": 0,
@@ -96,7 +96,7 @@
     },
     {
       "name": "GEO-Head",
-      "tris": 1820,
+      "tris": 2442,
       "boundary_edges": 0,
       "nonmanifold_edges": 0,
       "degenerate_faces": 0,
