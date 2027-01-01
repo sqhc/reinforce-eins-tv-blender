@@ -1,0 +1,154 @@
+{
+  "mode": "Blender simulation only, NOT measured in Unity",
+  "version": "5.2.2 LTS",
+  "fbx_sha256": "033223200f19c9927b1e9db3d93bb6cdbdf4809380c1262d18610a63b9a88a2f",
+  "csv_sha256": "690eae05c670f9a729807cd7bb630a2bb2f218314388882809d1e238860d1706",
+  "mapped": 266,
+  "tests": [
+    {
+      "input": -0.25,
+      "no_script_clamp": {
+        "percent": -25.0,
+        "profile": true,
+        "gap_mm": 0.15997886657714844,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1496.5300559997559,
+        "lower_z_mm": 1496.3700771331787
+      },
+      "clamped": {
+        "percent": 0,
+        "profile": true,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816
+      }
+    },
+    {
+      "input": 0,
+      "no_script_clamp": {
+        "percent": 0,
+        "profile": true,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816
+      },
+      "clamped": {
+        "percent": 0,
+        "profile": true,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816
+      }
+    },
+    {
+      "input": 0.5,
+      "no_script_clamp": {
+        "percent": 50.0,
+        "profile": true,
+        "gap_mm": 5.5599212646484375,
+        "visible_mm": 3.0,
+        "rays": 588,
+        "upper_z_mm": 1499.3799924850464,
+        "lower_z_mm": 1493.820071220398
+      },
+      "clamped": {
+        "percent": 50.0,
+        "profile": true,
+        "gap_mm": 5.5599212646484375,
+        "visible_mm": 3.0,
+        "rays": 588,
+        "upper_z_mm": 1499.3799924850464,
+        "lower_z_mm": 1493.820071220398,
+        "gap_mm_error": 0.0,
+        "visible_mm_error": 0.0
+      },
+      "morph_only": {
+        "percent": 50.0,
+        "profile": false,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 1.0,
+        "rays": 118,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816
+      },
+      "wrong_units": {
+        "percent": 0.5,
+        "profile": true,
+        "gap_mm": 1.9959211349487305,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.4989891052246,
+        "lower_z_mm": 1495.5030679702759
+      }
+    },
+    {
+      "input": 1,
+      "no_script_clamp": {
+        "percent": 100,
+        "profile": true,
+        "gap_mm": 9.15992259979248,
+        "visible_mm": 6.75,
+        "rays": 1489,
+        "upper_z_mm": 1501.2800693511963,
+        "lower_z_mm": 1492.1201467514038
+      },
+      "clamped": {
+        "percent": 100,
+        "profile": true,
+        "gap_mm": 9.15992259979248,
+        "visible_mm": 6.75,
+        "rays": 1489,
+        "upper_z_mm": 1501.2800693511963,
+        "lower_z_mm": 1492.1201467514038,
+        "gap_mm_error": 0.0,
+        "visible_mm_error": 0.0
+      },
+      "morph_only": {
+        "percent": 100,
+        "profile": false,
+        "gap_mm": 1.9599199295043945,
+        "visible_mm": 1.75,
+        "rays": 379,
+        "upper_z_mm": 1497.480034828186,
+        "lower_z_mm": 1495.5201148986816
+      },
+      "wrong_units": {
+        "percent": 1,
+        "profile": true,
+        "gap_mm": 2.0319223403930664,
+        "visible_mm": 0.0,
+        "rays": 0,
+        "upper_z_mm": 1497.5180625915527,
+        "lower_z_mm": 1495.4861402511597
+      }
+    },
+    {
+      "input": 1.25,
+      "no_script_clamp": {
+        "percent": 125.0,
+        "profile": true,
+        "gap_mm": 10.959982872009277,
+        "visible_mm": 8.25,
+        "rays": 1975,
+        "upper_z_mm": 1502.2300481796265,
+        "lower_z_mm": 1491.2700653076172
+      },
+      "clamped": {
+        "percent": 100,
+        "profile": true,
+        "gap_mm": 9.15992259979248,
+        "visible_mm": 6.75,
+        "rays": 1489,
+        "upper_z_mm": 1501.2800693511963,
+        "lower_z_mm": 1492.1201467514038
+      }
+    }
+  ]
+}

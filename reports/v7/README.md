@@ -46,7 +46,8 @@
 - [外部引擎驱动规范和示例](engine_drive.md)附 [266 个位置的补偿表](lip_profile.csv)。GLB 和 FBX 的半开与全开中央可见开口均为 3.00 和 6.75 mm。
 - [牙列和舌头评估](teeth_tongue_assessment.md)采用射线试算，中档遮挡约 21%，没有新增几何。
 - [289 帧动态回归](dynamic.md)覆盖衣物、后发、口周和其余网格。仅修正 FaceDemoV5 下颌 X 旋转曲线在 24–29 帧之间的反向旋转，原 4 帧嘴线接触已清零。无舌骨定位，另列下颌和颈骨距离。
-- [Godot 4.5.1 实测工程](../../engine_test/README.md)已在 Metal 上运行，原始与最终 GLB 的补偿结果相同。FBX 仍为 Blender 内模拟。
+- [Godot 4.5.1 实测工程](../../engine_test/README.md)已在 Metal 上运行，原始与最终 GLB 的补偿结果相同。Godot 4.6.3 用 Vulkan 正常复测，两档误差为 0 mm。Unity 编辑器许可不可用，[FBX 测试工程与降级模拟](../../engine_test/unity/README.md)分开记录。
+- [引擎侧三阶重建](engine_style.md)附 [Blender / Godot 对照图](../../engine_test/open_comparison.png)。
 - [姿态变量独立性](pose_independence.md)确认嘴部与服装、后发独立。清除六个共用位移会破坏 289 帧的避让。
 
 ## 渲染收尾

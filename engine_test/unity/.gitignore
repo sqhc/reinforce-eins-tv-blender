@@ -1,0 +1,12 @@
+/Library/
+/Logs/
+/Temp/
+/Obj/
+/UserSettings/
+/ProjectSettings/*
+!/ProjectSettings/ProjectVersion.txt
+/Assets/Source*
+*.meta
+/Packages/packages-lock.json
+/unity.log
+/results.json

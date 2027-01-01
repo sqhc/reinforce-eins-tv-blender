@@ -30,3 +30,44 @@ godot --path engine_test --audio-driver Dummy --rendering-driver metal
 3. 等待绘制帧，使用 Godot 的 `bake_mesh_from_current_blend_shape_mix` 取得嘴线混合结果。Godot 将混合和蒙皮分为两个求值接口，测试在内存中保留原骨索引与权重，将混合位置传给 `bake_mesh_from_current_skeleton_pose`，完成后恢复原资源。头部从同一蒙皮接口读回。未写回资产。
 4. 在求值结果上测量唇环中央两点的 Y 差。沿 −Z 投射 161 × 63 条正交射线，取头部或嘴线中最靠前的三角形。只统计头部 M_Mouth / M_Lash 内壁，中央列命中数乘 0.25 mm。结果来自引擎实际网格，和最终材质像素、法线或描边无关。
 5. 绑定坐标与补偿表必须匹配。坐标转换、顶点压缩和施加顺序都会影响结果。此工程不把附加 jaw 旋转作为补偿，也不修改 GLB 或 CSV。
+
+## 4.6.x 已验证
+
+实测 Godot 4.6.3 stable official（7d41c59c4），macOS、Apple M3 Max、Vulkan Forward Mobile。与 4.5.1 的 GLB、test.gd、lip_profile.csv 相同。四组读回权重、唇距、可见开口和内壁采样完全相同，两档补偿后的最大差为 0 mm。目标名 open 的索引仍为 1，未修改驱动逻辑。参见 [4.6.3 实测](results_46.json)。
+
+从仓库根目录运行。复测脚本在隔离目录中用原文件副本执行相同的主场景，保留原 4.5.1 回执。需要 Python 3 和可用的图形设备。
+
+```sh
+GODOT="/path/to/Godot" sh engine_test/retest_46.sh --rendering-driver vulkan --rendering-method mobile --max-fps 15
+```
+
+本机 4.6.3 Metal 也返回相同四组数值，但结束时发生过 SIGSEGV，系统栈包含 RenderingDeviceDriverMetal::shader_cache_free_entry。没有把崩溃进程当作通过依据。上述 Vulkan 命令正常退出。
+
+## Unity 实测待补
+
+本机 Unity 6000.3.11f1 未获得有效编辑器许可证。已编译[独立最小工程](unity/README.md)，没有 Unity 数值回执。[Blender 模拟](unity/simulation.json)使用 FBX、0–100 百分比和主动 Clamp，半开、全开分别为 5.56 / 3.00、9.16 / 6.75 mm。模拟结果不能代替实测。
+
+有已激活编辑器时，在仓库根目录执行 `sh engine_test/unity/run.sh`。也可用 Unity Hub 打开 `engine_test/unity`，选择 **Eins → Run mouth regression**。检查本次生成的 `engine_test/unity/results.json` 及 passed 字段。无需安装插件或手工绑定模型。路径、版本和 Windows 命令见[复测步骤](unity/README.md)。
+
+## Godot 三阶外观验证
+
+另用 [style.tscn](style.tscn) 加载原 GLB，复用相同的 CSV 驱动，在 open=1 截取 1440 × 1240 的视口，输出[原始截图](godot_open.png)、[并排对照](open_comparison.png)与[采样值](style_samples.json)。从仓库根目录执行下列命令，保留 Blender Open 近景的原有路径。
+
+```sh
+godot --path engine_test --audio-driver Dummy --rendering-driver vulkan --rendering-method mobile --quit-after 600 res://style.tscn
+```
+
+![Blender 与 Godot 的 Open 正面对照](open_comparison.png)
+
+[实际导出材质和引擎重建规范](../reports/v7/engine_style.md)
+
+## Blender 回归与交付件校验
+
+保留 09b5d2e 的 Blender 工程、export 目录、补偿表、原始驱动脚本和渲染图。另存[本轮验证回执](verification.json)，没有重写冻结版本的导出清单。复核须有对应 Git 历史、Blender 5.2.2、Python 3 和 ffmpeg。以下命令在仓库根目录运行。逐像素摘要比较适用于原图形环境。
+
+```sh
+mkdir -p work/backup/v7
+blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P work/engine_style_v7.py
+blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P work/render_v7.py -- --baseline-arc
+python3 work/check_engine_v7.py
+```

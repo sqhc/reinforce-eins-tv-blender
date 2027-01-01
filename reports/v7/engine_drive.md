@@ -98,7 +98,7 @@ func drive(value: float):
 
 ## Unity 示例
 
-保存为 `LipOpen.cs`，挂到已有节点，指定两个 SkinnedMeshRenderer 和 CSV TextAsset。启用头部网格 Read/Write，关闭网格压缩。示例默认导入转换为 X 镜像，模型朝 +Z，单位米。若导入器翻转 Z 而非 X，改 `axis` 为 (1,1,−1)。若 FBX 轴交换、单位或偏移保存在父节点，需先将头部绑定坐标转换为表坐标，并用逆变换将位移向量转回头部空间。不要用动画后的世界坐标查表。权重取导入的[目标帧满权重](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Mesh.GetBlendShapeFrameWeight.html)，由 [SetBlendShapeWeight](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/SkinnedMeshRenderer.SetBlendShapeWeight.html) 写入。
+保存为 `LipOpen.cs`，挂到已有节点，指定两个 SkinnedMeshRenderer 和 CSV TextAsset。启用头部网格 Read/Write，关闭网格压缩。示例默认导入转换为 X 镜像，模型朝 +Z，单位米。若导入器翻转 Z 而非 X，改 `axis` 为 (1,1,−1)。若 FBX 轴交换、单位或偏移保存在父节点，需先将头部绑定坐标转换为表坐标，并用逆变换将位移向量转回头部空间。不要用动画后的世界坐标查表。本 FBX 使用 0–100，先校验导入的[目标帧满权重](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Mesh.GetBlendShapeFrameWeight.html)，由 [SetBlendShapeWeight](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/SkinnedMeshRenderer.SetBlendShapeWeight.html) 写入。
 
 ```csharp
 using UnityEngine;
@@ -147,8 +147,10 @@ public class LipOpen : MonoBehaviour {
     }
 
     public void Drive(float value) {
-        float w = Mathf.Clamp01(value);
-        mouth.SetBlendShapeWeight(index, w*full);
+        if (Mathf.Abs(full - 100f) > 0.001f) throw new Exception("Expected full frame at 100");
+        float pct = Mathf.Clamp(value * 100f, 0f, 100f);
+        mouth.SetBlendShapeWeight(index, pct);
+        float w = mouth.GetBlendShapeWeight(index) / 100f;
         for (int i=0; i<basis.Length; ++i)
             current[i] = basis[i] + Vector3.up * (w*dz[i]);
         runtime.vertices = current;
@@ -176,3 +178,16 @@ public class LipOpen : MonoBehaviour {
 两档实测回读的 open 分别为 0.5、1，均无需乘 100。保持原 jaw 姿态，附加角 0°。不补偿时，嘴线移动但唇距均保持在 1.95992 mm，正面可见高度分别只有 1.00、1.75 mm。原因是 GEO-Head 没有接收 Blender 位移修改器的输出。在蒙皮前同步原 CSV 的 266 行位移，命中 342 个导入顶点，误差恢复至 0.5 mm 内。没有重新标定位移表。
 
 本节验证了 Godot 加载 GLB 的两档静态 open。上文 FBX、0.25 和 0.75 两档、拟合下颌角等结果来自 Blender 内模拟。Unity 尚无实测结果。
+
+## 引擎版本兼容性
+
+| 版本与输入 | 状态 | 半开唇距 / 可见开口 mm | 全开唇距 / 可见开口 mm |
+|---|---|---|---|
+| Godot 4.5.1，GLB，Metal | [真实运行](../../engine_test/results.json) | 5.559921 / 3.00 | 9.159923 / 6.75 |
+| Godot 4.6.3，GLB，Vulkan | [真实运行](../../engine_test/results_46.json) | 5.559921 / 3.00 | 9.159923 / 6.75 |
+| Unity 6000.3.11f1，FBX | [实测待补](../../engine_test/unity/README.md)，编辑器许可不可用 | 无 | 无 |
+| Blender 5.2.2 模拟 Unity 的 FBX 权重与顺序 | [仅模拟](../../engine_test/unity/simulation.json) | 5.55992 / 3.00 | 9.15992 / 6.75 |
+
+两个 Godot 版本使用同一 GLB、test.gd 和补偿表，包含关闭补偿的对照组。open 按名索引 1，半开和全开均相差 0 mm，未改映射或求值顺序。4.6.3 的 Metal 路径在结果写出后的退出阶段发生过着色器缓存释放崩溃，表内选取正常退出的 Vulkan 运行。复现方法见[测试工程](../../engine_test/README.md)。
+
+Unity 工程对输入先乘 100 再显式钳制，读回后除以 100，同步唇缘位移。旧工程可能启用自动钳制，现代版本关闭旧版兼容开关时可以写入范围外数值，详见 [Unity 官方兼容开关说明](https://docs.unity3d.com/kr/6000.0/ScriptReference/PlayerSettings-legacyClampBlendShapeWeights.html)。驱动规则与[引擎侧材质重建](engine_style.md)相互独立。

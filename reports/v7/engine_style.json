@@ -1,0 +1,1516 @@
+{
+  "toward_sun_blender": [
+    0.4006694257259369,
+    -0.7568199038505554,
+    0.5164180994033813
+  ],
+  "toward_sun_godot": [
+    0.4006694257259369,
+    0.5164180994033813,
+    0.7568199038505554
+  ],
+  "energy": 9.5,
+  "color": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "ramps": {
+    "M_AntiqueGold": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Bolero": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Boot": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Brow": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_ClosedLash": {
+      "stops": [
+        [
+          0.0,
+          0.74,
+          0.66,
+          0.88
+        ],
+        [
+          0.36,
+          0.94,
+          0.89,
+          0.98
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_CoatLining": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Dress": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Dress2": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_EyeWhite": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Gold": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Hair": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_HeadFeather": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Iris": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Lash": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Mantle": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Mouth": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Peplum": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Pupil": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Skin": {
+      "stops": [
+        [
+          0.0,
+          0.74,
+          0.66,
+          0.88
+        ],
+        [
+          0.36,
+          0.94,
+          0.89,
+          0.98
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Stocking": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_White": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_Wing": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    },
+    "M_WingCovert": {
+      "stops": [
+        [
+          0.0,
+          0.34,
+          0.36,
+          0.48
+        ],
+        [
+          0.36,
+          0.67,
+          0.7,
+          0.81
+        ],
+        [
+          0.72,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "softness": 0.02
+    }
+  },
+  "glb": {
+    "sha256": "53d66ac0c1e2d0a26abe8d8f06b43e5eda96ddfe9d08d830e817d752bf8ae8a3",
+    "extensions": [
+      "KHR_materials_specular",
+      "KHR_materials_sheen"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Skin",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            0.7912979125976562,
+            0.6795424818992615,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Gold",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            0.7011018991470337,
+            0.13286831974983215,
+            1
+          ],
+          "metallicFactor": 0.2800000011920929,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_AntiqueGold",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.33716362714767456,
+            0.1384316086769104,
+            0.023153366521000862,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_ClosedLash",
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Brow",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.22322796285152435,
+            0.18447498977184296,
+            0.2622506618499756,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Mantle",
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 1
+          },
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_CoatLining",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.007499032188206911,
+            0.006995410192757845,
+            0.019382361322641373,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Bolero",
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 2
+          },
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Dress",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.015208514407277107,
+            0.016807375475764275,
+            0.040915198624134064,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_White",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.8879231214523315,
+            0.8962693810462952,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          },
+          "KHR_materials_sheen": {
+            "sheenColorFactor": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "sheenRoughnessFactor": 0.5
+          }
+        },
+        "name": "M_Dress2",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.03433980792760849,
+            0.039546236395835876,
+            0.09084171056747437,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Peplum",
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 3
+          },
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_EyeWhite",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            0.9559733271598816,
+            0.9559733271598816,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Boot",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.017641954123973846,
+            0.019382361322641373,
+            0.04970656707882881,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          },
+          "KHR_materials_sheen": {
+            "sheenColorFactor": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "sheenRoughnessFactor": 0.5
+          }
+        },
+        "name": "M_Hair",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.7605245113372803,
+            0.7758222222328186,
+            0.9215818643569946,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_HeadFeather",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.9130986332893372,
+            0.8962693810462952,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Mouth",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.2158605009317398,
+            0.04373503103852272,
+            0.06480326503515244,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Lash",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.01599629409611225,
+            0.009134058840572834,
+            0.020288562402129173,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Iris",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.366252601146698,
+            0.011612244881689548,
+            0.026241222396492958,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Pupil",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.021219009533524513,
+            0.004024717025458813,
+            0.01032982300966978,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          }
+        },
+        "name": "M_Stocking",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.017641954123973846,
+            0.017641954123973846,
+            0.0382043719291687,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          },
+          "KHR_materials_sheen": {
+            "sheenColorFactor": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "sheenRoughnessFactor": 0.5
+          }
+        },
+        "name": "M_Wing",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.009721217676997185,
+            0.009134058840572834,
+            0.023153366521000862,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.10000000149011612
+          },
+          "KHR_materials_sheen": {
+            "sheenColorFactor": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "sheenRoughnessFactor": 0.5
+          }
+        },
+        "name": "M_WingCovert",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.019382361322641373,
+            0.01850022003054619,
+            0.04373503103852272,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7300000190734863
+        }
+      }
+    ],
+    "images": [
+      "ClosedLash",
+      "Mantle",
+      "Bolero",
+      "Peplum"
+    ]
+  },
+  "fbx": {
+    "sha256": "033223200f19c9927b1e9db3d93bb6cdbdf4809380c1262d18610a63b9a88a2f",
+    "version": 7400,
+    "materials": {
+      "M_Skin": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          1.0,
+          0.7912979125976562,
+          0.6795424818992615
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          1.0,
+          0.7912979125976562,
+          0.6795424818992615
+        ]
+      },
+      "M_Gold": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          1.0,
+          0.7011018991470337,
+          0.13286831974983215
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          1.0,
+          0.7011018991470337,
+          0.13286831974983215
+        ]
+      },
+      "M_AntiqueGold": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.33716362714767456,
+          0.1384316086769104,
+          0.023153366521000862
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.33716362714767456,
+          0.1384316086769104,
+          0.023153366521000862
+        ]
+      },
+      "M_ClosedLash": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "M_Lash": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.01599629409611225,
+          0.009134058840572834,
+          0.020288562402129173
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.01599629409611225,
+          0.009134058840572834,
+          0.020288562402129173
+        ]
+      },
+      "M_Brow": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.22322796285152435,
+          0.18447498977184296,
+          0.2622506618499756
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.22322796285152435,
+          0.18447498977184296,
+          0.2622506618499756
+        ]
+      },
+      "M_Mantle": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "M_CoatLining": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.007499032188206911,
+          0.006995410192757845,
+          0.019382361322641373
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.007499032188206911,
+          0.006995410192757845,
+          0.019382361322641373
+        ]
+      },
+      "M_Bolero": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "M_Dress": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.015208514407277107,
+          0.016807375475764275,
+          0.040915198624134064
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.015208514407277107,
+          0.016807375475764275,
+          0.040915198624134064
+        ]
+      },
+      "M_White": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.8879231214523315,
+          0.8962693810462952,
+          1.0
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.8879231214523315,
+          0.8962693810462952,
+          1.0
+        ]
+      },
+      "M_Dress2": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.03433980792760849,
+          0.039546236395835876,
+          0.09084171056747437
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.03433980792760849,
+          0.039546236395835876,
+          0.09084171056747437
+        ]
+      },
+      "M_Peplum": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "M_EyeWhite": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          1.0,
+          0.9559733271598816,
+          0.9559733271598816
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          1.0,
+          0.9559733271598816,
+          0.9559733271598816
+        ]
+      },
+      "M_Boot": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.017641954123973846,
+          0.019382361322641373,
+          0.04970656707882881
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.017641954123973846,
+          0.019382361322641373,
+          0.04970656707882881
+        ]
+      },
+      "M_Hair": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.7605245113372803,
+          0.7758222222328186,
+          0.9215818643569946
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.7605245113372803,
+          0.7758222222328186,
+          0.9215818643569946
+        ]
+      },
+      "M_HeadFeather": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.9130986332893372,
+          0.8962693810462952,
+          1.0
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.9130986332893372,
+          0.8962693810462952,
+          1.0
+        ]
+      },
+      "M_Mouth": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.2158605009317398,
+          0.04373503103852272,
+          0.06480326503515244
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.2158605009317398,
+          0.04373503103852272,
+          0.06480326503515244
+        ]
+      },
+      "M_Iris": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.366252601146698,
+          0.011612244881689548,
+          0.026241222396492958
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.366252601146698,
+          0.011612244881689548,
+          0.026241222396492958
+        ]
+      },
+      "M_Pupil": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.021219009533524513,
+          0.004024717025458813,
+          0.01032982300966978
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.021219009533524513,
+          0.004024717025458813,
+          0.01032982300966978
+        ]
+      },
+      "M_Stocking": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.017641954123973846,
+          0.017641954123973846,
+          0.0382043719291687
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.017641954123973846,
+          0.017641954123973846,
+          0.0382043719291687
+        ]
+      },
+      "M_Wing": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.009721217676997185,
+          0.009134058840572834,
+          0.023153366521000862
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.009721217676997185,
+          0.009134058840572834,
+          0.023153366521000862
+        ]
+      },
+      "M_WingCovert": {
+        "shading": "Phong",
+        "DiffuseColor": [
+          0.019382361322641373,
+          0.01850022003054619,
+          0.04373503103852272
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "EmissiveFactor": [
+          0.0
+        ],
+        "SpecularColor": [
+          0.019382361322641373,
+          0.01850022003054619,
+          0.04373503103852272
+        ]
+      }
+    },
+    "textures": [
+      "base_color_texture",
+      "base_color_texture",
+      "base_color_texture",
+      "base_color_texture"
+    ]
+  }
+}
