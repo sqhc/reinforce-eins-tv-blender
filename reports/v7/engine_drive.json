@@ -112,7 +112,7 @@
     }
   ],
   "glb": {
-    "sha256": "95134c20b740391ef04d5cce13a78d5ffba0e56cee66959e74fc5d4bec5f2b94",
+    "sha256": "53d66ac0c1e2d0a26abe8d8f06b43e5eda96ddfe9d08d830e817d752bf8ae8a3",
     "imported": {
       "meshes": 175,
       "bones": 89,
@@ -356,7 +356,7 @@
     ]
   },
   "fbx": {
-    "sha256": "9bcb8cd31d7b9b82817854ac54d391d20f2d958ce72237887f6cdfa215a87485",
+    "sha256": "033223200f19c9927b1e9db3d93bb6cdbdf4809380c1262d18610a63b9a88a2f",
     "imported": {
       "meshes": 175,
       "bones": 89,

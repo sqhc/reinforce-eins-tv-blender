@@ -1,5 +1,5 @@
 {
-  "sha256": "9af1cf970e199510de80ccf4388d4f353aa8a7437fc90d1c0b9781ae1f969694",
+  "sha256": "83dfc7f505a736a1330bf4827d73f0b1977bf5c47a91aa70beef59b96212f471",
   "patch_vertices": 321,
   "against": [
     "GEO-Arm_L",
@@ -362,59 +362,14 @@
     },
     "FaceDemoV5": {
       "frames": 42,
-      "details": {
-        "GEO-Mouth": {
-          "25": {
-            "triangle_pairs": 90,
-            "rings": [
-              "roll",
-              "crest",
-              "lip"
-            ]
-          },
-          "26": {
-            "triangle_pairs": 94,
-            "rings": [
-              "roll",
-              "crest",
-              "lip"
-            ]
-          },
-          "27": {
-            "triangle_pairs": 90,
-            "rings": [
-              "roll",
-              "crest",
-              "lip"
-            ]
-          },
-          "28": {
-            "triangle_pairs": 68,
-            "rings": [
-              "roll",
-              "crest",
-              "lip"
-            ]
-          }
-        }
-      },
+      "details": {},
       "garment": {},
       "hair": {},
-      "head": {
-        "GEO-Head/surface vs GEO-Mouth": {
-          "count": 4,
-          "ranges": [
-            [
-              25,
-              28
-            ]
-          ]
-        }
-      },
+      "head": {},
       "sampled_clearance": {
         "jaw": {
           "frame": 26,
-          "mm": 36.75460442900658
+          "mm": 37.13105246424675
         },
         "neck": {
           "frame": 18,
@@ -422,15 +377,10 @@
         },
         "jaw_tail_to_neck_tail": {
           "frame": 26,
-          "mm": 38.08712959289551
+          "mm": 38.53166103363037
         }
       },
-      "entire_head_mouth": [
-        [
-          25,
-          28
-        ]
-      ],
+      "entire_head_mouth": [],
       "added_head_mouth_frames": []
     },
     "SecondaryFlow": {

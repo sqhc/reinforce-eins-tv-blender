@@ -10,7 +10,7 @@ Blender 中的嘴线形态键只移动 GEO-Mouth，最大位移为 3.40 mm。GEO
 
 [坐标与位移表](lip_profile.csv)包含 266 个非零位置，单位为米，列为 Blender 绑定空间的 `(X, Z, −Y, ΔZ)`。前三列已经转成 glTF 的 Y 向上坐标。最后一列是 w=1 的有符号位移。对每个导入顶点，在相同坐标系中用半径 0.00001 m 查找唯一的行，未命中取 0，全部 266 行必须至少命中一次。材质边界处的重复点都要应用。GLB 重导入头部共 1,303 点，实际命中 342 点。FBX 为 1,223 点，命中 266 点。不能直接使用 Blender 顶点序号。
 
-## 两种格式的无修改器验证
+## 两种格式的无修改器验证（Blender 模拟）
 
 [脚本](../../work/engine_v7.py)先测量 Blender 源场景 Idle 第 1 帧，再在两个空场景分别导入原始 GLB 和 FBX。引擎计算只读绑定坐标、嘴线目标差、骨骼枢轴与权重。对每个点先施加目标差，再以 jaw 权重混合绕枢轴旋转后的点和原点。未调用导入对象的求值网格或修改器。对照组不读位移表进行变形，补偿组另用上面的 CSV。两次导入均为 175 网格、89 骨、5 Action、7 morph 对象。
 
@@ -66,7 +66,7 @@ func _ready():
     mesh = head.mesh.duplicate() as ArrayMesh
     head.mesh = mesh
     for s in range(mesh.get_surface_count()):
-        var fmt := mesh.surface_get_format(s)
+        var fmt: int = mesh.surface_get_format(s)
         assert((fmt & Mesh.ARRAY_FLAG_COMPRESS_ATTRIBUTES) == 0)
         var v: PackedVector3Array = mesh.surface_get_arrays(s)[Mesh.ARRAY_VERTEX]
         var dz := PackedFloat32Array()
@@ -162,4 +162,17 @@ public class LipOpen : MonoBehaviour {
 }
 ```
 
-两个示例只复制实例的运行时顶点数据，不创建角色节点、骨骼或形态键。若动画控制器每帧回写嘴线权重，在动画求值后调用驱动。示例用于比较顶点位置，沿用原法线。验证工作在 Blender 内独立模拟完成，Unity 示例已用本机 6000.3.11f1 程序集编译通过，未在两款引擎中运行示例。
+两个示例只复制实例的运行时顶点数据，不创建角色节点、骨骼或形态键。若动画控制器每帧回写嘴线权重，在动画求值后调用驱动。示例用于比较顶点位置，沿用原法线。Unity 示例已用本机 6000.3.11f1 程序集编译通过，本机没有可用的 Unity 编辑器许可证，未在 Unity 中运行。
+
+## 真实引擎实测
+
+已在 Godot 4.5.1 官方版的 Metal 图形设备上运行 [GLB 工程](../../engine_test/README.md)。分别对 [1311119 基线](../../engine_test/baseline.json)和[下颌修正后的 GLB](../../engine_test/results.json)实测，结果一致。运行时读取 jaw 局部四元数和嘴线权重，使用引擎求值后的顶点测距、投射正交射线，没有调用 Blender。
+
+| open | 实测中央唇距 mm | 实测可见开口 mm | 相对 Blender 参考值的绝对误差 mm | 内壁采样 |
+|---|---:|---:|---|---:|
+| 0.5 | 5.559921 | 3.00 | 0.000079 / 0 | 588 |
+| 1 | 9.159923 | 6.75 | 0.000077 / 0 | 1,489 |
+
+两档实测回读的 open 分别为 0.5、1，均无需乘 100。保持原 jaw 姿态，附加角 0°。不补偿时，嘴线移动但唇距均保持在 1.95992 mm，正面可见高度分别只有 1.00、1.75 mm。原因是 GEO-Head 没有接收 Blender 位移修改器的输出。在蒙皮前同步原 CSV 的 266 行位移，命中 342 个导入顶点，误差恢复至 0.5 mm 内。没有重新标定位移表。
+
+本节验证了 Godot 加载 GLB 的两档静态 open。上文 FBX、0.25 和 0.75 两档、拟合下颌角等结果来自 Blender 内模拟。Unity 尚无实测结果。

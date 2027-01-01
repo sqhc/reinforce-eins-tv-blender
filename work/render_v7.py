@@ -26,6 +26,28 @@ def aim(target,distance,angle,height,lens):
 
 SCENE.frame_set(1)
 expressions.select(0,1)
+if '--baseline-arc' in sys.argv:
+    cam=SCENE.camera=bpy.data.objects['CAM_Turn']
+    for i in range(30):
+        aim((0,0,1.49),1.24,i-14.5,1.52,83)
+        shot(TEMP/f'detail_{i:02d}.png',(896,720))
+    sys.exit(0)
+if '--regression' in sys.argv:
+    assert SCENE.eevee.taa_render_samples==64
+    nodes=[m.node_tree.nodes['TV Edge'] for m in bpy.data.materials
+           if m.node_tree and 'TV Edge' in m.node_tree.nodes]
+    assert len(nodes)==23 and all(abs(n.inputs['Softness'].default_value-.02)<1e-6 for n in nodes)
+    cam=SCENE.camera=bpy.data.objects['CAM_FaceV5']
+    for preset,name in ((0,'neutral_close'),(5,'open_close')):
+        expressions.select(preset,1)
+        aim((0,-.055,1.52),.60,0,1.513,96)
+        shot(out/(name+'.png'),(1440,1240))
+    expressions.select(0,1)
+    cam=SCENE.camera=bpy.data.objects['CAM_Turn']
+    for i in range(30):
+        aim((0,0,1.49),1.24,i-14.5,1.52,83)
+        shot(TEMP/f'regression_{i:02d}.png',(896,720))
+    sys.exit(0)
 if not pre:
     SCENE.camera=bpy.data.objects['CAM_Hero']
     shot(out/'neutral.png',(1800,1800))

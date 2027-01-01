@@ -21,7 +21,9 @@
 
 在 Blender 里选 Open 并将 Intensity 设为 1 即可检查口腔。导出后保留口腔几何和原有下颌动作。引擎中将同一个 open 值传给嘴线和蒙皮前唇缘位移，保留动作原有的 jaw 角度。仅旋转下颌会使可见开口偏大。
 
-[Godot 4 与 Unity 驱动示例](reports/v7/engine_drive.md) · [牙列和舌头可见性评估](reports/v7/teeth_tongue_assessment.md) · [289 帧动态回归及嘴线残留](reports/v7/dynamic.md)
+[Godot 4 与 Unity 驱动示例](reports/v7/engine_drive.md) · [牙列和舌头可见性评估](reports/v7/teeth_tongue_assessment.md) · [289 帧动态回归与嘴线修正](reports/v7/dynamic.md)
+
+[Godot 4 实测工程](engine_test/README.md) · [姿态独立性审计](reports/v7/pose_independence.md) · [Neutral 近景](render/v7/neutral_close.png) · [Open 近景](render/v7/open_close.png)
 
 ### v6.2 历史预览
 

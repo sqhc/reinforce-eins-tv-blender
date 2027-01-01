@@ -1,0 +1,69 @@
+{
+  "bones": 89,
+  "csv_sha256": "690eae05c670f9a729807cd7bb630a2bb2f218314388882809d1e238860d1706",
+  "device": "Apple M3 Max (Apple9)",
+  "glb_sha256": "95134c20b740391ef04d5cce13a78d5ffba0e56cee66959e74fc5d4bec5f2b94",
+  "godot": "4.5.1-stable (official)",
+  "mapped_vertices": 342,
+  "open_index": 1,
+  "passed": true,
+  "profile_rows": 266,
+  "samples": [
+    {
+      "gap_mm": 1.95991992950439,
+      "interior_rays": 118,
+      "jaw_xyzw": [
+        0.971317172050476,
+        0.0,
+        0.0,
+        0.237787574529648
+      ],
+      "open": 0.5,
+      "profile": false,
+      "visible_mm": 1.0
+    },
+    {
+      "gap_error_mm": -0.0000786781311035156,
+      "gap_mm": 5.55992126464844,
+      "interior_rays": 588,
+      "jaw_xyzw": [
+        0.971317172050476,
+        0.0,
+        0.0,
+        0.237787574529648
+      ],
+      "open": 0.5,
+      "profile": true,
+      "visible_error_mm": 0.0,
+      "visible_mm": 3.0
+    },
+    {
+      "gap_mm": 1.95991992950439,
+      "interior_rays": 379,
+      "jaw_xyzw": [
+        0.971317172050476,
+        0.0,
+        0.0,
+        0.237787574529648
+      ],
+      "open": 1.0,
+      "profile": false,
+      "visible_mm": 1.75
+    },
+    {
+      "gap_error_mm": -0.0000772476196289062,
+      "gap_mm": 9.15992259979248,
+      "interior_rays": 1489,
+      "jaw_xyzw": [
+        0.971317172050476,
+        0.0,
+        0.0,
+        0.237787574529648
+      ],
+      "open": 1.0,
+      "profile": true,
+      "visible_error_mm": 0.0,
+      "visible_mm": 6.75
+    }
+  ]
+}

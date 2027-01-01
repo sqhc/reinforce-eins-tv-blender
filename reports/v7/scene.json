@@ -1,5 +1,5 @@
 {
-  "sha256": "9af1cf970e199510de80ccf4388d4f353aa8a7437fc90d1c0b9781ae1f969694",
+  "sha256": "83dfc7f505a736a1330bf4827d73f0b1977bf5c47a91aa70beef59b96212f471",
   "snapshot": {
     "objects": "282a3ac6ba68154dedf02895786cb1d20e41333a5e1ddd9cba5d6d771625965c",
     "meshes": 175,
@@ -9,7 +9,7 @@
     "skin": "3b4810c3d22c67cdc97934e007264aeb5837637e26f72346659b3aebc82e5807",
     "actions": {
       "FaceDemo": "99525dc13cd26f9f7c5f0e15fca3c5058af01779563bd776fe4a89fa7faa69cb",
-      "FaceDemoV5": "a2d27785e89cbf12df415af650aaf2b4c057804ca263d7b5fd6371f3faeb56ea",
+      "FaceDemoV5": "0e6b2543b6393be567dc84e4c0cd2c8876713263900ec0697af0e7708533c2fa",
       "Idle": "e34f7be93d5c78826aec90c3dd8296bd69dee049b791afb629ce76cbe030f9b8",
       "SecondaryFlow": "a984928ad5f5712bd8a6b61ecf39745847ae4e4bf9ba6a340ef0316b81189976",
       "WingFlap": "f20457a2010b170621131394ce09e03ae8664d0c2af56f5b589d4beaada675b4"

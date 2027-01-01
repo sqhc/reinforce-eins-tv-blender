@@ -25,6 +25,8 @@ if [ "${1:-build}" = build ]; then
     cp reports/audit_scene.txt reports/asm_scan.txt reports/asm_gate.txt reports/assembly.json reports/v7/glb.json reports/v7/fbx.json reports/v7/expressions.json reports/v7/scene.json reports/v7/hair.json reports/v7/bake.json reports/v7/phase1/
     run_v7_blender "$D/phase1.blend" render_v7 --before
     run_v7_blender "$D/phase1.blend" style_v7 apply
+    run_v7_blender "$MODEL" jaw_v7 before
+    run_v7_blender "$MODEL" jaw_v7 apply
 elif [ "$1" != verify ]; then
     echo "Usage: sh work/build_v7.sh [build|verify]" >&2
     exit 2

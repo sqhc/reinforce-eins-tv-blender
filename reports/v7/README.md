@@ -45,9 +45,14 @@
 
 - [外部引擎驱动规范和示例](engine_drive.md)附 [266 个位置的补偿表](lip_profile.csv)。GLB 和 FBX 的半开与全开中央可见开口均为 3.00 和 6.75 mm。
 - [牙列和舌头评估](teeth_tongue_assessment.md)采用射线试算，中档遮挡约 21%，没有新增几何。
-- [289 帧动态回归](dynamic.md)覆盖衣物、后发、口周和其余网格。FaceDemoV5 第 25–28 帧仍有嘴线与外唇相交。与 v6.2 同对象对相比没有新增帧。无舌骨定位，另列下颌和颈骨距离。
+- [289 帧动态回归](dynamic.md)覆盖衣物、后发、口周和其余网格。仅修正 FaceDemoV5 下颌 X 旋转曲线在 24–29 帧之间的反向旋转，原 4 帧嘴线接触已清零。无舌骨定位，另列下颌和颈骨距离。
+- [Godot 4.5.1 实测工程](../../engine_test/README.md)已在 Metal 上运行，原始与最终 GLB 的补偿结果相同。FBX 仍为 Blender 内模拟。
+- [姿态变量独立性](pose_independence.md)确认嘴部与服装、后发独立。清除六个共用位移会破坏 289 帧的避让。
 
 ## 渲染收尾
+
+[Neutral 正面近景](../../render/v7/neutral_close.png) · [Open 正面近景](../../render/v7/open_close.png) · [30 帧渲染对照](render_regression.json)。修正后按相同路径重新渲染，30 帧解码 RGB 与基线对应帧全部相同，没有新增色阶爬动或描边断线。转台使用中性姿态，FaceDemoV5 的动态相交单独按网格检查。
+
 
 | 设置 | v6.2 | v7 |
 |---|---|---|
@@ -69,3 +74,8 @@
 ## 复现
 
 从 Model_test 运行 `sh work/build_v7.sh verify` 复验交付工程。运行 `sh work/build_v7.sh build` 从基线重建两阶段工程、回执、导出与图像。完整构建会覆盖当前交付文件，依赖 Blender、仓库原 DSH 插件、ffmpeg 与 Pillow。手动清空姿态后的恢复方式沿用 [v6.2](../v62/README.md)。
+
+
+### 复算本轮真实引擎与图像验证
+
+在仓库根目录运行 `sh work/retest_v7.sh`。需要 Git 历史中的 1311119、Blender 5.2.2、ffmpeg 和带图形设备的 Godot 4.5.1。可用 BLENDER 与 GODOT 环境变量指定程序路径。脚本读取交付工程、更新回执和近景，不改写模型。切换 GPU 或渲染器后应重新比较同机前后帧。不同机器不要求 RGB 摘要一致。

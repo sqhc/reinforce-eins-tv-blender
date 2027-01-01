@@ -47,7 +47,12 @@ m = spec["measured"]
 if v7:
     current = read("reports/v7/scene.json")
     assert current["sha256"] == hashlib.sha256((root/"Reinforce_Eins_TV.blend").read_bytes()).hexdigest()
-    assert all(current[key]==read("reports/v7/phase1/scene.json")[key] for key in ("mouth","snapshot","clothing","jaw"))
+    historic = read("reports/v7/phase1/scene.json")
+    jaw = read("reports/v7/jaw_fix.json")
+    assert historic["snapshot"]["actions"]["FaceDemoV5"] == jaw["before_hash"]
+    assert not jaw["after"] and jaw["checked"] == [1,48]
+    historic["snapshot"]["actions"]["FaceDemoV5"] = jaw["after_hash"]
+    assert all(current[key]==historic[key] for key in ("mouth","snapshot","clothing","jaw"))
     assert not any(current["clothing"].values()) and not any(p for act in read("reports/v7/hair.json").values() for p in act.values())
     assert len(read("reports/v7/expressions.json")) == 9
     for ext in ("glb", "fbx"):
@@ -65,9 +70,9 @@ write("spec.json", spec)
 write("reports/measures.json", m)
 paths = {Path(p) for p in ("README.md", "spec.json", "spec.md", "Reinforce_Eins_TV.blend", "design_preview_eye_v5.md")}
 for folder in ("render/final", "render/qc", "render/anim", "render/face", "render/rig",
-               "reports", "reports/baseline_v5", "reports/research_v6", "export", "work") + (("reports/v61", "render/v61") if v61 else ()) + (("reports/v62", "render/v62") if v62 else ()) + (("reports/v7", "reports/v7/phase1", "render/v7") if v7 else ()):
+               "reports", "reports/baseline_v5", "reports/research_v6", "export", "work") + (("reports/v61", "render/v61") if v61 else ()) + (("reports/v62", "render/v62") if v62 else ()) + (("reports/v7", "reports/v7/phase1", "render/v7", "engine_test") if v7 else ()):
     for f in (root/folder).iterdir():
-        if f.is_file() and f.suffix in {".png", ".jpg", ".mp4", ".py", ".sh", ".md", ".json", ".txt", ".csv", ".glb", ".obj", ".mtl", ".fbx"}:
+        if f.is_file() and f.suffix in {".png", ".jpg", ".mp4", ".py", ".sh", ".md", ".json", ".txt", ".csv", ".gd", ".godot", ".tscn", ".glb", ".obj", ".mtl", ".fbx"}:
             if f.name not in {"manifest.json", "deliverables.json"}:
                 paths.add(f.relative_to(root))
 files = {}

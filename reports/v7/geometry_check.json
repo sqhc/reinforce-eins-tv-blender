@@ -1,0 +1,18 @@
+{
+  "blend": {
+    "before": "191893bc3fcd900ee0be69dbe72c8681b72fb0363347dc0c1bcdac77a98dc4ae",
+    "after": "191893bc3fcd900ee0be69dbe72c8681b72fb0363347dc0c1bcdac77a98dc4ae"
+  },
+  "glb": {
+    "before": "6c4525fdbee04a4cacd8e2c2bf20e084ac3ca30bb06cec37ca26e8e254ce9525",
+    "after": "6c4525fdbee04a4cacd8e2c2bf20e084ac3ca30bb06cec37ca26e8e254ce9525",
+    "frames": 289,
+    "head_mouth": {}
+  },
+  "fbx": {
+    "before": "330188709d619350fe1c1b8497faecfc9f5204249b63961a2f72af461d278865",
+    "after": "330188709d619350fe1c1b8497faecfc9f5204249b63961a2f72af461d278865",
+    "frames": 289,
+    "head_mouth": {}
+  }
+}

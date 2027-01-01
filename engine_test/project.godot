@@ -1,0 +1,12 @@
+config_version=5
+
+[application]
+config/name="Eins v7 mouth regression"
+run/main_scene="res://test.tscn"
+
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=270
+
+[rendering]
+renderer/rendering_method="mobile"
