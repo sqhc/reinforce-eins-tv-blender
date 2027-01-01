@@ -23,7 +23,7 @@
 
 [Godot 4 与 Unity 驱动示例](reports/v7/engine_drive.md) · [牙列和舌头可见性评估](reports/v7/teeth_tongue_assessment.md) · [289 帧动态回归与嘴线修正](reports/v7/dynamic.md)
 
-[Godot 4.5.1 / 4.6.3 实测](engine_test/README.md) · [Unity 复测工程](engine_test/unity/README.md) · [引擎侧三阶材质与截图](reports/v7/engine_style.md) · [姿态独立性审计](reports/v7/pose_independence.md) · [Neutral 近景](render/v7/neutral_close.png) · [Open 近景](render/v7/open_close.png)
+[Godot 4.5.1 / 4.6.3 实测](engine_test/README.md) · [Unity 复测工程](engine_test/unity/README.md) · [引擎侧三阶材质与描边](reports/v7/engine_style.md) · [头部对照](engine_test/outline/head_comparison.png) · [外套对照](engine_test/outline/coat_comparison.png) · [姿态独立性审计](reports/v7/pose_independence.md) · [Neutral 近景](render/v7/neutral_close.png) · [Open 近景](render/v7/open_close.png)
 
 ### v6.2 历史预览
 

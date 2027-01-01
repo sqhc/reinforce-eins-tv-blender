@@ -185,9 +185,14 @@ public class LipOpen : MonoBehaviour {
 |---|---|---|---|
 | Godot 4.5.1，GLB，Metal | [真实运行](../../engine_test/results.json) | 5.559921 / 3.00 | 9.159923 / 6.75 |
 | Godot 4.6.3，GLB，Vulkan | [真实运行](../../engine_test/results_46.json) | 5.559921 / 3.00 | 9.159923 / 6.75 |
-| Unity 6000.3.11f1，FBX | [实测待补](../../engine_test/unity/README.md)，编辑器许可不可用 | 无 | 无 |
+| Unity 6000.3.11f1，FBX | [实测待补](../../engine_test/unity/README.md)，Hub 未登录，Editor 198，CLI 127，账号输入未配置 | 无 | 无 |
 | Blender 5.2.2 模拟 Unity 的 FBX 权重与顺序 | [仅模拟](../../engine_test/unity/simulation.json) | 5.55992 / 3.00 | 9.15992 / 6.75 |
 
 两个 Godot 版本使用同一 GLB、test.gd 和补偿表，包含关闭补偿的对照组。open 按名索引 1，半开和全开均相差 0 mm，未改映射或求值顺序。4.6.3 的 Metal 路径在结果写出后的退出阶段发生过着色器缓存释放崩溃，表内选取正常退出的 Vulkan 运行。复现方法见[测试工程](../../engine_test/README.md)。
 
 Unity 工程对输入先乘 100 再显式钳制，读回后除以 100，同步唇缘位移。旧工程可能启用自动钳制，现代版本关闭旧版兼容开关时可以写入范围外数值，详见 [Unity 官方兼容开关说明](https://docs.unity3d.com/kr/6000.0/ScriptReference/PlayerSettings-legacyClampBlendShapeWeights.html)。驱动规则与[引擎侧材质重建](engine_style.md)相互独立。
+
+
+本轮再次执行 Unity 许可检查，详情见[逐步命令、退出码与激活方法](../../engine_test/unity/README.md)。FBX 导入脚本已显式打开 importBlendShapes 与 importBlendShapeDeformPercent，重新导入后检查两者并回写实测回执。脚本编译成功，运行时读回仍待许可。0.5 和 1 分别显式映射到 50 和 100。重新运行 Blender 降级模拟，结果与表中相同。
+
+原 Godot 4.5.1 / 4.6.3 的嘴部验证脚本与 GLB 未改动。本轮另用 4.6.3 的 [Next Pass 场景](../../engine_test/outline.tscn)复用相同驱动，在 Idle 第 1 帧回读 open=1。该场景只做外观检查，不替代上表中的唇距测量。

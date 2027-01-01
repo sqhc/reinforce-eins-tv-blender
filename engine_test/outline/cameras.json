@@ -1,0 +1,36 @@
+{
+  "head": {
+    "position": [
+      0,
+      1.54,
+      1.1
+    ],
+    "target": [
+      0,
+      1.555,
+      0
+    ],
+    "width": 1440,
+    "height": 1240,
+    "horizontal_fov_deg": 21.23931055231027,
+    "focal_mm": 96,
+    "sensor_mm": 36.0
+  },
+  "coat": {
+    "position": [
+      0.73,
+      0.915,
+      3.75
+    ],
+    "target": [
+      0,
+      0.66,
+      -0.12
+    ],
+    "width": 1440,
+    "height": 960,
+    "horizontal_fov_deg": 25.989233583833013,
+    "focal_mm": 78,
+    "sensor_mm": 36.0
+  }
+}

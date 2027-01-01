@@ -45,7 +45,7 @@ GODOT="/path/to/Godot" sh engine_test/retest_46.sh --rendering-driver vulkan --r
 
 ## Unity 实测待补
 
-本机 Unity 6000.3.11f1 未获得有效编辑器许可证。已编译[独立最小工程](unity/README.md)，没有 Unity 数值回执。[Blender 模拟](unity/simulation.json)使用 FBX、0–100 百分比和主动 Clamp，半开、全开分别为 5.56 / 3.00、9.16 / 6.75 mm。模拟结果不能代替实测。
+本机 Unity 6000.3.11f1 未获得有效编辑器许可证。Hub 未登录，Editor 返回 198，独立 CLI 不可用，未配置序列号或账号凭据。已编译[独立最小工程](unity/README.md)，没有 Unity 数值回执。[Blender 模拟](unity/simulation.json)使用 FBX、0–100 百分比和主动 Clamp，半开、全开分别为 5.56 / 3.00、9.16 / 6.75 mm。模拟结果不能代替实测。
 
 有已激活编辑器时，在仓库根目录执行 `sh engine_test/unity/run.sh`。也可用 Unity Hub 打开 `engine_test/unity`，选择 **Eins → Run mouth regression**。检查本次生成的 `engine_test/unity/results.json` 及 passed 字段。无需安装插件或手工绑定模型。路径、版本和 Windows 命令见[复测步骤](unity/README.md)。
 
@@ -71,3 +71,16 @@ blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P wor
 blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P work/render_v7.py -- --baseline-arc
 python3 work/check_engine_v7.py
 ```
+
+## Godot 4.6.3 反向外壳
+
+[头部对照](outline/head_comparison.png) · [外套对照](outline/coat_comparison.png) · [对象覆盖及接缝回执](outline/audit.json) · [已知差异](../reports/v7/engine_style.md)
+
+从仓库根目录执行。仓库已包含 Blender 参考图和相机数据，复跑 Godot 可直接运行第二条命令。第一条命令只在需要重渲染参考图时使用。
+
+```sh
+blender --factory-startup -b Reinforce_Eins_TV.blend --python-exit-code 1 -P work/outline_reference_v7.py
+godot --path engine_test --audio-driver Dummy --rendering-driver vulkan --rendering-method mobile --max-fps 30 --quit-after 600 res://outline.tscn
+```
+
+独立场景保持原有 test.gd、toon.gdshader 和 GLB 不变，使用 Idle 第 1 帧与 open=1。运行后检查控制台没有脚本或 shader 错误，并确认打印 open 为 1、outlined 为 103、175 个节点均为单位缩放。结果写入 outline/。原来的 style.tscn 保留无外壳的色阶对照。

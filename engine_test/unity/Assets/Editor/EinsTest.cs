@@ -19,6 +19,7 @@ public static class EinsTest {
         public string version = Application.unityVersion;
         public string fbxSHA256, csvSHA256, openName;
         public int mapped;
+        public bool importBlendShapeDeformPercent;
         public List<Row> samples = new List<Row>();
         public bool passed = true;
     }
@@ -160,13 +161,18 @@ public static class EinsTest {
         var importer=(ModelImporter)AssetImporter.GetAtPath(Asset);
         importer.isReadable=true;
         importer.importBlendShapes=true;
+        importer.importBlendShapeDeformPercent=true;
         importer.meshCompression=ModelImporterMeshCompression.Off;
         importer.materialImportMode=ModelImporterMaterialImportMode.ImportStandard;
         importer.importAnimation=false;
         importer.SaveAndReimport();
+        importer=(ModelImporter)AssetImporter.GetAtPath(Asset);
+        Require(importer.importBlendShapes && importer.importBlendShapeDeformPercent,
+                "FBX import must preserve blend shapes and deform percent");
         var model=UO.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(Asset));
         try {
-            var result=new Receipt {fbxSHA256=Hash(fbx),csvSHA256=Hash(csv)};
+            var result=new Receipt {fbxSHA256=Hash(fbx),csvSHA256=Hash(csv),
+                importBlendShapeDeformPercent=importer.importBlendShapeDeformPercent};
             Measure(model,profile,result);
             var json=JsonUtility.ToJson(result,true);
             File.WriteAllText(output,json+"\n");
