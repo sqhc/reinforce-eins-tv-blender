@@ -1,4 +1,4 @@
-# Reinforce Eins（TV版）· DSH × Blender 建模交付（v6.1 · 后发、衣摆、眨眼与三阶赛璐璐）
+# Reinforce Eins（TV版）· DSH × Blender 建模交付（v6.2 · 衣物分层、单线眨眼与后发动态）
 
 这是用 **Blender 5.2.2 + dsh-blender-plugin v3.0.6** 从零制作的《魔法少女リリカルなのはA's》角色 **Reinforce Eins（リインフォース）TV版** 风格化 3D 展示模型。
 
@@ -11,7 +11,15 @@
 
 - v6.1 原位分开七束后发，用右侧衣摆骨在五段动作中提前避让，修正双眼 blink 目标的厚度与覆盖范围。渲染采用单 Sun、冷色三阶和渲染专用描边。
 
-![v6.1 主视觉](render/v61/hero.png)
+- v6.2 修正五段动作中的衣物分层、半闭眼双线和后发穿插。八种表情增加求值网格检查，GLB 和 FBX 各自复扫 289 帧。
+
+**[v6.2 实施与验收报告](reports/v62/README.md)** · [半闭眼](render/v62/half_0.png) · [衣物检查图](render/v62/garments.png) · [局部旋转](render/v62/detail.mp4)
+
+![v6.2 半闭眼三视角](render/v62/eyes.png)
+
+> 源工程的五根外套骨和一根后发骨使用未打键的共用姿态。手动清空姿态后可运行 [恢复脚本](work/restore_pose_v62.py)。导出的五段动作已烘焙这些位移。外部引擎手动控制 blink 时，在值达到 0.45 时隐藏两侧独立上睫毛，低于该值时恢复。
+
+### v6.1 历史预览
 
 **[v6.1 实施与验收报告](reports/v61/README.md)** · [半闭眼](render/v61/blink_half.png) · [30 帧对照](render/v61/rotation.png) · [局部慢转](render/v61/detail.mp4) · [整圈转台](render/v61/orbit.mp4)
 
@@ -25,7 +33,7 @@
 
 ## 1. 先看什么
 
-当前效果请看 render/v61，下表中其他渲染目录保留旧版样张以供对照。
+当前效果请看 render/v62，下表中其他渲染目录保留旧版样张以供对照。
 
 | 文件 | 内容 |
 |---|---|
@@ -105,7 +113,7 @@ EEVEE 的光照分段仅在 Blender 内生效。GLB / FBX 使用 Principled 材�
 
 ## 3. 验收
 
-[当前 v6.1 回执和逐帧残留清单](reports/v61/README.md)涵盖 289 帧、双眼求值检查和 GLB / FBX 重导入。下表为历史数据。
+[当前 v6.2 验收报告](reports/v62/README.md)及[历史 v6.1 回执和逐帧残留清单](reports/v61/README.md)涵盖 289 帧、双眼求值检查和 GLB / FBX 重导入。下表为历史数据。
 
 | 检查 | v5 复测 | v6 |
 |---|---|---|
@@ -123,6 +131,54 @@ EEVEE 的光照分段仅在 Blender 内生效。GLB / FBX 使用 Principled 材�
 ## 4. 复现
 
 使用 Blender 5.2.2、dsh-blender-plugin 3.0.6。插件默认位于 `~/.dsh/profiles/desktop/node_modules/dsh-blender-plugin`，其他位置可设置 `DSH_BLENDER_PLUGIN` 指向插件根目录。生成拼图需要 Python 3.10+ 与 Pillow 10.1+，视频需要 ffmpeg。后续改进和研究文件统一放在 Model_test 仓库内，离线 Git 增量包仅作本地备份。以下命令从仓库根目录执行，重新生成时会覆盖交付文件，建议在干净的工作副本中运行。
+
+### v6.2 构建与复验
+
+```sh
+set -e
+B=/Applications/Blender.app/Contents/MacOS/Blender
+MODEL=Reinforce_Eins_TV.blend
+D=work/backup/v62
+mkdir -p "$D" reports/v62 render/v62
+run_v62() {
+    "$B" --factory-startup -b "$1" --python-exit-code 1 -P "work/$2.py" -- "$3"
+}
+
+# 从固定的 v6.1 输入构建。已有 v6.2 时可跳到复验段。
+git show "5de6078:$MODEL" > "$D/v61.blend"
+previous=v61
+for action in Idle WingFlap FaceDemo FaceDemoV5 SecondaryFlow
+do
+    run_v62 "$D/$previous.blend" upgrade_v62 "$action"
+    previous=$action
+done
+run_v62 "$D/SecondaryFlow.blend" lashes_v62 --install
+run_v62 "$D/v61.blend" hair_v62 hair_v61
+run_v62 "$D/lashes.blend" hair_v62 hair_pre
+run_v62 "$D/lashes.blend" hair_v62 correct
+run_v62 "$D/v61.blend" verify_v62 reference
+cp "$D/v62.blend" "$MODEL"
+
+# 复验、烘焙、重新导入
+"$B" --factory-startup -b "$MODEL" --python-exit-code 1 -P work/make_manifest.py -P work/check_scene.py -P work/check_expressions.py
+run_v62 "$MODEL" verify_v62 validate
+run_v62 "$MODEL" lashes_v62 audit
+run_v62 "$MODEL" export_v6 --v62
+run_v62 "$MODEL" verify_v62 glb
+run_v62 "$MODEL" verify_v62 fbx
+
+# 用相同相机制作前后对照
+git show "5de6078:$MODEL" > "$D/v61.blend"
+run_v62 "$D/v61.blend" render_v62 --before
+run_v62 "$MODEL" render_v62 after
+python3 work/compose_v62.py
+python3 work/compose_v61.py --v62
+python3 work/finalize_v6.py --v62
+```
+
+### v6.1 历史构建
+
+下列命令仅供历史复现，在独立副本中执行会生成旧版文件。
 
 ```sh
 set -e

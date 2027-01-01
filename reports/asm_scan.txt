@@ -183,9 +183,9 @@
   ],
   "counts": {
     "clash": 0,
-    "hidden_ok": 756,
+    "hidden_ok": 694,
     "contact": 11,
-    "gap": 1261,
+    "gap": 1323,
     "float": 0,
     "contained": 0,
     "unresolved": 0,
@@ -206,7 +206,7 @@
     "unresolved_objects": [],
     "md_errors": {}
   },
-  "verdict_line": "扫了 175 件 / 2028 对候选：clash=0 contained=0 hidden_ok=756 contact=11 gap=1261 float=0 unresolved=0 → pass",
+  "verdict_line": "扫了 175 件 / 2028 对候选：clash=0 contained=0 hidden_ok=694 contact=11 gap=1323 float=0 unresolved=0 → pass",
   "thresholds": {
     "depth_eps_mm": 0.2,
     "contact_eps_mm": 0.3,
@@ -381,7 +381,7 @@
   "manifest": {
     "assembly": "Reinforce_Eins_TV",
     "sealed": false,
-    "manifest_md5": "d5bfb8cba59b85917e2c7ad390afebe7a8f2061fdb8130e9e49852625523fd9e",
+    "manifest_md5": "28ecfed72b352eb2f3b05d351889e887f0890c5110a96954197dda270884c6fa",
     "counts": {
       "parts": 8,
       "interfaces": 7,
@@ -414,5 +414,5 @@
   "units": {
     "mm_per_unit": 1000.0
   },
-  "ms": 21648
+  "ms": 19973
 }

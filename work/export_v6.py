@@ -20,7 +20,11 @@ stem = "Reinforce_Eins_TV"
 
 
 def preflight():
-    if "--v61" in sys.argv:
+    if "--v62" in sys.argv:
+        import verify_v62
+        verify_v62.contract()
+        assert verify_v62.read("scene")["sha256"] == hashlib.sha256(Path(bpy.data.filepath).read_bytes()).hexdigest()
+    elif "--v61" in sys.argv:
         import verify_v61
         assert verify_v61.contract() == verify_v61.read("expected")
         assert verify_v61.render_contract()
@@ -53,18 +57,31 @@ def bake():
     # every action before freezing their constant samples, so animation cannot be lost.
     keys = [block for key in bpy.data.shape_keys for block in key.key_blocks[1:]]
     samples = {}
+    offsets = {}
+    lashes = []
+    if "--v62" in sys.argv:
+        from upgrade_v62 import defaults, obj
+        offsets = defaults()
+        lashes = [obj("Lash_Up_"+s) for s in "LR"]
     for name in sorted(ACTIONS):
         anim.action = None
         for pb in rig.pose.bones:
             pb.matrix_basis = Matrix.Identity(4)
+        for bone, loc in offsets.items():
+            rig.pose.bones[bone].location = loc
         act = anim.action = bpy.data.actions[name]
         first, last = map(int, act.frame_range)
         frames = range(first, last+1)
         for frame in frames:
             scene.frame_set(frame)
             assert all(k.value == 0 for k in keys), "Animated expression needs a dedicated morph bake"
+            assert all(not o.hide_viewport and not o.hide_render for o in lashes)
             samples[name, frame] = [pb.matrix.copy() for pb in rig.pose.bones]
         bake_action(rig, action=act, frames=frames, bake_options=options)
+    for ob in lashes:
+        for prop in ("hide_viewport","hide_render"):
+            assert ob.driver_remove(prop)
+            setattr(ob,prop,False)
     for k in keys:
         value = k.value
         if not k.driver_remove("value"):
@@ -139,7 +156,7 @@ def export():
 
 
 preflight()
-if "--v61" in sys.argv:
+if "--v61" in sys.argv or "--v62" in sys.argv:
     # The negative solidify hull is a render effect, never part of a skinned export.
     for obj in scene.objects:
         if "TV Ink" in obj.modifiers:
@@ -149,4 +166,4 @@ if "--v61" in sys.argv:
 metrics = bake()
 portable_materials()
 export()
-(ROOT / ("reports/v61/bake.json" if "--v61" in sys.argv else "reports/bake_v6.json")).write_text(json.dumps(metrics, indent=2)+"\n")
+(ROOT / ("reports/v62/bake.json" if "--v62" in sys.argv else "reports/v61/bake.json" if "--v61" in sys.argv else "reports/bake_v6.json")).write_text(json.dumps(metrics, indent=2)+"\n")

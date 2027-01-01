@@ -1,0 +1,78 @@
+{
+  "scene": {
+    "objects": "282a3ac6ba68154dedf02895786cb1d20e41333a5e1ddd9cba5d6d771625965c",
+    "meshes": 175,
+    "bones": 89,
+    "hierarchy": "ccbb8a4f56243eea70b3765535dc80bea39ed1ffa55ef20954dfec97cfc8df37",
+    "topology": "470d77e645fab61ef7edb0a91ea3bdc082679e503748cdd9b730252c5c492a8c",
+    "skin": "cbeaf2eeadc88a8c6973a2d53af9840b96b91e54f644d8ca28bc65815a803011",
+    "actions": {
+      "FaceDemo": "99525dc13cd26f9f7c5f0e15fca3c5058af01779563bd776fe4a89fa7faa69cb",
+      "FaceDemoV5": "a2d27785e89cbf12df415af650aaf2b4c057804ca263d7b5fd6371f3faeb56ea",
+      "Idle": "e34f7be93d5c78826aec90c3dd8296bd69dee049b791afb629ce76cbe030f9b8",
+      "SecondaryFlow": "a984928ad5f5712bd8a6b61ecf39745847ae4e4bf9ba6a340ef0316b81189976",
+      "WingFlap": "f20457a2010b170621131394ce09e03ae8664d0c2af56f5b589d4beaada675b4"
+    },
+    "morphs": {
+      "GEO-BlinkLid_L": [
+        "blink"
+      ],
+      "GEO-BlinkLid_R": [
+        "blink"
+      ],
+      "GEO-Eyelid_Dn_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Dn_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_L": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Eyelid_Up_R": [
+        "squint",
+        "wide_open"
+      ],
+      "GEO-Mouth": [
+        "smile",
+        "open"
+      ]
+    },
+    "shapes": "c2ceb1383ff4a685b84400b709fff963aa469afdc1fa2b6ebcdc103fe7548416"
+  },
+  "pose": {
+    "coat_side_L_01": [
+      0.16261789202690125,
+      0.020426606759428978,
+      0.019051428884267807
+    ],
+    "coat_side_L_02": [
+      -0.13707076013088226,
+      -0.020742373540997505,
+      -0.0195242278277874
+    ],
+    "coat_side_R_02": [
+      0.13707076013088226,
+      -0.020742373540997505,
+      -0.0195242278277874
+    ],
+    "coat_back_L_01": [
+      -0.004803373012691736,
+      0.0027447729371488094,
+      0.027447927743196487
+    ],
+    "coat_back_R_01": [
+      0.004803373012691736,
+      0.0027447729371488094,
+      0.027447927743196487
+    ],
+    "hair_back_01": [
+      0.0,
+      0.016124600544571877,
+      0.1289968490600586
+    ]
+  }
+}

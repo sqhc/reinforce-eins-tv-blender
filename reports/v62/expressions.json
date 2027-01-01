@@ -1,0 +1,200 @@
+{
+  "Neutral": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": false
+  },
+  "Blink": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": true
+  },
+  "Squint": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": false
+  },
+  "Wide": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": false
+  },
+  "Smile": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": false
+  },
+  "Open": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": false
+  },
+  "Joy": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": false
+  },
+  "Surprise": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": false
+  },
+  "Half": {
+    "totals": {
+      "objects": 175,
+      "tris": 66916,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "loose_verts": 0,
+      "self_intersections": 0,
+      "normals_inverted": 0,
+      "out_of_bounds": 0,
+      "empty_objects": 0,
+      "loose_edges": 0,
+      "normals_unknown": 0,
+      "normals_checked": 175,
+      "normals_multi_shell": 0,
+      "analysis_incomplete": 0
+    },
+    "failed": [],
+    "zero_triangles": 0,
+    "hide_upper_lashes": true
+  }
+}
