@@ -10,12 +10,21 @@
 sh engine_test/unity/run.sh
 ```
 
-4. 脚本自动导入 FBX 副本，开启并回读 `importBlendShapeDeformPercent = true`，把 open=0.5 和 1 分别写为 50 和 100，测量中央唇距与正面可见开口，写入 `engine_test/unity/results.json`。两档补偿误差均小于 0.5 mm、版本与输入校验通过后，自动更新本地 [engine_drive.md](../../reports/v7/engine_drive.md) 兼容性表。脚本不提交或推送。
-5. 返回 198 时，终端会打印 `~/Library/Application Support/Unity/licenses/UnityEntitlementLicense.xml` 的完整路径和 UpdateDate，文件不存在或不可读时会说明原因。请结合 Hub 状态判断刷新情况。脚本不输出文件全文，不发起命令行激活。
+4. 脚本在启动 Editor 前检查下方的个人缓存。检查通过后自动导入 FBX 副本，开启并回读 `importBlendShapeDeformPercent = true`，把 open=0.5 和 1 分别写为 50 和 100，测量中央唇距与正面可见开口，写入 `engine_test/unity/results.json`。两档补偿误差均小于 0.5 mm、版本与输入校验通过后，自动更新本地 [engine_drive.md](../../reports/v7/engine_drive.md) 兼容性表。脚本不提交或推送。
+5. 若提示未检测到有效缓存，请到 Hub 的「许可证」页面点击「刷新」。仍未更新时，完全退出 Hub，再重新打开并确认登录账号。再次运行同一命令。参见 [Unity Hub 许可证管理](https://docs.unity.com/en-us/hub/manage-license)。
+6. 如果缓存检查通过但 Editor 返回 198，脚本再次显示缓存路径、UpdateDate 和 UTC 时间，并保留退出码 198。请核对系统时间及 Hub 中的授权状态。脚本不打印许可证全文，不发起命令行激活。
+
+### 缓存位置和版本排查
+
+- macOS 个人缓存为 `~/Library/Unity/licenses/UnityEntitlementLicense.xml`。本机在这里找到了 XML，脚本只用此文件判断是否可以启动。
+- 系统级文件还可以检查 `/Library/Application Support/Unity/`。这是不同的目录，不能用目录存在代替个人缓存检查。
+- 本项目把 UpdateDate 作为刷新截止时间。ISO 时间戳按时区比较，无时区按本机时间，只有日期时包含当地当天。文件缺失、损坏、日期无法解析或任一日期已过均退出 2，保留上次回执且不启动 Editor。该检查不能验证 Unity 签名或账号权益。
+- 本机为 Hub 4.0.4。若旧环境使用 3.1.1 或 3.3.1，并已确认遇到特定版本的许可管理故障，优先升级到受支持版本。仅在兼容性排查中可考虑回退到此前验证可用的 2.5.8，或改用 3.7.0（相对前述两版为升级）。未找到官方资料确认这两组版本存在通用故障或保证能修复，不建议在本机直接降级。参见 [Unity 旧版 Hub 兼容性说明](https://docs.unity.com/en-us/hub/install-legacy-hub)。
+- 从仓库根目录执行 `python3 -B engine_test/unity/test_cache.py` 可以在临时目录验证拦截、时区及 198 诊断，测试不启动 Unity。
 
 ### 验收状态
 
-以[兼容性表](../../reports/v7/engine_drive.md)和本次实测回执为准。上次 Editor 因许可未完成导入，simulation.json 只记录 Blender 模拟。旧 results.json 会在重试前移到 Logs/previous-results.json。
+以[兼容性表](../../reports/v7/engine_drive.md)和本次实测回执为准。上次 Editor 因许可未完成导入，simulation.json 只记录 Blender 模拟。通过自检后，旧 results.json 会在启动 Editor 前移到 Logs/previous-results.json。
 
 ## 非默认安装路径与其他平台
 

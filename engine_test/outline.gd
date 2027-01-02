@@ -122,6 +122,10 @@ func _ready():
     backdrop.background_color = Color("b5bdd0")
     cam.environment = backdrop
     cam.current = true
+    await capture_outlines(viewport,cam,backdrop,nodes,cameras,glb,spec)
+
+func capture_outlines(viewport: SubViewport, cam: Camera3D, backdrop: Environment,
+        nodes: Array, cameras: Dictionary, glb: String, spec: Dictionary):
     var fixed := Shader.new()
     fixed.code = FileAccess.get_file_as_string("res://outline_fixed.gdshader")
     check(hull.code == FileAccess.get_file_as_string("res://outline_v2.gdshader"),"Outline versions differ")

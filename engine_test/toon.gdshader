@@ -9,6 +9,7 @@ uniform vec3 shadow = vec3(0.74, 0.66, 0.88);
 uniform vec3 midtone = vec3(0.94, 0.89, 0.98);
 uniform float width : hint_range(0.0, 0.1) = 0.02;
 
+// M_Skin only: 0.63 在近景中更接近 Blender 参考图，但会影响整块皮肤，默认保持 0.72。
 uniform float light_edge = 0.72;
 uniform bool classify = false;
 

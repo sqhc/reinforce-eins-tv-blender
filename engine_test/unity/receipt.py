@@ -1,4 +1,5 @@
-"""Print only cache freshness on 198. Publish only validated Unity output."""
+"""Gate Editor launch on the Hub cache date. Publish only validated Unity output."""
+from datetime import date, datetime, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -10,21 +11,49 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 
 
-def date_only(path):
+CACHE = Path.home() / "Library/Unity/licenses/UnityEntitlementLicense.xml"
+
+
+def current(value, now):
+    # A date without a time includes the entire local calendar day.
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        return date.fromisoformat(value) >= now.astimezone().date()
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:?\d{2})?", value):
+        raise ValueError("Unknown date format")
+    stamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    return stamp.astimezone(timezone.utc) >= now
+
+
+def cache_status(path, now):
     try:
         xml = ET.parse(path)
+        values = []
+        for element in xml.iter():
+            fields = {k.split("}")[-1].lower(): v for k, v in element.attrib.items()}
+            if element.tag.split("}")[-1].lower() == "updatedate":
+                values.append((fields.get("value") or element.text or "").strip())
+            elif "updatedate" in fields:
+                values.append(fields["updatedate"].strip())
+        if not values:
+            return False, "未找到 UpdateDate"
+        valid = [current(value, now) for value in values]
+        return all(valid), ", ".join(dict.fromkeys(values))
     except FileNotFoundError:
-        return "缓存文件不存在"
-    except (OSError, ET.ParseError):
-        return "无法读取或解析缓存"
-    for element in xml.iter():
-        fields = {k.split('}')[-1].lower():v for k,v in element.attrib.items()}
-        value = fields.get('updatedate')
-        if element.tag.split('}')[-1].lower() == 'updatedate':
-            value = fields.get('value') or element.text
-        if value and re.fullmatch(r'[0-9A-Za-z+.,:/ -]{4,64}',value.strip()):
-            return value.strip()
-    return "未找到可读的 UpdateDate"
+        return False, "缓存文件不存在"
+    except (OSError, ET.ParseError, ValueError, OverflowError, LookupError):
+        return False, "无法读取 XML 或解析 UpdateDate"
+
+
+def check_cache(diagnostic=False):
+    now = datetime.now(timezone.utc)
+    valid, value = cache_status(CACHE, now)
+    if diagnostic:
+        print(f"Unity 198\n{CACHE}", file=sys.stderr)
+    elif not valid:
+        print("未检测到有效缓存。请在 Unity Hub 中登录 Personal 账号，"
+              f"等待 Hub 刷新后重试。缓存路径：{CACHE}", file=sys.stderr)
+    print(f"UpdateDate = {value}  UTC now = {now.isoformat()}", file=sys.stderr)
+    return valid
 
 
 def sha(path):
@@ -58,8 +87,9 @@ def publish(receipt, report):
 
 
 if __name__=='__main__':
-    if sys.argv[1]=='cache':
-        path=Path.home()/'Library/Application Support/Unity/licenses/UnityEntitlementLicense.xml'
-        print(f"Unity 198\n{path}\nUpdateDate = {date_only(path)}",file=sys.stderr)
+    if sys.argv[1]=='preflight':
+        sys.exit(0 if check_cache() else 2)
+    elif sys.argv[1]=='cache':
+        check_cache(diagnostic=True)
     elif sys.argv[1]=='publish':
         publish(HERE/'results.json',ROOT/'reports/v7/engine_drive.md')

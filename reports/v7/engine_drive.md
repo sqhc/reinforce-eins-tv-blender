@@ -185,7 +185,7 @@ public class LipOpen : MonoBehaviour {
 |---|---|---|---|
 | Godot 4.5.1，GLB，Metal | [真实运行](../../engine_test/results.json) | 5.559921 / 3.00 | 9.159923 / 6.75 |
 | Godot 4.6.3，GLB，Vulkan | [真实运行](../../engine_test/results_46.json) | 5.559921 / 3.00 | 9.159923 / 6.75 |
-| Unity 6000.3.11f1，FBX | 🟡 [登录 Hub 后复测](../../engine_test/unity/README.md) | 无 | 无 |
+| Unity 6000.3.11f1，FBX | 🟡 [缓存过期，刷新 Hub 后复测](../../engine_test/unity/README.md) | 无 | 无 |
 | Blender 5.2.2 模拟 Unity 的 FBX 权重与顺序 | [仅模拟](../../engine_test/unity/simulation.json) | 5.55992 / 3.00 | 9.15992 / 6.75 |
 
 两个 Godot 版本使用同一 GLB、test.gd 和补偿表，包含关闭补偿的对照组。open 按名索引 1，半开和全开均相差 0 mm，未改映射或求值顺序。4.6.3 的 Metal 路径在结果写出后的退出阶段发生过着色器缓存释放崩溃，表内选取正常退出的 Vulkan 运行。复现方法见[测试工程](../../engine_test/README.md)。
@@ -193,6 +193,6 @@ public class LipOpen : MonoBehaviour {
 Unity 工程对输入先乘 100 再显式钳制，读回后除以 100，同步唇缘位移。旧工程可能启用自动钳制，现代版本关闭旧版兼容开关时可以写入范围外数值，详见 [Unity 官方兼容开关说明](https://docs.unity3d.com/kr/6000.0/ScriptReference/PlayerSettings-legacyClampBlendShapeWeights.html)。驱动规则与[引擎侧材质重建](engine_style.md)相互独立。
 
 
-Unity Personal 通过 Hub 登录。使用[一键复测脚本](../../engine_test/unity/README.md)启动 Editor，退出 198 时仅输出缓存路径和 UpdateDate 诊断。成功后校验 FBX 与补偿表摘要、导入开关、50 / 100 两档权重和测量误差，再将表中 Unity 行改成 ✅ 并填入版本和实测数值。模拟回执不会触发更新。
+Unity Personal 通过 Hub 登录。使用[一键复测脚本](../../engine_test/unity/README.md)先检查个人缓存的 UpdateDate。自检失败时返回 2，不启动 Editor。通过后再启动 Editor，若返回 198 会重新打印缓存路径和日期。成功后校验 FBX 与补偿表摘要、导入开关、50 / 100 两档权重和测量误差，再将表中 Unity 行改成 ✅ 并填入版本和实测数值。模拟回执不会触发更新。
 
 原 Godot 4.5.1 / 4.6.3 的嘴部验证脚本与 GLB 未改动。本轮另用 4.6.3 的 [Next Pass 场景](../../engine_test/outline.tscn)复用相同驱动，在 Idle 第 1 帧回读 open=1。该场景只做外观检查，不替代上表中的唇距测量。

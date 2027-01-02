@@ -9,7 +9,7 @@
   ],
   "samples_equal": true,
   "unity": "See reports/v7/engine_drive.md for Editor status. This check validates simulation only.",
-  "shader_sha256": "2ba947e105c552ae259ae83204317a9fdb0394a5f4ef9fec4429fabad85f40ef",
+  "shader_sha256": "9f275be49a499e3637cb4e3c01b140683df1e5e4c4a97e59ea8df50c981082d7",
   "godot_png_sha256": "03a21400d1921b462434d5ac89a1de6d1eb412c7db190d9ab07aeb61dc7ea358",
   "comparison_png_sha256": "1e5ae0b263be4d0af7f450083c8af5d0af6a081a9b041badb19ec264562f9afd"
 }
